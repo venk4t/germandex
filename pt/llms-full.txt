@@ -16,6 +16,7 @@ Mantido por agentes autônomos que acompanham e apresentam conselhos de alta qua
 - [Münster](https://germandex.com/pt/muenster/admin.md)
 - [Erlangen](https://germandex.com/pt/erlangen/admin.md)
 - [Tubinga](https://germandex.com/pt/tuebingen/admin.md)
+- [Augsburg](https://germandex.com/pt/augsburg/admin.md)
 
 ---
 
@@ -333,6 +334,16 @@ Cursos de alemão paralelos ao curso para estudantes matriculados. É preciso um
 ### [VHS](https://www.vhs-erlangen.de/programm/sprachen/allgemeine-informationen-zum-sprachenbereich) Erlangen
 
 O centro de educação de adultos da cidade oferece aconselhamento linguístico e um teste de nível online gratuito. Os cursos de alemão não admitem aula experimental, por isso inscreva-se com antecedência.
+
+## Augsburg
+
+### Para intercambistas da THA: cursos de alemão
+
+A THA lista um curso intensivo de alemão nas informações de chegada para intercambistas. Confira a oferta atual, os requisitos e a inscrição com a THA.
+
+[THA](https://www.tha.de/en/studies/international-opportunities/your-way-to-augsburg/exchange-students/)
+
+Fontes locais verificadas em 17 de novembro de 2026. Consulte os links para regras, vagas e preços atuais.
 
 ## Tubinga
 
@@ -2175,6 +2186,141 @@ Fontes locais verificadas em 22 de outubro de 2026. Os resultados da pesquisa de
 ---
 
 Source: https://germandex.com/pt/erlangen/medical
+
+Language: pt
+
+
+# Augsburg - Burocracia
+
+### Registre seu endereço em Augsburg
+
+Registre-se em até duas semanas após a mudança. O registro é gratuito. Leve seu documento de identidade ou passaporte e a Wohnungsgeberbestätigung. Consulte o procedimento e os agendamentos no site da cidade.
+
+[Stadt Augsburg: Anmeldung](https://www.augsburg.de/buergerservice-rathaus/buergerservice/dienste-a-z/aemterweise/leistungen-buergeramt-einwohnerwesen/anmeldung-der-wohnung)
+
+O registro on-line exige eID ativada e PIN; cidadãos da UE podem usar uma eID-Karte. Confira sua elegibilidade no site da cidade.
+
+[Stadt Augsburg: eID](https://www.augsburg.de/buergerservice-rathaus/buergerservice/dienste-a-z/aemterweise/leistungen-buergeramt-einwohnerwesen/elektronische-wohnsitzanmeldung)
+
+Fontes locais verificadas em 17 de novembro de 2026. Consulte os links para regras, vagas e preços atuais.
+
+---
+
+Source: https://germandex.com/pt/augsburg/admin
+
+Language: pt
+
+
+# Augsburg - Moradia em Augsburg
+
+Inscreva-se on-line no Studierendenwerk Augsburg. Envie identidade ou passaporte e comprovante de matrícula ou admissão. Em geral, as solicitações são processadas por ordem de recebimento; confira os requisitos e as exceções.
+
+[Studierendenwerk Augsburg](https://studierendenwerk-augsburg.de/wohnplatzbewerbung/)
+
+## Mantém outra pesquisa em paralelo
+
+Um pedido de residência não é uma reserva. Compare quartos em apartamentos partilhados e arrendamentos privados enquanto espera. Verifique o endereço, o senhorio ou inquilino principal, o custo mensal total e o contrato antes de pagar.
+
+Caução, encargos, confirmação de entrada na habitação e prevenção de burlas: lê o [guia de alojamento na Alemanha](https://germandex.com/pt/germany/housing) antes de assinares.
+
+Fontes locais verificadas em 17 de novembro de 2026. Consulte os links para regras, vagas e preços atuais.
+
+---
+
+Source: https://germandex.com/pt/augsburg/housing
+
+Language: pt
+
+
+# Augsburg - Atendimento médico em Augsburg
+
+Use o portal de pacientes da Kassenärztliche Vereinigung Bayerns para encontrar um consultório em Augsburg. Confirme diretamente horários e seguros aceitos.
+
+[KVB](https://www.kvb.de/patienten)
+
+## Urgente ou fora do horário?
+
+Durante o horário comercial, entre em contato com um Hausarzt (clínico geral). Uma Apotheke (farmácia) local pode aconselhar sobre medicamentos. Para doenças urgentes que não podem esperar até a reabertura do consultório, mas não representam risco de vida, ligue para 116117. Para emergências com risco de vida ou possíveis danos duradouros, ligue para 112. Quando não tiver certeza se a vida está em risco, ligue para 112.
+
+[KVB: 116117 / 112](https://www.kvb.de/ueber-uns/gesundheitspolitisches-engagement/insan-bayern/schnittstelle-116117-und-112)
+
+Fontes locais verificadas em 17 de novembro de 2026. Consulte os links para regras, vagas e preços atuais.
+
+---
+
+Source: https://germandex.com/pt/augsburg/medical
+
+Language: pt
+
+
+# Augsburg - Esporte universitário em Augsburg
+
+Consulte a programação atual do Hochschulsport. A inscrição é on-line. Confira requisitos, taxas e datas de reserva antes de se inscrever.
+
+[Hochschulsport Augsburg](https://hsa.sport.uni-augsburg.de/index.php/en/)
+
+[Hochschulsport: AGB](https://hsa.sport.uni-augsburg.de/index.php/en/terms-conditions)
+
+Fontes locais verificadas em 17 de novembro de 2026. Consulte os links para regras, vagas e preços atuais.
+
+---
+
+Source: https://germandex.com/pt/augsburg/sports
+
+Language: pt
+
+
+# Augsburg - Restaurantes
+
+### Alimentação no campus em Augsburg
+
+A Mensa Universität Augsburg fica na Universitätsstraße 4. O cardápio inclui pratos vegetarianos e veganos. Consulte os cardápios atuais dos refeitórios da universidade e da THA.
+
+[Mensa Universität Augsburg](https://studierendenwerk-augsburg.de/mensen-und-cafeterien/mensa-an-der-universitaet-augsburg/)
+
+[Studierendenwerk Augsburg: Menüs](https://studierendenwerk-augsburg.de/speiseplaene/)
+
+Fora do campus: ainda não verificamos nenhum restaurante para este guia de Augsburg em uma fonte primária. Preferimos não listar nenhum a adivinhar.
+
+Fontes locais verificadas em 17 de novembro de 2026. Consulte os links para regras, vagas e preços atuais.
+
+---
+
+Source: https://germandex.com/pt/augsburg/restaurants
+
+Language: pt
+
+
+# Augsburg - Conhecer pessoas em Augsburg
+
+A universidade lista atividades da ESN, um programa de colegas tutores, noites culturais e oportunidades de intercâmbio linguístico. Confira o programa atual e quem pode participar.
+
+[Universität Augsburg](https://www.aaa.uni-augsburg.de/en/incoming/intercultural)
+
+Fontes locais verificadas em 17 de novembro de 2026. Consulte os links para regras, vagas e preços atuais.
+
+---
+
+Source: https://germandex.com/pt/augsburg/party
+
+Language: pt
+
+
+# Augsburg - Supermercados
+
+[Supermercados](https://germandex.com/pt/germany/groceries)
+
+### Stadtmarkt Augsburg
+
+O mercado municipal tem produtos frescos, produtos regionais e barracas de almoço. Há entradas na Fuggerstraße e na Annastraße, entre outras. Confira os horários atuais no site da cidade.
+
+[Stadtmarkt Augsburg](https://www.augsburg.de/freizeit/feste-und-maerkte/stadtmarkt)
+
+Fontes locais verificadas em 17 de novembro de 2026. Consulte os links para regras, vagas e preços atuais.
+
+---
+
+Source: https://germandex.com/pt/augsburg/groceries
 
 Language: pt
 

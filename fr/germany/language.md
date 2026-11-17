@@ -148,6 +148,16 @@ Cours d'allemand en parallèle des études pour les étudiants inscrits. Il faut
 
 L'université populaire de la ville propose un conseil linguistique et un test de niveau en ligne gratuit. Les cours d'allemand n'admettent pas de séance d'essai : inscrivez-vous à l'avance.
 
+## Augsburg
+
+### Pour les étudiants en échange à THA : cours d’allemand
+
+THA mentionne un cours intensif d’allemand dans ses informations d’arrivée pour les étudiants en échange. Vérifiez l’offre actuelle, les conditions et l’inscription auprès de THA.
+
+[THA](https://www.tha.de/en/studies/international-opportunities/your-way-to-augsburg/exchange-students/)
+
+Sources locales vérifiées le 17 novembre 2026. Consultez les liens pour les règles, disponibilités et tarifs actuels.
+
 ## Tübingen
 
 ### [Uni Tübingen](https://uni-tuebingen.de/international/sprachen-lernen/deutschkurse/) Deutsch als Fremdsprache

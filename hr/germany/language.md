@@ -148,6 +148,16 @@ Tečajevi njemačkog uz studij za upisane studente. Prije tečaja trebaš razins
 
 Gradsko učilište za odrasle nudi jezično savjetovanje i besplatan online test razine. Tečajevi njemačkog ne dopuštaju probno pohađanje, pa se prijavi unaprijed.
 
+## Augsburg
+
+### Za studente na razmjeni THA: njemački jezik
+
+THA u informacijama o dolasku za studente na razmjeni navodi intenzivan tečaj njemačkog. Kod THA provjerite aktualnu ponudu, uvjete i prijavu.
+
+[THA](https://www.tha.de/en/studies/international-opportunities/your-way-to-augsburg/exchange-students/)
+
+Lokalni izvori provjereni 17. studenoga 2026. Aktualna pravila, raspoloživost i cijene provjerite na poveznicama.
+
 ## Tübingen
 
 ### [Uni Tübingen](https://uni-tuebingen.de/international/sprachen-lernen/deutschkurse/) Deutsch als Fremdsprache

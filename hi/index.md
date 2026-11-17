@@ -16,6 +16,7 @@
 - [म्यूंस्टर](https://germandex.com/hi/muenster/admin.md)
 - [एर्लांगेन](https://germandex.com/hi/erlangen/admin.md)
 - [टुबिंगन](https://germandex.com/hi/tuebingen/admin.md)
+- [Augsburg](https://germandex.com/hi/augsburg/admin.md)
 
 ---
 

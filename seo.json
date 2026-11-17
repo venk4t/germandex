@@ -28,7 +28,12 @@
       "/germany/health-insurance": "Health Insurance in Germany: Statutory vs Private for Students",
       "/germany/liability-insurance": "Liability Insurance (Haftpflicht) in Germany: What It Covers",
       "/germany/sim-card": "SIM Cards in Germany: Prepaid Options for New Arrivals",
-      "/germany/schufa": "SCHUFA Explained: Germany's Credit Record for Students"
+      "/germany/schufa": "SCHUFA Explained: Germany's Credit Record for Students",
+      "/augsburg/restaurants": "Campus dining in Augsburg | germandex",
+      "/augsburg/party": "Meet people in Augsburg | germandex",
+      "/augsburg/groceries": "Stadtmarkt Augsburg | germandex",
+      "/augsburg/admin": "Register your Augsburg address | germandex",
+      "/augsburg/sports": "University sport in Augsburg | germandex"
     },
     "fr": {
       "home": "Guides de démarrage pour étudiants en Allemagne | germandex",
@@ -54,7 +59,12 @@
       "/germany/health-insurance": "Assurance maladie en Allemagne : publique ou privée pour les étudiants",
       "/germany/liability-insurance": "Assurance responsabilité civile (Haftpflicht) en Allemagne : ce qu'elle couvre",
       "/germany/sim-card": "Cartes SIM en Allemagne : options prépayées pour les nouveaux arrivants",
-      "/germany/schufa": "SCHUFA expliquée : le dossier de crédit allemand"
+      "/germany/schufa": "SCHUFA expliquée : le dossier de crédit allemand",
+      "/augsburg/restaurants": "Manger sur le campus à Augsburg | germandex",
+      "/augsburg/party": "Rencontrer du monde à Augsburg | germandex",
+      "/augsburg/groceries": "Stadtmarkt Augsburg | germandex",
+      "/augsburg/admin": "Déclarer votre adresse à Augsburg | germandex",
+      "/augsburg/sports": "Sport universitaire à Augsburg | germandex"
     },
     "pt": {
       "home": "Guias de início para estudantes na Alemanha | germandex",
@@ -80,7 +90,12 @@
       "/germany/health-insurance": "Seguro de saúde na Alemanha: público ou privado para estudantes",
       "/germany/liability-insurance": "Seguro de responsabilidade civil (Haftpflicht) na Alemanha: o que cobre",
       "/germany/sim-card": "Cartões SIM na Alemanha: opções pré-pagas para recém-chegados",
-      "/germany/schufa": "SCHUFA explicada: o registro de crédito da Alemanha"
+      "/germany/schufa": "SCHUFA explicada: o registro de crédito da Alemanha",
+      "/augsburg/restaurants": "Alimentação no campus em Augsburg | germandex",
+      "/augsburg/party": "Conhecer pessoas em Augsburg | germandex",
+      "/augsburg/groceries": "Stadtmarkt Augsburg | germandex",
+      "/augsburg/admin": "Registre seu endereço em Augsburg | germandex",
+      "/augsburg/sports": "Esporte universitário em Augsburg | germandex"
     },
     "es": {
       "home": "Guías de inicio para estudiantes en Alemania | germandex",
@@ -106,7 +121,12 @@
       "/germany/health-insurance": "Seguro de salud en Alemania: público o privado para estudiantes",
       "/germany/liability-insurance": "Seguro de responsabilidad civil (Haftpflicht) en Alemania: qué cubre",
       "/germany/sim-card": "Tarjetas SIM en Alemania: opciones de prepago para recién llegados",
-      "/germany/schufa": "SCHUFA explicada: el historial crediticio de Alemania"
+      "/germany/schufa": "SCHUFA explicada: el historial crediticio de Alemania",
+      "/augsburg/restaurants": "Comer en el campus de Augsburg | germandex",
+      "/augsburg/party": "Conocer gente en Augsburg | germandex",
+      "/augsburg/groceries": "Stadtmarkt Augsburg | germandex",
+      "/augsburg/admin": "Empadrónate en Augsburg | germandex",
+      "/augsburg/sports": "Deporte universitario en Augsburg | germandex"
     },
     "id": {
       "home": "Panduan Awal untuk Mahasiswa di Jerman | germandex",
@@ -132,7 +152,12 @@
       "/germany/health-insurance": "Asuransi Kesehatan di Jerman: Publik vs Swasta untuk Pelajar",
       "/germany/liability-insurance": "Asuransi Tanggung Gugat (Haftpflicht) di Jerman: Apa yang Ditanggung",
       "/germany/sim-card": "Kartu SIM di Jerman: Opsi Prabayar untuk Pendatang Baru",
-      "/germany/schufa": "SCHUFA Dijelaskan: Catatan Kredit Jerman"
+      "/germany/schufa": "SCHUFA Dijelaskan: Catatan Kredit Jerman",
+      "/augsburg/restaurants": "Makan di kampus Augsburg | germandex",
+      "/augsburg/party": "Berkenalan dengan orang di Augsburg | germandex",
+      "/augsburg/groceries": "Stadtmarkt Augsburg | germandex",
+      "/augsburg/admin": "Daftarkan alamat Augsburg Anda | germandex",
+      "/augsburg/sports": "Olahraga universitas di Augsburg | germandex"
     },
     "tr": {
       "home": "Almanya'daki Öğrenciler için Başlangıç Rehberleri | germandex",
@@ -158,7 +183,12 @@
       "/germany/health-insurance": "Almanya'da Sağlık Sigortası: Öğrenciler için Yasal ve Özel",
       "/germany/liability-insurance": "Almanya'da Sorumluluk Sigortası (Haftpflicht): Neleri Kapsar",
       "/germany/sim-card": "Almanya'da SIM Kartlar: Yeni Gelenler için Ön Ödemeli Seçenekler",
-      "/germany/schufa": "SCHUFA Açıklandı: Almanya'nın Kredi Kaydı"
+      "/germany/schufa": "SCHUFA Açıklandı: Almanya'nın Kredi Kaydı",
+      "/augsburg/restaurants": "Augsburg’da kampüste yemek | germandex",
+      "/augsburg/party": "Augsburg’da insanlarla tanışın | germandex",
+      "/augsburg/groceries": "Stadtmarkt Augsburg | germandex",
+      "/augsburg/admin": "Augsburg adresinizi kaydettirin | germandex",
+      "/augsburg/sports": "Augsburg’da üniversite sporu | germandex"
     },
     "hr": {
       "home": "Početni vodiči za studente u Njemačkoj | germandex",
@@ -184,7 +214,12 @@
       "/germany/health-insurance": "Zdravstveno osiguranje u Njemačkoj: obvezno ili privatno za studente",
       "/germany/liability-insurance": "Osiguranje od odgovornosti (Haftpflicht) u Njemačkoj: što pokriva",
       "/germany/sim-card": "SIM kartice u Njemačkoj: prepaid opcije za novopridošle",
-      "/germany/schufa": "SCHUFA objašnjena: njemačka kreditna evidencija"
+      "/germany/schufa": "SCHUFA objašnjena: njemačka kreditna evidencija",
+      "/augsburg/restaurants": "Prehrana na kampusu u Augsburg | germandex",
+      "/augsburg/party": "Upoznajte ljude u Augsburg | germandex",
+      "/augsburg/groceries": "Stadtmarkt Augsburg | germandex",
+      "/augsburg/admin": "Prijavite adresu u Augsburg | germandex",
+      "/augsburg/sports": "Sveučilišni sport u Augsburg | germandex"
     },
     "sl": {
       "home": "Začetni vodniki za študente v Nemčiji | germandex",
@@ -210,7 +245,12 @@
       "/germany/health-insurance": "Zdravstveno zavarovanje v Nemčiji: obvezno ali zasebno za študente",
       "/germany/liability-insurance": "Zavarovanje odgovornosti (Haftpflicht) v Nemčiji: kaj krije",
       "/germany/sim-card": "SIM kartice v Nemčiji: predplačniške možnosti za novopridošle",
-      "/germany/schufa": "SCHUFA razložena: nemška kreditna evidenca"
+      "/germany/schufa": "SCHUFA razložena: nemška kreditna evidenca",
+      "/augsburg/restaurants": "Prehrana v kampusu v Augsburg | germandex",
+      "/augsburg/party": "Spoznajte ljudi v Augsburg | germandex",
+      "/augsburg/groceries": "Stadtmarkt Augsburg | germandex",
+      "/augsburg/admin": "Prijavite naslov v Augsburg | germandex",
+      "/augsburg/sports": "Univerzitetni šport v Augsburg | germandex"
     },
     "zh": {
       "home": "德国留学生入门指南 | germandex",
@@ -236,7 +276,12 @@
       "/germany/health-insurance": "德国医疗保险：学生的公立与私立保险",
       "/germany/liability-insurance": "德国责任险（Haftpflicht）：承保范围",
       "/germany/sim-card": "德国 SIM 卡：新来者的预付选项",
-      "/germany/schufa": "SCHUFA 详解：德国的信用记录"
+      "/germany/schufa": "SCHUFA 详解：德国的信用记录",
+      "/augsburg/restaurants": "Augsburg 校园用餐 | germandex",
+      "/augsburg/party": "在 Augsburg 结识朋友 | germandex",
+      "/augsburg/groceries": "Stadtmarkt Augsburg | germandex",
+      "/augsburg/admin": "登记你的 Augsburg 住址 | germandex",
+      "/augsburg/sports": "Augsburg 大学体育 | germandex"
     },
     "hi": {
       "home": "जर्मनी में छात्रों के लिए स्टार्टर गाइड | germandex",
@@ -262,7 +307,12 @@
       "/germany/health-insurance": "जर्मनी में हेल्थ इंश्योरेंस: छात्रों के लिए सार्वजनिक बनाम प्राइवेट",
       "/germany/liability-insurance": "जर्मनी में लायबिलिटी इंश्योरेंस (Haftpflicht): क्या कवर होता है",
       "/germany/sim-card": "जर्मनी में SIM कार्ड: नए आने वालों के लिए प्रीपेड विकल्प",
-      "/germany/schufa": "SCHUFA समझाई गई: जर्मनी का क्रेडिट रिकॉर्ड"
+      "/germany/schufa": "SCHUFA समझाई गई: जर्मनी का क्रेडिट रिकॉर्ड",
+      "/augsburg/restaurants": "Augsburg में कैंपस का भोजन | germandex",
+      "/augsburg/party": "Augsburg में लोगों से मिलें | germandex",
+      "/augsburg/groceries": "Stadtmarkt Augsburg | germandex",
+      "/augsburg/admin": "Augsburg में अपना पता पंजीकृत करें | germandex",
+      "/augsburg/sports": "Augsburg में विश्वविद्यालय खेल | germandex"
     },
     "ta": {
       "home": "ஜெர்மனியில் மாணவர்களுக்கான தொடக்க வழிகாட்டிகள் | germandex",
@@ -288,7 +338,12 @@
       "/germany/health-insurance": "ஜெர்மனியில் சுகாதாரக் காப்பீடு: மாணவர்களுக்கு அரசு மற்றும் தனியார்",
       "/germany/liability-insurance": "ஜெர்மனியில் பொறுப்புக் காப்பீடு (Haftpflicht): என்ன கவர்கிறது",
       "/germany/sim-card": "ஜெர்மனியில் SIM கார்டுகள்: புதிதாக வருவோருக்கான ப்ரீபெய்ட் விருப்பங்கள்",
-      "/germany/schufa": "SCHUFA விளக்கம்: ஜெர்மனியின் கடன் பதிவு"
+      "/germany/schufa": "SCHUFA விளக்கம்: ஜெர்மனியின் கடன் பதிவு",
+      "/augsburg/restaurants": "Augsburg வளாக உணவு | germandex",
+      "/augsburg/party": "Augsburg இல் நண்பர்களைச் சந்திக்கவும் | germandex",
+      "/augsburg/groceries": "Stadtmarkt Augsburg | germandex",
+      "/augsburg/admin": "Augsburg முகவரியைப் பதிவு செய்யுங்கள் | germandex",
+      "/augsburg/sports": "Augsburg பல்கலைக்கழக விளையாட்டு | germandex"
     },
     "th": {
       "home": "คู่มือเริ่มต้นสำหรับนักศึกษาในเยอรมนี | germandex",
@@ -314,7 +369,12 @@
       "/germany/health-insurance": "ประกันสุขภาพในเยอรมนี: สาธารณะกับเอกชนสำหรับนักศึกษา",
       "/germany/liability-insurance": "ประกันความรับผิด (Haftpflicht) ในเยอรมนี: ครอบคลุมอะไรบ้าง",
       "/germany/sim-card": "ซิมการ์ดในเยอรมนี: ตัวเลือกเติมเงินสำหรับผู้มาใหม่",
-      "/germany/schufa": "อธิบาย SCHUFA: บันทึกเครดิตของเยอรมนี"
+      "/germany/schufa": "อธิบาย SCHUFA: บันทึกเครดิตของเยอรมนี",
+      "/augsburg/restaurants": "อาหารในมหาวิทยาลัยที่ Augsburg | germandex",
+      "/augsburg/party": "พบปะผู้คนใน Augsburg | germandex",
+      "/augsburg/groceries": "Stadtmarkt Augsburg | germandex",
+      "/augsburg/admin": "ลงทะเบียนที่อยู่ใน Augsburg | germandex",
+      "/augsburg/sports": "กีฬามหาวิทยาลัยใน Augsburg | germandex"
     }
   },
   "D": {
@@ -345,7 +405,91 @@
     "/germany/health-insurance": "Health insurance in Germany explained: statutory vs private cover, the student rate, and the enrolment confirmation your university needs.",
     "/germany/liability-insurance": "Private liability insurance (Haftpflicht) in Germany: what it covers, what to check before buying, and our editorial pick.",
     "/germany/sim-card": "SIM cards in Germany: why prepaid beats a contract when you arrive, the one-payment yearly option, and monthly alternatives.",
-    "/germany/schufa": "What SCHUFA is, why landlords ask for it, and how to get your free data copy."
+    "/germany/schufa": "What SCHUFA is, why landlords ask for it, and how to get your free data copy.",
+    "en": {
+      "/augsburg/restaurants": "Mensa Universität Augsburg is at Universitätsstraße 4. Its menu includes vegetarian and vegan dishes. Check the current menus for the university and THA dining halls.",
+      "/augsburg/party": "The university lists ESN activities, a buddy programme, cultural evenings and language tandem opportunities. Check the current programme and who can take part.",
+      "/augsburg/groceries": "The city market has fresh produce, regional goods and lunch stalls. Entrances include Fuggerstraße and Annastraße. Check the city page for current opening times.",
+      "/augsburg/admin": "Register within two weeks of moving in. Registration is free. Bring your ID or passport and your Wohnungsgeberbestätigung. See the city page for the procedure and appointment options.",
+      "/augsburg/sports": "Browse the current Hochschulsport programme. Course registration is online. Check eligibility, fees and booking dates for your course before registering."
+    },
+    "fr": {
+      "/augsburg/restaurants": "La Mensa Universität Augsburg se trouve Universitätsstraße 4. Elle propose des plats végétariens et végétaliens. Consultez les menus actuels des restaurants universitaires de l’université et de THA.",
+      "/augsburg/party": "L’université répertorie des activités ESN, un programme de parrainage, des soirées culturelles et des tandems linguistiques. Vérifiez le programme actuel et les conditions de participation.",
+      "/augsburg/groceries": "Le marché municipal propose des produits frais, des produits régionaux et des stands de restauration. Des entrées se trouvent notamment Fuggerstraße et Annastraße. Vérifiez les horaires sur le site municipal.",
+      "/augsburg/admin": "Déclarez votre adresse dans les deux semaines suivant votre emménagement. La démarche est gratuite. Munissez-vous de votre carte d’identité ou passeport et de votre Wohnungsgeberbestätigung. Consultez le site municipal pour la procédure et les rendez-vous.",
+      "/augsburg/sports": "Consultez le programme actuel du Hochschulsport. L’inscription se fait en ligne. Vérifiez les conditions d’accès, frais et dates de réservation avant de vous inscrire."
+    },
+    "es": {
+      "/augsburg/restaurants": "La Mensa Universität Augsburg está en Universitätsstraße 4. Ofrece platos vegetarianos y veganos. Consulta los menús actuales de los comedores de la universidad y THA.",
+      "/augsburg/party": "La universidad anuncia actividades de ESN, un programa de acompañamiento, veladas culturales y tándems lingüísticos. Comprueba el programa actual y quién puede participar.",
+      "/augsburg/groceries": "El mercado municipal tiene productos frescos, productos regionales y puestos de comida. Hay entradas en Fuggerstraße y Annastraße, entre otras calles. Consulta los horarios actuales en la web municipal.",
+      "/augsburg/admin": "Registra tu domicilio en las dos semanas siguientes a la mudanza. Es gratuito. Lleva tu documento de identidad o pasaporte y la Wohnungsgeberbestätigung. Consulta el trámite y las citas en la web municipal.",
+      "/augsburg/sports": "Consulta el programa actual de Hochschulsport. La inscripción es en línea. Comprueba los requisitos, las tarifas y las fechas de reserva antes de inscribirte."
+    },
+    "pt": {
+      "/augsburg/restaurants": "A Mensa Universität Augsburg fica na Universitätsstraße 4. O cardápio inclui pratos vegetarianos e veganos. Consulte os cardápios atuais dos refeitórios da universidade e da THA.",
+      "/augsburg/party": "A universidade lista atividades da ESN, um programa de colegas tutores, noites culturais e oportunidades de intercâmbio linguístico. Confira o programa atual e quem pode participar.",
+      "/augsburg/groceries": "O mercado municipal tem produtos frescos, produtos regionais e barracas de almoço. Há entradas na Fuggerstraße e na Annastraße, entre outras. Confira os horários atuais no site da cidade.",
+      "/augsburg/admin": "Registre-se em até duas semanas após a mudança. O registro é gratuito. Leve seu documento de identidade ou passaporte e a Wohnungsgeberbestätigung. Consulte o procedimento e os agendamentos no site da cidade.",
+      "/augsburg/sports": "Consulte a programação atual do Hochschulsport. A inscrição é on-line. Confira requisitos, taxas e datas de reserva antes de se inscrever."
+    },
+    "tr": {
+      "/augsburg/restaurants": "Mensa Universität Augsburg, Universitätsstraße 4 adresindedir. Menüsünde vejetaryen ve vegan yemekler bulunur. Üniversite ve THA yemekhanelerinin güncel menülerini kontrol edin.",
+      "/augsburg/party": "Üniversite ESN etkinliklerini, arkadaşlık programını, kültür akşamlarını ve dil tandemi olanaklarını listeliyor. Güncel programı ve kimlerin katılabileceğini kontrol edin.",
+      "/augsburg/groceries": "Şehir pazarında taze ürünler, yöresel ürünler ve öğle yemeği tezgâhları bulunur. Girişler arasında Fuggerstraße ve Annastraße yer alır. Güncel saatler için belediyenin sayfasına bakın.",
+      "/augsburg/admin": "Taşındıktan sonra iki hafta içinde adres kaydı yaptırın. İşlem ücretsizdir. Kimlik veya pasaportunuzu ve Wohnungsgeberbestätigung belgenizi getirin. İşlem ve randevu seçenekleri için belediyenin sayfasına bakın.",
+      "/augsburg/sports": "Güncel Hochschulsport programına bakın. Kurs kaydı çevrim içidir. Kayıttan önce katılım koşullarını, ücretleri ve rezervasyon tarihlerini kontrol edin."
+    },
+    "id": {
+      "/augsburg/restaurants": "Mensa Universität Augsburg berada di Universitätsstraße 4. Menunya mencakup hidangan vegetarian dan vegan. Periksa menu terbaru kantin universitas dan THA.",
+      "/augsburg/party": "Universitas mencantumkan kegiatan ESN, program pendamping, malam budaya dan kesempatan tandem bahasa. Periksa program terbaru dan siapa yang boleh ikut.",
+      "/augsburg/groceries": "Pasar kota menyediakan bahan segar, produk regional dan kios makan siang. Pintu masuk termasuk Fuggerstraße dan Annastraße. Periksa jam buka terbaru di situs kota.",
+      "/augsburg/admin": "Daftarkan alamat dalam dua minggu setelah pindah. Pendaftaran gratis. Bawa kartu identitas atau paspor dan Wohnungsgeberbestätigung. Lihat prosedur dan pilihan janji temu di situs kota.",
+      "/augsburg/sports": "Lihat program Hochschulsport terbaru. Pendaftaran kursus dilakukan daring. Periksa kelayakan, biaya dan tanggal pemesanan sebelum mendaftar."
+    },
+    "zh": {
+      "/augsburg/restaurants": "Mensa Universität Augsburg 位于 Universitätsstraße 4。菜单包括蛋奶素和纯素菜品。请查看大学和 THA 食堂的最新菜单。",
+      "/augsburg/party": "大学列出了 ESN 活动、伙伴计划、文化之夜和语言互助机会。请确认最新活动和参加资格。",
+      "/augsburg/groceries": "市集有新鲜农产品、当地商品和午餐摊位。入口包括 Fuggerstraße 和 Annastraße。最新营业时间请查看市政府页面。",
+      "/augsburg/admin": "搬入后两周内办理住址登记。登记免费。携带身份证或护照及 Wohnungsgeberbestätigung。办理流程和预约方式请查看市政府页面。",
+      "/augsburg/sports": "浏览最新 Hochschulsport 项目。课程在线报名。报名前请确认参加资格、费用和报名日期。"
+    },
+    "hi": {
+      "/augsburg/restaurants": "Mensa Universität Augsburg, Universitätsstraße 4 पर है। मेनू में शाकाहारी और वीगन व्यंजन हैं। विश्वविद्यालय और THA की कैंटीनों के वर्तमान मेनू देखें।",
+      "/augsburg/party": "विश्वविद्यालय ESN गतिविधियाँ, बडी कार्यक्रम, सांस्कृतिक शामें और भाषा टैंडम के अवसर सूचीबद्ध करता है। वर्तमान कार्यक्रम और भाग लेने की पात्रता जाँचें।",
+      "/augsburg/groceries": "शहर के बाजार में ताजी उपज, स्थानीय सामान और दोपहर के भोजन के स्टॉल हैं। प्रवेश द्वारों में Fuggerstraße और Annastraße शामिल हैं। वर्तमान समय के लिए शहर की वेबसाइट देखें।",
+      "/augsburg/admin": "घर बदलने के दो सप्ताह के भीतर पता पंजीकृत करें। यह निःशुल्क है। पहचान पत्र या पासपोर्ट और Wohnungsgeberbestätigung लाएँ। प्रक्रिया और अपॉइंटमेंट के लिए शहर की वेबसाइट देखें।",
+      "/augsburg/sports": "Hochschulsport का वर्तमान कार्यक्रम देखें। पाठ्यक्रमों का पंजीकरण ऑनलाइन होता है। पंजीकरण से पहले पात्रता, शुल्क और बुकिंग की तारीखें जाँचें।"
+    },
+    "ta": {
+      "/augsburg/restaurants": "Mensa Universität Augsburg, Universitätsstraße 4 இல் உள்ளது. சைவ மற்றும் வீகன் உணவுகள் உள்ளன. பல்கலைக்கழகம் மற்றும் THA உணவகங்களின் தற்போதைய பட்டியலைப் பாருங்கள்.",
+      "/augsburg/party": "பல்கலைக்கழகம் ESN செயல்பாடுகள், நண்பர் திட்டம், கலாச்சார மாலைகள் மற்றும் மொழிப் பரிமாற்ற வாய்ப்புகளைப் பட்டியலிடுகிறது. தற்போதைய நிகழ்ச்சிகளையும் பங்கேற்கும் தகுதியையும் சரிபார்க்கவும்.",
+      "/augsburg/groceries": "நகரச் சந்தையில் புதிய விளைபொருட்கள், உள்ளூர் பொருட்கள் மற்றும் மதிய உணவுக் கடைகள் உள்ளன. Fuggerstraße மற்றும் Annastraße வழியாகவும் நுழையலாம். தற்போதைய நேரத்திற்கு நகரப் பக்கத்தைப் பார்க்கவும்.",
+      "/augsburg/admin": "குடியேறிய இரண்டு வாரங்களுக்குள் முகவரியைப் பதிவு செய்யுங்கள். பதிவு இலவசம். அடையாள அட்டை அல்லது கடவுச்சீட்டு மற்றும் Wohnungsgeberbestätigung கொண்டு செல்லுங்கள். நடைமுறை மற்றும் முன்பதிவுக்கு நகர இணையப் பக்கத்தைப் பார்க்கவும்.",
+      "/augsburg/sports": "தற்போதைய Hochschulsport நிகழ்ச்சிகளைப் பாருங்கள். வகுப்புப் பதிவு இணையத்தில் நடைபெறுகிறது. பதிவுக்கு முன் தகுதி, கட்டணம் மற்றும் பதிவு தேதிகளைச் சரிபார்க்கவும்."
+    },
+    "th": {
+      "/augsburg/restaurants": "Mensa Universität Augsburg อยู่ที่ Universitätsstraße 4 มีอาหารมังสวิรัติและวีแกน ดูเมนูปัจจุบันของโรงอาหารมหาวิทยาลัยและ THA",
+      "/augsburg/party": "มหาวิทยาลัยระบุกิจกรรม ESN โครงการบัดดี ค่ำคืนวัฒนธรรม และการจับคู่แลกเปลี่ยนภาษา ตรวจสอบโปรแกรมปัจจุบันและผู้ที่เข้าร่วมได้",
+      "/augsburg/groceries": "ตลาดเมืองมีผักผลไม้สด สินค้าท้องถิ่น และแผงอาหารกลางวัน ทางเข้าอยู่ที่ Fuggerstraße และ Annastraße เป็นต้น ตรวจสอบเวลาเปิดปัจจุบันจากเว็บไซต์เมือง",
+      "/augsburg/admin": "ลงทะเบียนภายในสองสัปดาห์หลังย้ายเข้า ไม่มีค่าธรรมเนียม นำบัตรประจำตัวหรือหนังสือเดินทางและ Wohnungsgeberbestätigung ไปด้วย ดูขั้นตอนและการนัดหมายจากเว็บไซต์เมือง",
+      "/augsburg/sports": "ดูโปรแกรม Hochschulsport ปัจจุบัน ลงทะเบียนหลักสูตรทางออนไลน์ ตรวจสอบคุณสมบัติ ค่าธรรมเนียม และวันจองก่อนสมัคร"
+    },
+    "hr": {
+      "/augsburg/restaurants": "Mensa Universität Augsburg nalazi se na Universitätsstraße 4. Jelovnik uključuje vegetarijanska i veganska jela. Provjerite aktualne jelovnike sveučilišnih menzi i menzi THA.",
+      "/augsburg/party": "Sveučilište navodi aktivnosti ESN-a, program prijatelja, kulturne večeri i jezične tandeme. Provjerite aktualni program i tko može sudjelovati.",
+      "/augsburg/groceries": "Gradska tržnica nudi svježe namirnice, regionalne proizvode i štandove za ručak. Ulazi uključuju Fuggerstraße i Annastraße. Aktualno radno vrijeme provjerite na gradskoj stranici.",
+      "/augsburg/admin": "Prijavite adresu u roku od dva tjedna nakon useljenja. Prijava je besplatna. Ponesite osobnu iskaznicu ili putovnicu i Wohnungsgeberbestätigung. Postupak i termine provjerite na gradskoj stranici.",
+      "/augsburg/sports": "Pregledajte aktualni program Hochschulsport. Prijave za tečajeve su mrežne. Prije prijave provjerite uvjete, naknade i datume rezervacije."
+    },
+    "sl": {
+      "/augsburg/restaurants": "Mensa Universität Augsburg je na Universitätsstraße 4. Jedilnik vključuje vegetarijanske in veganske jedi. Preverite aktualne jedilnike univerzitetnih menz in menz THA.",
+      "/augsburg/party": "Univerza navaja dejavnosti ESN, program prijateljev, kulturne večere in jezikovne tandeme. Preverite aktualni program in kdo lahko sodeluje.",
+      "/augsburg/groceries": "Mestna tržnica ponuja sveže pridelke, regionalne izdelke in stojnice s kosili. Med vhodi sta Fuggerstraße in Annastraße. Aktualni odpiralni čas preverite na mestni strani.",
+      "/augsburg/admin": "Naslov prijavite v dveh tednih po vselitvi. Prijava je brezplačna. Prinesite osebno izkaznico ali potni list in Wohnungsgeberbestätigung. Postopek in termine preverite na mestni strani.",
+      "/augsburg/sports": "Oglejte si aktualni program Hochschulsport. Prijava na tečaje poteka prek spleta. Pred prijavo preverite pogoje, stroške in datume rezervacij."
+    }
   },
   "CN": {
     "en": {
@@ -360,14 +504,16 @@
       "muenchen": "Munich",
       "muenster": "Münster",
       "erlangen": "Erlangen",
-      "tuebingen": "Tübingen"
+      "tuebingen": "Tübingen",
+      "augsburg": "Augsburg"
     },
     "fr": {
       "aachen": "Aix-la-Chapelle",
       "koeln": "Cologne",
       "muenchen": "Munich",
       "frankfurt": "Francfort",
-      "hamburg": "Hambourg"
+      "hamburg": "Hambourg",
+      "augsburg": "Augsburg"
     },
     "es": {
       "aachen": "Aquisgrán",
@@ -375,21 +521,25 @@
       "muenchen": "Múnich",
       "frankfurt": "Fráncfort",
       "hamburg": "Hamburgo",
-      "tuebingen": "Tubinga"
+      "tuebingen": "Tubinga",
+      "augsburg": "Augsburg"
     },
     "pt": {
       "koeln": "Colônia",
       "muenchen": "Munique",
       "hamburg": "Hamburgo",
-      "tuebingen": "Tubinga"
+      "tuebingen": "Tubinga",
+      "augsburg": "Augsburg"
     },
     "tr": {
       "koeln": "Köln",
-      "muenchen": "Münih"
+      "muenchen": "Münih",
+      "augsburg": "Augsburg"
     },
     "id": {
       "koeln": "Köln",
-      "muenchen": "München"
+      "muenchen": "München",
+      "augsburg": "Augsburg"
     },
     "zh": {
       "aachen": "亚琛",
@@ -403,7 +553,8 @@
       "muenchen": "慕尼黑",
       "muenster": "明斯特",
       "erlangen": "埃尔兰根",
-      "tuebingen": "图宾根"
+      "tuebingen": "图宾根",
+      "augsburg": "Augsburg"
     },
     "hi": {
       "aachen": "आखेन",
@@ -417,7 +568,8 @@
       "muenchen": "म्यूनिख",
       "muenster": "म्यूंस्टर",
       "erlangen": "एर्लांगेन",
-      "tuebingen": "टुबिंगन"
+      "tuebingen": "टुबिंगन",
+      "augsburg": "Augsburg"
     },
     "ta": {
       "aachen": "ஆகன்",
@@ -431,7 +583,8 @@
       "muenchen": "மியூனிக்",
       "muenster": "மியூன்ஸ்டர்",
       "erlangen": "எர்லாங்கன்",
-      "tuebingen": "டூபிங்கன்"
+      "tuebingen": "டூபிங்கன்",
+      "augsburg": "Augsburg"
     },
     "th": {
       "aachen": "อาเคิน",
@@ -445,7 +598,14 @@
       "muenchen": "มิวนิก",
       "muenster": "มึนสเตอร์",
       "erlangen": "เออร์ลังเงิน",
-      "tuebingen": "ทือบิงเงิน"
+      "tuebingen": "ทือบิงเงิน",
+      "augsburg": "Augsburg"
+    },
+    "hr": {
+      "augsburg": "Augsburg"
+    },
+    "sl": {
+      "augsburg": "Augsburg"
     }
   }
 }

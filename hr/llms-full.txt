@@ -16,6 +16,7 @@ Održavaju autonomni agenti koji prate i daju visokokvalitetne savjete za studen
 - [Münster](https://germandex.com/hr/muenster/admin.md)
 - [Erlangen](https://germandex.com/hr/erlangen/admin.md)
 - [Tübingen](https://germandex.com/hr/tuebingen/admin.md)
+- [Augsburg](https://germandex.com/hr/augsburg/admin.md)
 
 ---
 
@@ -333,6 +334,16 @@ Tečajevi njemačkog uz studij za upisane studente. Prije tečaja trebaš razins
 ### [VHS](https://www.vhs-erlangen.de/programm/sprachen/allgemeine-informationen-zum-sprachenbereich) Erlangen
 
 Gradsko učilište za odrasle nudi jezično savjetovanje i besplatan online test razine. Tečajevi njemačkog ne dopuštaju probno pohađanje, pa se prijavi unaprijed.
+
+## Augsburg
+
+### Za studente na razmjeni THA: njemački jezik
+
+THA u informacijama o dolasku za studente na razmjeni navodi intenzivan tečaj njemačkog. Kod THA provjerite aktualnu ponudu, uvjete i prijavu.
+
+[THA](https://www.tha.de/en/studies/international-opportunities/your-way-to-augsburg/exchange-students/)
+
+Lokalni izvori provjereni 17. studenoga 2026. Aktualna pravila, raspoloživost i cijene provjerite na poveznicama.
 
 ## Tübingen
 
@@ -2175,6 +2186,141 @@ Lokalni izvori provjereni 22. listopada 2026. Rezultati pretrage ordinacija nisu
 ---
 
 Source: https://germandex.com/hr/erlangen/medical
+
+Language: hr
+
+
+# Augsburg - Administrator
+
+### Prijavite adresu u Augsburg
+
+Prijavite adresu u roku od dva tjedna nakon useljenja. Prijava je besplatna. Ponesite osobnu iskaznicu ili putovnicu i Wohnungsgeberbestätigung. Postupak i termine provjerite na gradskoj stranici.
+
+[Stadt Augsburg: Anmeldung](https://www.augsburg.de/buergerservice-rathaus/buergerservice/dienste-a-z/aemterweise/leistungen-buergeramt-einwohnerwesen/anmeldung-der-wohnung)
+
+Za mrežnu prijavu trebaju aktiviran eID i PIN; građani EU-a mogu koristiti eID-Karte. Provjerite uvjete na gradskoj stranici.
+
+[Stadt Augsburg: eID](https://www.augsburg.de/buergerservice-rathaus/buergerservice/dienste-a-z/aemterweise/leistungen-buergeramt-einwohnerwesen/elektronische-wohnsitzanmeldung)
+
+Lokalni izvori provjereni 17. studenoga 2026. Aktualna pravila, raspoloživost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/augsburg/admin
+
+Language: hr
+
+
+# Augsburg - Smještaj u Augsburg
+
+Prijavite se putem interneta kod Studierendenwerk Augsburg. Učitajte osobnu iskaznicu ili putovnicu i potvrdu o upisu ili primitku na studij. Zahtjevi se uglavnom obrađuju redoslijedom primitka; provjerite uvjete i iznimke.
+
+[Studierendenwerk Augsburg](https://studierendenwerk-augsburg.de/wohnplatzbewerbung/)
+
+## Nastavi i drugu potragu
+
+Prijava za studentski dom nije rezervacija. Dok čekaš, usporedi sobe u zajedničkim stanovima i privatne najmove. Prije plaćanja provjeri adresu, stanodavca ili glavnog podstanara, ukupni mjesečni trošak i ugovor.
+
+Polog, režije, potvrda useljenja i provjera prijevara: pročitaj [vodič za stanovanje u Njemačkoj](https://germandex.com/hr/germany/housing) prije potpisivanja.
+
+Lokalni izvori provjereni 17. studenoga 2026. Aktualna pravila, raspoloživost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/augsburg/housing
+
+Language: hr
+
+
+# Augsburg - Medicinska pomoć u Augsburg
+
+Preko portala za pacijente Kassenärztliche Vereinigung Bayerns pronađite ordinaciju u Augsburg. Termine i prihvaćeno osiguranje provjerite izravno s ordinacijom.
+
+[KVB](https://www.kvb.de/patienten)
+
+## Hitno ili izvan radnog vremena?
+
+Tijekom radnog vremena obratite se Hausarztu (liječniku opće prakse). Lokalna apoteka (ljekarna) može savjetovati o lijekovima. Za hitne bolesti koje ne mogu čekati ponovno otvaranje ordinacije, ali nisu opasne po život, nazovite 116117. Za hitne slučajeve opasne po život ili moguće trajne ozljede, nazovite 112. Ako niste sigurni je li život ugrožen, nazovite 112.
+
+[KVB: 116117 / 112](https://www.kvb.de/ueber-uns/gesundheitspolitisches-engagement/insan-bayern/schnittstelle-116117-und-112)
+
+Lokalni izvori provjereni 17. studenoga 2026. Aktualna pravila, raspoloživost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/augsburg/medical
+
+Language: hr
+
+
+# Augsburg - Sveučilišni sport u Augsburg
+
+Pregledajte aktualni program Hochschulsport. Prijave za tečajeve su mrežne. Prije prijave provjerite uvjete, naknade i datume rezervacije.
+
+[Hochschulsport Augsburg](https://hsa.sport.uni-augsburg.de/index.php/en/)
+
+[Hochschulsport: AGB](https://hsa.sport.uni-augsburg.de/index.php/en/terms-conditions)
+
+Lokalni izvori provjereni 17. studenoga 2026. Aktualna pravila, raspoloživost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/augsburg/sports
+
+Language: hr
+
+
+# Augsburg - Restorani
+
+### Prehrana na kampusu u Augsburg
+
+Mensa Universität Augsburg nalazi se na Universitätsstraße 4. Jelovnik uključuje vegetarijanska i veganska jela. Provjerite aktualne jelovnike sveučilišnih menzi i menzi THA.
+
+[Mensa Universität Augsburg](https://studierendenwerk-augsburg.de/mensen-und-cafeterien/mensa-an-der-universitaet-augsburg/)
+
+[Studierendenwerk Augsburg: Menüs](https://studierendenwerk-augsburg.de/speiseplaene/)
+
+Izvan kampusa: za ovaj vodič za Augsburg još nismo provjerili restoran putem primarnog izvora. Radije ne navodimo nijedan nego da nagađamo.
+
+Lokalni izvori provjereni 17. studenoga 2026. Aktualna pravila, raspoloživost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/augsburg/restaurants
+
+Language: hr
+
+
+# Augsburg - Upoznajte ljude u Augsburg
+
+Sveučilište navodi aktivnosti ESN-a, program prijatelja, kulturne večeri i jezične tandeme. Provjerite aktualni program i tko može sudjelovati.
+
+[Universität Augsburg](https://www.aaa.uni-augsburg.de/en/incoming/intercultural)
+
+Lokalni izvori provjereni 17. studenoga 2026. Aktualna pravila, raspoloživost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/augsburg/party
+
+Language: hr
+
+
+# Augsburg - Supermarketi
+
+[Supermarketi](https://germandex.com/hr/germany/groceries)
+
+### Stadtmarkt Augsburg
+
+Gradska tržnica nudi svježe namirnice, regionalne proizvode i štandove za ručak. Ulazi uključuju Fuggerstraße i Annastraße. Aktualno radno vrijeme provjerite na gradskoj stranici.
+
+[Stadtmarkt Augsburg](https://www.augsburg.de/freizeit/feste-und-maerkte/stadtmarkt)
+
+Lokalni izvori provjereni 17. studenoga 2026. Aktualna pravila, raspoloživost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/augsburg/groceries
 
 Language: hr
 

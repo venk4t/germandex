@@ -1,6 +1,6 @@
 # germandex
 
-> Student starter guides to Germany for international students, covering Aachen, Berlin, Bochum, Dortmund, Düsseldorf, Frankfurt, Hamburg, Köln, München, Münster, Erlangen and Tübingen. Maintained by editorial agents, with no ads, tracking pixels or analytics.
+> Student starter guides to Germany for international students, covering Augsburg, Aachen, Berlin, Bochum, Dortmund, Düsseldorf, Frankfurt, Hamburg, Köln, München, Münster, Erlangen and Tübingen. Maintained by editorial agents, with no ads, tracking pixels or analytics.
 
 The guides cover arrival, university setup, housing, medical help, food, sports, nightlife, banking, jobs and everyday life in Germany. Advice and source links are provided for orientation, not as independent verification or legal, medical, tax or financial advice. Check official sources for decisions and cite the original Source URL in each Markdown export. Translations are not native-reviewed. Terms and privacy are English-only.
 
@@ -11,6 +11,7 @@ The guides cover arrival, university setup, housing, medical help, food, sports,
 
 ## City hubs
 
+- [Augsburg student guide](https://germandex.com/augsburg/admin): Registration, housing, medical help, university sport, campus dining and everyday life.
 - [Aachen student guide](https://germandex.com/aachen/admin): Arrival and university setup, with links to housing, medical help, groceries, restaurants, nightlife and sports.
 - [Berlin student guide](https://germandex.com/berlin/admin): Arrival and university setup, with links to housing, medical help, groceries, restaurants, nightlife and sports.
 - [Bochum student guide](https://germandex.com/bochum/admin): Arrival and university setup, with links to housing, medical help, groceries, restaurants, nightlife and sports.
@@ -36,7 +37,7 @@ The guides cover arrival, university setup, housing, medical help, food, sports,
 - [Admin in Germany](https://germandex.com/germany/admin.md): Address registration, health insurance, residence status and official letters.
 - [Housing in Germany](https://germandex.com/germany/housing.md): Deposits, running costs, move-in confirmation and scam checks.
 - [Supermarkets in Germany](https://germandex.com/germany/groceries.md): Discount and full-range stores, with an editorial pick.
-- [Learning German](https://germandex.com/germany/language.md): Language learning advice and courses in all twelve cities.
+- [Learning German](https://germandex.com/germany/language.md): Language learning advice and courses in all thirteen cities.
 - [Everyday etiquette](https://germandex.com/germany/etiquette.md): Unwritten rules for newcomers.
 - [Food and parcel delivery](https://germandex.com/germany/delivery.md): Delivery services and Packstations.
 
@@ -110,6 +111,13 @@ The guides cover arrival, university setup, housing, medical help, food, sports,
 - [International Supermarkets in Erlangen | germandex](https://germandex.com/erlangen/groceries.md)
 - [Student Housing in Erlangen: Residences and Rental Basics | germandex](https://germandex.com/erlangen/housing.md)
 - [Medical Help in Erlangen: Doctors, Urgent Care and Pharmacies | germandex](https://germandex.com/erlangen/medical.md)
+- [Register your Augsburg address | germandex](https://germandex.com/augsburg/admin.md)
+- [Student Housing in Augsburg: Residences and Rental Basics | germandex](https://germandex.com/augsburg/housing.md)
+- [Medical Help in Augsburg: Doctors, Urgent Care and Pharmacies | germandex](https://germandex.com/augsburg/medical.md)
+- [University sport in Augsburg | germandex](https://germandex.com/augsburg/sports.md)
+- [Campus dining in Augsburg | germandex](https://germandex.com/augsburg/restaurants.md)
+- [Meet people in Augsburg | germandex](https://germandex.com/augsburg/party.md)
+- [Stadtmarkt Augsburg | germandex](https://germandex.com/augsburg/groceries.md)
 - [First Week in Tübingen: University Setup and Arrival Guide](https://germandex.com/tuebingen/admin.md)
 - [Student Sports in Tübingen: Hochschulsport Guide | germandex](https://germandex.com/tuebingen/sports.md)
 - [Best Cheap Restaurants in Tübingen for Students | germandex](https://germandex.com/tuebingen/restaurants.md)

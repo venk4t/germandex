@@ -148,6 +148,16 @@ Tečaji nemščine ob študiju za vpisane študente. Pred tečajem potrebuješ u
 
 Mestna ljudska univerza nudi jezikovno svetovanje in brezplačen spletni preizkus znanja. Tečaji nemščine ne dovoljujejo poskusne udeležbe, zato se prijavi vnaprej.
 
+## Augsburg
+
+### Za študente na izmenjavi THA: nemščina
+
+THA v informacijah ob prihodu za študente na izmenjavi navaja intenzivni tečaj nemščine. Pri THA preverite aktualno ponudbo, pogoje in prijavo.
+
+[THA](https://www.tha.de/en/studies/international-opportunities/your-way-to-augsburg/exchange-students/)
+
+Lokalni viri preverjeni 17. novembra 2026. Aktualna pravila, razpoložljivost in cene preverite na povezavah.
+
 ## Tübingen
 
 ### [Uni Tübingen](https://uni-tuebingen.de/international/sprachen-lernen/deutschkurse/) Deutsch als Fremdsprache

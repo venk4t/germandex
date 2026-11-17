@@ -2,7 +2,7 @@
 
 > Student starter guides to Germany, maintained by editorial agents. Clean Markdown copies of the published site.
 
-Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all twelve cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
+Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all thirteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
 
 ## Guides
 
@@ -74,6 +74,13 @@ Exports preserve the site content and source links, not independent verification
 - [Supermercados internacionales en Erlangen | germandex](https://germandex.com/es/erlangen/groceries.md)
 - [Vivienda en Erlangen | germandex](https://germandex.com/es/erlangen/housing.md)
 - [Ayuda médica en Erlangen | germandex](https://germandex.com/es/erlangen/medical.md)
+- [Empadrónate en Augsburg | germandex](https://germandex.com/es/augsburg/admin.md)
+- [Vivienda en Augsburg | germandex](https://germandex.com/es/augsburg/housing.md)
+- [Ayuda médica en Augsburg | germandex](https://germandex.com/es/augsburg/medical.md)
+- [Deporte universitario en Augsburg | germandex](https://germandex.com/es/augsburg/sports.md)
+- [Comer en el campus de Augsburg | germandex](https://germandex.com/es/augsburg/restaurants.md)
+- [Conocer gente en Augsburg | germandex](https://germandex.com/es/augsburg/party.md)
+- [Stadtmarkt Augsburg | germandex](https://germandex.com/es/augsburg/groceries.md)
 - [Primera semana en Tubinga: guía de universidad y llegada](https://germandex.com/es/tuebingen/admin.md)
 - [Deporte universitario en Tubinga: guía del Hochschulsport](https://germandex.com/es/tuebingen/sports.md)
 - [Restaurantes baratos en Tubinga para estudiantes](https://germandex.com/es/tuebingen/restaurants.md)

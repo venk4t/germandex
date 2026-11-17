@@ -148,6 +148,16 @@ TUM स्टूडेंट्स के लिए जर्मन कोर्
 
 शहर का वयस्क शिक्षा केंद्र भाषा सलाह और मुफ़्त ऑनलाइन स्तर परीक्षा देता है। जर्मन कोर्स में ट्रायल उपस्थिति नहीं मिलती, इसलिए पहले से पंजीकरण करें।
 
+## Augsburg
+
+### THA के एक्सचेंज छात्रों के लिए जर्मन पाठ्यक्रम
+
+THA एक्सचेंज छात्रों की आगमन जानकारी में जर्मन क्रैश कोर्स बताता है। वर्तमान कोर्स, पात्रता और पंजीकरण के विवरण THA से जाँचें।
+
+[THA](https://www.tha.de/en/studies/international-opportunities/your-way-to-augsburg/exchange-students/)
+
+स्थानीय स्रोत 17 नवंबर 2026 को जाँचे गए। वर्तमान नियम, उपलब्धता और कीमतों के लिए लिंक देखें।
+
 ## टुबिंगन
 
 ### [Uni Tübingen](https://uni-tuebingen.de/international/sprachen-lernen/deutschkurse/) Deutsch als Fremdsprache

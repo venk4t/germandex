@@ -148,6 +148,16 @@ Cursos de alemán paralelos a los estudios para estudiantes matriculados. Necesi
 
 El centro municipal de educación de adultos ofrece asesoramiento lingüístico y una prueba de nivel en línea gratuita. Los cursos de alemán no admiten clase de prueba, así que inscríbete con antelación.
 
+## Augsburg
+
+### Para estudiantes de intercambio de THA: cursos de alemán
+
+THA incluye un curso intensivo de alemán en su información de llegada para estudiantes de intercambio. Confirma con THA la oferta actual, los requisitos y la inscripción.
+
+[THA](https://www.tha.de/en/studies/international-opportunities/your-way-to-augsburg/exchange-students/)
+
+Fuentes locales comprobadas el 17 de noviembre de 2026. Consulta los enlaces para las normas, plazas y precios actuales.
+
 ## Tubinga
 
 ### [Uni Tübingen](https://uni-tuebingen.de/international/sprachen-lernen/deutschkurse/) Deutsch als Fremdsprache

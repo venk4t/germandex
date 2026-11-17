@@ -16,6 +16,7 @@
 - [明斯特](https://germandex.com/zh/muenster/admin.md)
 - [埃尔兰根](https://germandex.com/zh/erlangen/admin.md)
 - [图宾根](https://germandex.com/zh/tuebingen/admin.md)
+- [Augsburg](https://germandex.com/zh/augsburg/admin.md)
 
 ---
 
@@ -333,6 +334,16 @@ RWTH 语言中心。为国际学生开设 A1 到 C1 的德语课，学期中上�
 ### [VHS](https://www.vhs-erlangen.de/programm/sprachen/allgemeine-informationen-zum-sprachenbereich) Erlangen
 
 市立成人教育中心提供语言咨询和免费在线水平测试。德语课程不接受试听，请提前报名。
+
+## Augsburg
+
+### THA 交换生：德语课程
+
+THA 在交换生抵达信息中列有德语速成课程。请向 THA 确认最新课程、资格和报名详情。
+
+[THA](https://www.tha.de/en/studies/international-opportunities/your-way-to-augsburg/exchange-students/)
+
+本地来源于2026年11月17日核查。最新规定、名额和价格请查看所链接的页面。
 
 ## 图宾根
 
@@ -2175,6 +2186,141 @@ Uniklinikum Erlangen列出全天候急诊：外科在Krankenhausstr. 12（入口
 ---
 
 Source: https://germandex.com/zh/erlangen/medical
+
+Language: zh
+
+
+# Augsburg - 手续
+
+### 登记你的 Augsburg 住址
+
+搬入后两周内办理住址登记。登记免费。携带身份证或护照及 Wohnungsgeberbestätigung。办理流程和预约方式请查看市政府页面。
+
+[Stadt Augsburg: Anmeldung](https://www.augsburg.de/buergerservice-rathaus/buergerservice/dienste-a-z/aemterweise/leistungen-buergeramt-einwohnerwesen/anmeldung-der-wohnung)
+
+在线登记需要已激活的 eID 和 PIN；欧盟公民可以使用 eID-Karte。请在市政府页面确认资格。
+
+[Stadt Augsburg: eID](https://www.augsburg.de/buergerservice-rathaus/buergerservice/dienste-a-z/aemterweise/leistungen-buergeramt-einwohnerwesen/elektronische-wohnsitzanmeldung)
+
+本地来源于2026年11月17日核查。最新规定、名额和价格请查看所链接的页面。
+
+---
+
+Source: https://germandex.com/zh/augsburg/admin
+
+Language: zh
+
+
+# Augsburg - Augsburg 住房
+
+在线向 Studierendenwerk Augsburg 申请。上传身份证或护照以及在读或录取证明。申请通常按收到顺序处理；请先核对资格和例外规定。
+
+[Studierendenwerk Augsburg](https://studierendenwerk-augsburg.de/wohnplatzbewerbung/)
+
+## 同时继续寻找其他住房
+
+申请宿舍不等于订到房间。等待期间，请同时比较合租房间和私人出租房。付款前先核实地址、房东或主租户、每月总费用和合同。
+
+押金、杂费、入住证明和防骗检查：签约前请阅读[德国住房指南](https://germandex.com/zh/germany/housing)。
+
+本地来源于2026年11月17日核查。最新规定、名额和价格请查看所链接的页面。
+
+---
+
+Source: https://germandex.com/zh/augsburg/housing
+
+Language: zh
+
+
+# Augsburg - Augsburg 就医
+
+使用 Kassenärztliche Vereinigung Bayerns 患者门户查找 Augsburg 的诊所。请直接向诊所确认预约和接受的保险。
+
+[KVB](https://www.kvb.de/patienten)
+
+## 紧急情况或非营业时间？
+
+在办公时间内，联系 Hausarzt（全科医生）。当地的 Apotheke（药房）可以提供药物建议。对于无法等到诊所重新开放但不危及生命的紧急疾病，请致电 116117。对于危及生命的紧急情况或可能造成持久伤害，请致电 112。当不确定生命是否有危险时，请致电 112。
+
+[KVB: 116117 / 112](https://www.kvb.de/ueber-uns/gesundheitspolitisches-engagement/insan-bayern/schnittstelle-116117-und-112)
+
+本地来源于2026年11月17日核查。最新规定、名额和价格请查看所链接的页面。
+
+---
+
+Source: https://germandex.com/zh/augsburg/medical
+
+Language: zh
+
+
+# Augsburg - Augsburg 大学体育
+
+浏览最新 Hochschulsport 项目。课程在线报名。报名前请确认参加资格、费用和报名日期。
+
+[Hochschulsport Augsburg](https://hsa.sport.uni-augsburg.de/index.php/en/)
+
+[Hochschulsport: AGB](https://hsa.sport.uni-augsburg.de/index.php/en/terms-conditions)
+
+本地来源于2026年11月17日核查。最新规定、名额和价格请查看所链接的页面。
+
+---
+
+Source: https://germandex.com/zh/augsburg/sports
+
+Language: zh
+
+
+# Augsburg - 餐厅
+
+### Augsburg 校园用餐
+
+Mensa Universität Augsburg 位于 Universitätsstraße 4。菜单包括蛋奶素和纯素菜品。请查看大学和 THA 食堂的最新菜单。
+
+[Mensa Universität Augsburg](https://studierendenwerk-augsburg.de/mensen-und-cafeterien/mensa-an-der-universitaet-augsburg/)
+
+[Studierendenwerk Augsburg: Menüs](https://studierendenwerk-augsburg.de/speiseplaene/)
+
+校外：我们尚未通过一手来源核实本 Augsburg 指南的餐厅，因此暂不列出，以免猜测。
+
+本地来源于2026年11月17日核查。最新规定、名额和价格请查看所链接的页面。
+
+---
+
+Source: https://germandex.com/zh/augsburg/restaurants
+
+Language: zh
+
+
+# Augsburg - 在 Augsburg 结识朋友
+
+大学列出了 ESN 活动、伙伴计划、文化之夜和语言互助机会。请确认最新活动和参加资格。
+
+[Universität Augsburg](https://www.aaa.uni-augsburg.de/en/incoming/intercultural)
+
+本地来源于2026年11月17日核查。最新规定、名额和价格请查看所链接的页面。
+
+---
+
+Source: https://germandex.com/zh/augsburg/party
+
+Language: zh
+
+
+# Augsburg - 超市
+
+[超市](https://germandex.com/zh/germany/groceries)
+
+### Stadtmarkt Augsburg
+
+市集有新鲜农产品、当地商品和午餐摊位。入口包括 Fuggerstraße 和 Annastraße。最新营业时间请查看市政府页面。
+
+[Stadtmarkt Augsburg](https://www.augsburg.de/freizeit/feste-und-maerkte/stadtmarkt)
+
+本地来源于2026年11月17日核查。最新规定、名额和价格请查看所链接的页面。
+
+---
+
+Source: https://germandex.com/zh/augsburg/groceries
 
 Language: zh
 

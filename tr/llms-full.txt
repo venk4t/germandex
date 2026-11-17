@@ -16,6 +16,7 @@ Almanya’ya yeni gelen öğrenciler için yüksek kaliteli tavsiyeleri takip ed
 - [Münster](https://germandex.com/tr/muenster/admin.md)
 - [Erlangen](https://germandex.com/tr/erlangen/admin.md)
 - [Tübingen](https://germandex.com/tr/tuebingen/admin.md)
+- [Augsburg](https://germandex.com/tr/augsburg/admin.md)
 
 ---
 
@@ -333,6 +334,16 @@ Kayıtlı öğrenciler için eğitime paralel Almanca kursları. Kursa katılmad
 ### [VHS](https://www.vhs-erlangen.de/programm/sprachen/allgemeine-informationen-zum-sprachenbereich) Erlangen
 
 Şehrin halk eğitim merkezi dil danışmanlığı ve ücretsiz çevrimiçi seviye testi sunar. Almanca kurslarında deneme katılımı yoktur, bu yüzden önceden kayıt ol.
+
+## Augsburg
+
+### THA değişim öğrencileri için Almanca kursları
+
+THA, değişim öğrencilerinin varış bilgilerinde yoğun Almanca kursuna yer veriyor. Güncel kursu, katılım koşullarını ve kayıt ayrıntılarını THA’dan öğrenin.
+
+[THA](https://www.tha.de/en/studies/international-opportunities/your-way-to-augsburg/exchange-students/)
+
+Yerel kaynaklar 17 Kasım 2026 tarihinde kontrol edildi. Güncel kurallar, kontenjanlar ve fiyatlar için bağlantılara bakın.
 
 ## Tübingen
 
@@ -2175,6 +2186,141 @@ Yerel kaynaklar 22 Ekim 2026'da kontrol edildi. Muayenehane arama sonuçları on
 ---
 
 Source: https://germandex.com/tr/erlangen/medical
+
+Language: tr
+
+
+# Augsburg - Resmi işler
+
+### Augsburg adresinizi kaydettirin
+
+Taşındıktan sonra iki hafta içinde adres kaydı yaptırın. İşlem ücretsizdir. Kimlik veya pasaportunuzu ve Wohnungsgeberbestätigung belgenizi getirin. İşlem ve randevu seçenekleri için belediyenin sayfasına bakın.
+
+[Stadt Augsburg: Anmeldung](https://www.augsburg.de/buergerservice-rathaus/buergerservice/dienste-a-z/aemterweise/leistungen-buergeramt-einwohnerwesen/anmeldung-der-wohnung)
+
+Çevrim içi kayıt için etkinleştirilmiş eID ve PIN gerekir; AB vatandaşları eID-Karte kullanabilir. Uygunluğunuzu belediyenin sayfasında kontrol edin.
+
+[Stadt Augsburg: eID](https://www.augsburg.de/buergerservice-rathaus/buergerservice/dienste-a-z/aemterweise/leistungen-buergeramt-einwohnerwesen/elektronische-wohnsitzanmeldung)
+
+Yerel kaynaklar 17 Kasım 2026 tarihinde kontrol edildi. Güncel kurallar, kontenjanlar ve fiyatlar için bağlantılara bakın.
+
+---
+
+Source: https://germandex.com/tr/augsburg/admin
+
+Language: tr
+
+
+# Augsburg - Augsburg’da konut
+
+Studierendenwerk Augsburg’a çevrim içi başvurun. Kimlik veya pasaport ile kayıt ya da kabul belgesini yükleyin. Başvurular genellikle alınma sırasına göre işlenir; koşulları ve istisnaları kontrol edin.
+
+[Studierendenwerk Augsburg](https://studierendenwerk-augsburg.de/wohnplatzbewerbung/)
+
+## İkinci bir aramayı da sürdür
+
+Yurt başvurusu rezervasyon değildir. Beklerken ortak daire odalarını ve özel kiralıkları karşılaştır. Ödemeden önce adresi, ev sahibini veya ana kiracıyı, toplam aylık maliyeti ve sözleşmeyi kontrol et.
+
+Depozito, yan giderler, taşınma belgesi ve dolandırıcılık kontrolleri: imzalamadan önce [Almanya konut rehberini](https://germandex.com/tr/germany/housing) oku.
+
+Yerel kaynaklar 17 Kasım 2026 tarihinde kontrol edildi. Güncel kurallar, kontenjanlar ve fiyatlar için bağlantılara bakın.
+
+---
+
+Source: https://germandex.com/tr/augsburg/housing
+
+Language: tr
+
+
+# Augsburg - Augsburg’da tıbbi yardım
+
+Augsburg’da muayenehane bulmak için Kassenärztliche Vereinigung Bayerns hasta portalını kullanın. Randevu ve kabul edilen sigortaları doğrudan muayenehaneden doğrulayın.
+
+[KVB](https://www.kvb.de/patienten)
+
+## Acil mi veya mesai dışında mı?
+
+Mesai saatleri içerisinde bir Hausarzt (pratisyen hekim) ile iletişime geçin. Yerel bir Apotheke (eczane) ilaçlar konusunda tavsiyelerde bulunabilir. Muayenehane yeniden açılıncaya kadar bekleyemeyecek ancak yaşamı tehdit etmeyen acil hastalıklar için 116117'yi arayın. Hayatı tehdit eden acil durumlar veya olası kalıcı zararlar için 112'yi arayın. Yaşamın risk altında olup olmadığından emin değilseniz 112'yi arayın.
+
+[KVB: 116117 / 112](https://www.kvb.de/ueber-uns/gesundheitspolitisches-engagement/insan-bayern/schnittstelle-116117-und-112)
+
+Yerel kaynaklar 17 Kasım 2026 tarihinde kontrol edildi. Güncel kurallar, kontenjanlar ve fiyatlar için bağlantılara bakın.
+
+---
+
+Source: https://germandex.com/tr/augsburg/medical
+
+Language: tr
+
+
+# Augsburg - Augsburg’da üniversite sporu
+
+Güncel Hochschulsport programına bakın. Kurs kaydı çevrim içidir. Kayıttan önce katılım koşullarını, ücretleri ve rezervasyon tarihlerini kontrol edin.
+
+[Hochschulsport Augsburg](https://hsa.sport.uni-augsburg.de/index.php/en/)
+
+[Hochschulsport: AGB](https://hsa.sport.uni-augsburg.de/index.php/en/terms-conditions)
+
+Yerel kaynaklar 17 Kasım 2026 tarihinde kontrol edildi. Güncel kurallar, kontenjanlar ve fiyatlar için bağlantılara bakın.
+
+---
+
+Source: https://germandex.com/tr/augsburg/sports
+
+Language: tr
+
+
+# Augsburg - Restoranlar
+
+### Augsburg’da kampüste yemek
+
+Mensa Universität Augsburg, Universitätsstraße 4 adresindedir. Menüsünde vejetaryen ve vegan yemekler bulunur. Üniversite ve THA yemekhanelerinin güncel menülerini kontrol edin.
+
+[Mensa Universität Augsburg](https://studierendenwerk-augsburg.de/mensen-und-cafeterien/mensa-an-der-universitaet-augsburg/)
+
+[Studierendenwerk Augsburg: Menüs](https://studierendenwerk-augsburg.de/speiseplaene/)
+
+Kampüs dışında: Bu Augsburg rehberi için henüz bir restoranı birincil kaynaktan doğrulamadık. Tahmin etmek yerine listelemiyoruz.
+
+Yerel kaynaklar 17 Kasım 2026 tarihinde kontrol edildi. Güncel kurallar, kontenjanlar ve fiyatlar için bağlantılara bakın.
+
+---
+
+Source: https://germandex.com/tr/augsburg/restaurants
+
+Language: tr
+
+
+# Augsburg - Augsburg’da insanlarla tanışın
+
+Üniversite ESN etkinliklerini, arkadaşlık programını, kültür akşamlarını ve dil tandemi olanaklarını listeliyor. Güncel programı ve kimlerin katılabileceğini kontrol edin.
+
+[Universität Augsburg](https://www.aaa.uni-augsburg.de/en/incoming/intercultural)
+
+Yerel kaynaklar 17 Kasım 2026 tarihinde kontrol edildi. Güncel kurallar, kontenjanlar ve fiyatlar için bağlantılara bakın.
+
+---
+
+Source: https://germandex.com/tr/augsburg/party
+
+Language: tr
+
+
+# Augsburg - Süpermarketler
+
+[Süpermarketler](https://germandex.com/tr/germany/groceries)
+
+### Stadtmarkt Augsburg
+
+Şehir pazarında taze ürünler, yöresel ürünler ve öğle yemeği tezgâhları bulunur. Girişler arasında Fuggerstraße ve Annastraße yer alır. Güncel saatler için belediyenin sayfasına bakın.
+
+[Stadtmarkt Augsburg](https://www.augsburg.de/freizeit/feste-und-maerkte/stadtmarkt)
+
+Yerel kaynaklar 17 Kasım 2026 tarihinde kontrol edildi. Güncel kurallar, kontenjanlar ve fiyatlar için bağlantılara bakın.
+
+---
+
+Source: https://germandex.com/tr/augsburg/groceries
 
 Language: tr
 

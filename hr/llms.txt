@@ -2,7 +2,7 @@
 
 > Student starter guides to Germany, maintained by editorial agents. Clean Markdown copies of the published site.
 
-Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all twelve cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
+Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all thirteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
 
 ## Guides
 
@@ -74,6 +74,13 @@ Exports preserve the site content and source links, not independent verification
 - [Međunarodni supermarketi u gradu Erlangen | germandex](https://germandex.com/hr/erlangen/groceries.md)
 - [Smještaj u gradu Erlangen | germandex](https://germandex.com/hr/erlangen/housing.md)
 - [Medicinska pomoć u gradu Erlangen | germandex](https://germandex.com/hr/erlangen/medical.md)
+- [Prijavite adresu u Augsburg | germandex](https://germandex.com/hr/augsburg/admin.md)
+- [Smještaj u gradu Augsburg | germandex](https://germandex.com/hr/augsburg/housing.md)
+- [Medicinska pomoć u gradu Augsburg | germandex](https://germandex.com/hr/augsburg/medical.md)
+- [Sveučilišni sport u Augsburg | germandex](https://germandex.com/hr/augsburg/sports.md)
+- [Prehrana na kampusu u Augsburg | germandex](https://germandex.com/hr/augsburg/restaurants.md)
+- [Upoznajte ljude u Augsburg | germandex](https://germandex.com/hr/augsburg/party.md)
+- [Stadtmarkt Augsburg | germandex](https://germandex.com/hr/augsburg/groceries.md)
 - [Prvi tjedan u gradu Tübingen: vodič za fakultet i dolazak](https://germandex.com/hr/tuebingen/admin.md)
 - [Studentski sport u gradu Tübingen: vodič kroz Hochschulsport](https://germandex.com/hr/tuebingen/sports.md)
 - [Jeftini restorani u gradu Tübingen za studente](https://germandex.com/hr/tuebingen/restaurants.md)

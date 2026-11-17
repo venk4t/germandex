@@ -1,6 +1,6 @@
 import {McpServer,createMcpHandler} from '@modelcontextprotocol/server';
 import {z} from 'zod';
-export const CITIES={aachen:'Aachen',berlin:'Berlin',bochum:'Bochum',dortmund:'Dortmund',duesseldorf:'Düsseldorf',frankfurt:'Frankfurt',hamburg:'Hamburg',koeln:'Cologne',muenchen:'Munich',muenster:'Münster',erlangen:'Erlangen',tuebingen:'Tübingen'};
+export const CITIES={augsburg:'Augsburg',aachen:'Aachen',berlin:'Berlin',bochum:'Bochum',dortmund:'Dortmund',duesseldorf:'Düsseldorf',frankfurt:'Frankfurt',hamburg:'Hamburg',koeln:'Cologne',muenchen:'Munich',muenster:'Münster',erlangen:'Erlangen',tuebingen:'Tübingen'};
 export const SECTIONS={admin:'Arrival and university setup',housing:'Housing',medical:'Medical help',sports:'Student sports',restaurants:'Restaurants',party:'Nightlife',groceries:'Groceries'};
 export const SHARED=['/money','/job','/job/resume','/job/reference','/germany/language','/germany/etiquette','/germany/delivery','/germany/admin','/germany/housing','/germany/groceries','/manifesto','/terms','/privacy'];
 export const LANGUAGES=['en','fr','pt','es','id','tr','hr','sl','zh','hi','ta','th'];
@@ -9,7 +9,7 @@ const annotations={readOnlyHint:true,destructiveHint:false,idempotentHint:true,o
 const json=x=>({content:[{type:'text',text:JSON.stringify(x)}],structuredContent:x});
 export function createServer(env,origin){
  const server=new McpServer({name:'germandex',version:'1.0.0'},{instructions:'Read-only public student guides to Germany. Sources are guidance, not independently verified legal, medical, tax or financial advice. Cite sourceUrl and verify official sources for decisions. Translations are not native-reviewed.'});
- server.registerTool('list_cities',{description:'List the ten supported German student cities and their guide entry points.',inputSchema:z.object({}),annotations},async()=>json({cities:Object.entries(CITIES).map(([id,name])=>({id,name,sourceUrl:`https://germandex.com/${id}/admin`}))}));
+ server.registerTool('list_cities',{description:'List the supported German student cities and their guide entry points.',inputSchema:z.object({}),annotations},async()=>json({cities:Object.entries(CITIES).map(([id,name])=>({id,name,sourceUrl:`https://germandex.com/${id}/admin`}))}));
  server.registerTool('list_sections',{description:'List city sections, Germany-wide guides and supported language codes. Optionally choose a supported city.',inputSchema:z.object({city:z.enum(Object.keys(CITIES)).optional()}),annotations},async({city})=>json({city:city||null,citySections:Object.entries(SECTIONS).map(([id,name])=>({id,name,...(city?{route:`/${city}/${id}`,sourceUrl:`https://germandex.com/${city}/${id}`}:{})})),sharedGuides:SHARED.map(route=>({route,sourceUrl:'https://germandex.com'+route})),languages:LANGUAGES}));
  server.registerTool('get_guide',{description:'Fetch a single published guide as Markdown. Use a route returned by list_sections, / for the homepage, and an optional language code. Only known public guide routes are allowed; legal pages are English-only.',inputSchema:z.object({route:z.string().max(80),language:z.enum(LANGUAGES).default('en')}),annotations},async({route,language})=>{
   if(!routes.has(route))return {isError:true,content:[{type:'text',text:'Unknown guide route. Use list_sections to find a supported route.'}]};

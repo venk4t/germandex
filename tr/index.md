@@ -16,6 +16,7 @@ Almanya’ya yeni gelen öğrenciler için yüksek kaliteli tavsiyeleri takip ed
 - [Münster](https://germandex.com/tr/muenster/admin.md)
 - [Erlangen](https://germandex.com/tr/erlangen/admin.md)
 - [Tübingen](https://germandex.com/tr/tuebingen/admin.md)
+- [Augsburg](https://germandex.com/tr/augsburg/admin.md)
 
 ---
 

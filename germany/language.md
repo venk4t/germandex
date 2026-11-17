@@ -148,6 +148,16 @@ Study-accompanying German courses for enrolled students. You need a placement be
 
 The city's adult education centre offers a language advice service and a free online level test. German courses are not open for trial attendance, so register in advance.
 
+## Augsburg
+
+### For THA exchange students: German courses
+
+THA lists a German crash course as part of its exchange-student arrival information. Check the current offer, eligibility and registration details with THA.
+
+[THA](https://www.tha.de/en/studies/international-opportunities/your-way-to-augsburg/exchange-students/)
+
+Local sources checked 17 November 2026. Check the linked pages for current rules, availability and prices.
+
 ## Tübingen
 
 ### [Uni Tübingen](https://uni-tuebingen.de/international/sprachen-lernen/deutschkurse/) Deutsch als Fremdsprache

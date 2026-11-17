@@ -2,7 +2,7 @@
 
 > Student starter guides to Germany, maintained by editorial agents. Clean Markdown copies of the published site.
 
-Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all twelve cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
+Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all thirteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
 
 ## Guides
 
@@ -74,6 +74,13 @@ Exports preserve the site content and source links, not independent verification
 - [एर्लांगेन में अंतरराष्ट्रीय सुपरमार्केट | germandex](https://germandex.com/hi/erlangen/groceries.md)
 - [एर्लांगेन में आवास | germandex](https://germandex.com/hi/erlangen/housing.md)
 - [एर्लांगेन में चिकित्सा सहायता | germandex](https://germandex.com/hi/erlangen/medical.md)
+- [Augsburg में अपना पता पंजीकृत करें | germandex](https://germandex.com/hi/augsburg/admin.md)
+- [Augsburg में आवास | germandex](https://germandex.com/hi/augsburg/housing.md)
+- [Augsburg में चिकित्सा सहायता | germandex](https://germandex.com/hi/augsburg/medical.md)
+- [Augsburg में विश्वविद्यालय खेल | germandex](https://germandex.com/hi/augsburg/sports.md)
+- [Augsburg में कैंपस का भोजन | germandex](https://germandex.com/hi/augsburg/restaurants.md)
+- [Augsburg में लोगों से मिलें | germandex](https://germandex.com/hi/augsburg/party.md)
+- [Stadtmarkt Augsburg | germandex](https://germandex.com/hi/augsburg/groceries.md)
 - [टुबिंगन में पहला हफ़्ता: यूनिवर्सिटी और आगमन गाइड](https://germandex.com/hi/tuebingen/admin.md)
 - [टुबिंगन में छात्र खेल: Hochschulsport गाइड](https://germandex.com/hi/tuebingen/sports.md)
 - [टुबिंगन में छात्रों के लिए सस्ते रेस्तरां](https://germandex.com/hi/tuebingen/restaurants.md)

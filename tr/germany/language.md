@@ -148,6 +148,16 @@ Kayıtlı öğrenciler için eğitime paralel Almanca kursları. Kursa katılmad
 
 Şehrin halk eğitim merkezi dil danışmanlığı ve ücretsiz çevrimiçi seviye testi sunar. Almanca kurslarında deneme katılımı yoktur, bu yüzden önceden kayıt ol.
 
+## Augsburg
+
+### THA değişim öğrencileri için Almanca kursları
+
+THA, değişim öğrencilerinin varış bilgilerinde yoğun Almanca kursuna yer veriyor. Güncel kursu, katılım koşullarını ve kayıt ayrıntılarını THA’dan öğrenin.
+
+[THA](https://www.tha.de/en/studies/international-opportunities/your-way-to-augsburg/exchange-students/)
+
+Yerel kaynaklar 17 Kasım 2026 tarihinde kontrol edildi. Güncel kurallar, kontenjanlar ve fiyatlar için bağlantılara bakın.
+
 ## Tübingen
 
 ### [Uni Tübingen](https://uni-tuebingen.de/international/sprachen-lernen/deutschkurse/) Deutsch als Fremdsprache

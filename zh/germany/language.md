@@ -148,6 +148,16 @@ RWTH 语言中心。为国际学生开设 A1 到 C1 的德语课，学期中上�
 
 市立成人教育中心提供语言咨询和免费在线水平测试。德语课程不接受试听，请提前报名。
 
+## Augsburg
+
+### THA 交换生：德语课程
+
+THA 在交换生抵达信息中列有德语速成课程。请向 THA 确认最新课程、资格和报名详情。
+
+[THA](https://www.tha.de/en/studies/international-opportunities/your-way-to-augsburg/exchange-students/)
+
+本地来源于2026年11月17日核查。最新规定、名额和价格请查看所链接的页面。
+
 ## 图宾根
 
 ### [Uni Tübingen](https://uni-tuebingen.de/international/sprachen-lernen/deutschkurse/) Deutsch als Fremdsprache

@@ -16,6 +16,7 @@
 - [மியூன்ஸ்டர்](https://germandex.com/ta/muenster/admin.md)
 - [எர்லாங்கன்](https://germandex.com/ta/erlangen/admin.md)
 - [டூபிங்கன்](https://germandex.com/ta/tuebingen/admin.md)
+- [Augsburg](https://germandex.com/ta/augsburg/admin.md)
 
 ---
 

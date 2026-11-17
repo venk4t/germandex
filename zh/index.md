@@ -16,6 +16,7 @@
 - [明斯特](https://germandex.com/zh/muenster/admin.md)
 - [埃尔兰根](https://germandex.com/zh/erlangen/admin.md)
 - [图宾根](https://germandex.com/zh/tuebingen/admin.md)
+- [Augsburg](https://germandex.com/zh/augsburg/admin.md)
 
 ---
 

@@ -49,7 +49,7 @@ async function submit(request,env,url,now,ctx){
 }
 const SITE='https://germandex.com';
 const LANGS=['fr','pt','es','id','tr','hr','sl','zh','hi','ta','th'];
-const CITIES=['aachen','berlin','bochum','dortmund','duesseldorf','frankfurt','hamburg','koeln','muenchen','muenster','erlangen','tuebingen'];
+const CITIES=['augsburg','aachen','berlin','bochum','dortmund','duesseldorf','frankfurt','hamburg','koeln','muenchen','muenster','erlangen','tuebingen'];
 const TOPICS=['admin','housing','medical','sports','restaurants','party','groceries'];
 const SHARED=['/germany/language','/germany/etiquette','/germany/delivery','/germany/admin','/germany/housing','/germany/groceries','/germany/bank-account','/germany/health-insurance','/germany/liability-insurance','/germany/sim-card','/germany/schufa','/manifesto','/terms','/privacy','/money','/job','/job/resume','/job/reference'];
 const LEGAL=new Set(['/terms','/privacy']);

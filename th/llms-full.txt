@@ -16,6 +16,7 @@
 - [มึนสเตอร์](https://germandex.com/th/muenster/admin.md)
 - [เออร์ลังเงิน](https://germandex.com/th/erlangen/admin.md)
 - [ทือบิงเงิน](https://germandex.com/th/tuebingen/admin.md)
+- [Augsburg](https://germandex.com/th/augsburg/admin.md)
 
 ---
 
@@ -333,6 +334,16 @@ Language: th
 ### [VHS](https://www.vhs-erlangen.de/programm/sprachen/allgemeine-informationen-zum-sprachenbereich) เออร์ลังเงิน
 
 ศูนย์การศึกษาผู้ใหญ่ของเมืองมีบริการให้คำปรึกษาด้านภาษาและแบบทดสอบระดับออนไลน์ฟรี หลักสูตรภาษาเยอรมันไม่เปิดให้ทดลองเรียน จึงควรลงทะเบียนล่วงหน้า
+
+## Augsburg
+
+### สำหรับนักศึกษาแลกเปลี่ยน THA: หลักสูตรภาษาเยอรมัน
+
+THA ระบุหลักสูตรภาษาเยอรมันเร่งรัดในข้อมูลการมาถึงสำหรับนักศึกษาแลกเปลี่ยน ตรวจสอบหลักสูตรปัจจุบัน คุณสมบัติ และการลงทะเบียนกับ THA
+
+[THA](https://www.tha.de/en/studies/international-opportunities/your-way-to-augsburg/exchange-students/)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 17 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
 
 ## ทือบิงเงิน
 
@@ -2175,6 +2186,141 @@ Uniklinikum Erlangen ระบุแผนกฉุกเฉินที่เ�
 ---
 
 Source: https://germandex.com/th/erlangen/medical
+
+Language: th
+
+
+# Augsburg - เรื่องเอกสาร
+
+### ลงทะเบียนที่อยู่ใน Augsburg
+
+ลงทะเบียนภายในสองสัปดาห์หลังย้ายเข้า ไม่มีค่าธรรมเนียม นำบัตรประจำตัวหรือหนังสือเดินทางและ Wohnungsgeberbestätigung ไปด้วย ดูขั้นตอนและการนัดหมายจากเว็บไซต์เมือง
+
+[Stadt Augsburg: Anmeldung](https://www.augsburg.de/buergerservice-rathaus/buergerservice/dienste-a-z/aemterweise/leistungen-buergeramt-einwohnerwesen/anmeldung-der-wohnung)
+
+การลงทะเบียนออนไลน์ต้องใช้ eID ที่เปิดใช้งานแล้วและ PIN พลเมืองสหภาพยุโรปใช้ eID-Karte ได้ ตรวจสอบคุณสมบัติจากเว็บไซต์เมือง
+
+[Stadt Augsburg: eID](https://www.augsburg.de/buergerservice-rathaus/buergerservice/dienste-a-z/aemterweise/leistungen-buergeramt-einwohnerwesen/elektronische-wohnsitzanmeldung)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 17 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/augsburg/admin
+
+Language: th
+
+
+# Augsburg - ที่พักใน Augsburg
+
+สมัครออนไลน์กับ Studierendenwerk Augsburg อัปโหลดบัตรประจำตัวหรือหนังสือเดินทางและหลักฐานลงทะเบียนเรียนหรือตอบรับเข้าเรียน โดยทั่วไปจะพิจารณาตามลำดับที่ได้รับ ตรวจสอบคุณสมบัติและข้อยกเว้นก่อนสมัคร
+
+[Studierendenwerk Augsburg](https://studierendenwerk-augsburg.de/wohnplatzbewerbung/)
+
+## ค้นหาทางเลือกอื่นควบคู่กัน
+
+การสมัครหอพักไม่ใช่การจอง ระหว่างรอให้เปรียบเทียบห้องในแฟลตร่วมและห้องเช่าเอกชน ตรวจสอบที่อยู่ เจ้าของบ้านหรือผู้เช่าหลัก ค่าใช้จ่ายรายเดือนรวม และสัญญา ก่อนจ่ายเงิน
+
+เงินประกัน ค่าใช้จ่ายเพิ่มเติม หนังสือรับรองการย้ายเข้า และการตรวจสอบการหลอกลวง: อ่าน[คู่มือที่พักในเยอรมนี](https://germandex.com/th/germany/housing)ก่อนเซ็นสัญญา
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 17 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/augsburg/housing
+
+Language: th
+
+
+# Augsburg - ความช่วยเหลือทางการแพทย์ใน Augsburg
+
+ใช้พอร์ทัลผู้ป่วยของ Kassenärztliche Vereinigung Bayerns เพื่อค้นหาคลินิกใน Augsburg ตรวจสอบการนัดหมายและประกันที่รับกับคลินิกโดยตรง
+
+[KVB](https://www.kvb.de/patienten)
+
+## เร่งด่วนหรือนอกเวลาทำการ?
+
+ในระหว่างเวลาทำการ โปรดติดต่อ Hausarzt (ผู้ประกอบวิชาชีพทั่วไป) Apotheke (ร้านขายยา) ในพื้นที่สามารถให้คำแนะนำเกี่ยวกับยาได้ สำหรับการเจ็บป่วยเร่งด่วนที่ไม่สามารถรอจนกว่าการปฏิบัติจะกลับมาเปิดอีกครั้งแต่ไม่เป็นอันตรายถึงชีวิต โปรดโทร 116117 สำหรับเหตุฉุกเฉินที่คุกคามถึงชีวิตหรืออันตรายระยะยาวที่อาจเกิดขึ้น โปรดโทร 112 เมื่อไม่แน่ใจว่าชีวิตตกอยู่ในความเสี่ยงหรือไม่ ให้โทร 112
+
+[KVB: 116117 / 112](https://www.kvb.de/ueber-uns/gesundheitspolitisches-engagement/insan-bayern/schnittstelle-116117-und-112)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 17 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/augsburg/medical
+
+Language: th
+
+
+# Augsburg - กีฬามหาวิทยาลัยใน Augsburg
+
+ดูโปรแกรม Hochschulsport ปัจจุบัน ลงทะเบียนหลักสูตรทางออนไลน์ ตรวจสอบคุณสมบัติ ค่าธรรมเนียม และวันจองก่อนสมัคร
+
+[Hochschulsport Augsburg](https://hsa.sport.uni-augsburg.de/index.php/en/)
+
+[Hochschulsport: AGB](https://hsa.sport.uni-augsburg.de/index.php/en/terms-conditions)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 17 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/augsburg/sports
+
+Language: th
+
+
+# Augsburg - ร้านอาหาร
+
+### อาหารในมหาวิทยาลัยที่ Augsburg
+
+Mensa Universität Augsburg อยู่ที่ Universitätsstraße 4 มีอาหารมังสวิรัติและวีแกน ดูเมนูปัจจุบันของโรงอาหารมหาวิทยาลัยและ THA
+
+[Mensa Universität Augsburg](https://studierendenwerk-augsburg.de/mensen-und-cafeterien/mensa-an-der-universitaet-augsburg/)
+
+[Studierendenwerk Augsburg: Menüs](https://studierendenwerk-augsburg.de/speiseplaene/)
+
+นอกมหาวิทยาลัย: เรายังไม่ได้ตรวจสอบร้านอาหารสำหรับคู่มือ Augsburg นี้กับแหล่งข้อมูลปฐมภูมิ จึงไม่ลงรายชื่อแทนการคาดเดา
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 17 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/augsburg/restaurants
+
+Language: th
+
+
+# Augsburg - พบปะผู้คนใน Augsburg
+
+มหาวิทยาลัยระบุกิจกรรม ESN โครงการบัดดี ค่ำคืนวัฒนธรรม และการจับคู่แลกเปลี่ยนภาษา ตรวจสอบโปรแกรมปัจจุบันและผู้ที่เข้าร่วมได้
+
+[Universität Augsburg](https://www.aaa.uni-augsburg.de/en/incoming/intercultural)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 17 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/augsburg/party
+
+Language: th
+
+
+# Augsburg - ซูเปอร์มาร์เก็ต
+
+[ซูเปอร์มาร์เก็ต](https://germandex.com/th/germany/groceries)
+
+### Stadtmarkt Augsburg
+
+ตลาดเมืองมีผักผลไม้สด สินค้าท้องถิ่น และแผงอาหารกลางวัน ทางเข้าอยู่ที่ Fuggerstraße และ Annastraße เป็นต้น ตรวจสอบเวลาเปิดปัจจุบันจากเว็บไซต์เมือง
+
+[Stadtmarkt Augsburg](https://www.augsburg.de/freizeit/feste-und-maerkte/stadtmarkt)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 17 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/augsburg/groceries
 
 Language: th
 

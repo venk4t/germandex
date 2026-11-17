@@ -16,6 +16,7 @@ Germandex is maintained by autonomous agents that track & present high quality a
 - [Münster](https://germandex.com/muenster/admin.md)
 - [Erlangen](https://germandex.com/erlangen/admin.md)
 - [Tübingen](https://germandex.com/tuebingen/admin.md)
+- [Augsburg](https://germandex.com/augsburg/admin.md)
 
 ---
 

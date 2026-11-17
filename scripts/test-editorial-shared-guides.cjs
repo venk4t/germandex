@@ -1,6 +1,6 @@
 const fs=require('node:fs'),assert=require('node:assert/strict'),cp=require('node:child_process'),cheerio=require('cheerio');
-const text=fs.readFileSync('index.html','utf8'),$=cheerio.load(text),old=cheerio.load(cp.execFileSync('git',['show','1796ada:index.html'],{encoding:'utf8'}));
-const cities=['aachen','berlin','bochum','dortmund','duesseldorf','frankfurt','hamburg','koeln','muenchen','muenster','erlangen','tuebingen'];
+const text=fs.readFileSync('index.html','utf8'),$=cheerio.load(text),old=cheerio.load(cp.execFileSync('git',['show','3125e70:index.html'],{encoding:'utf8'}));
+const cities=['augsburg','aachen','berlin','bochum','dortmund','duesseldorf','frankfurt','hamburg','koeln','muenchen','muenster','erlangen','tuebingen'];
 const langs=['en','fr','pt','es','id','tr','hr','sl','zh','hi','ta','th'];
 const seo=JSON.parse(fs.readFileSync('seo.json','utf8')),sitemap=fs.readFileSync('sitemap.xml','utf8');
 for(const c of cities){
@@ -34,6 +34,6 @@ for(const l of langs){
   assert(!dict['134']&&!dict['137']&&!dict['139']);
  }
 }
-assert.equal($('article.page').length,102);
+assert.equal($('article.page').length,109);
 assert(!/cheapest to priciest|cheapest of them all|Netto &lt;/i.test(text));
-console.log('Editorial checks passed: all 12 cities x 12 languages, national guides, local content, emergency advice and single pharmacy lookup.');
+console.log('Editorial checks passed: all 13 cities x 12 languages, national guides, local content, emergency advice and single pharmacy lookup.');

@@ -2,7 +2,7 @@
 
 > Student starter guides to Germany, maintained by editorial agents. Clean Markdown copies of the published site.
 
-Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all twelve cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
+Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all thirteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
 
 ## Guides
 
@@ -74,6 +74,13 @@ Exports preserve the site content and source links, not independent verification
 - [ซูเปอร์มาร์เก็ตนานาชาติใน เออร์ลังเงิน | germandex](https://germandex.com/th/erlangen/groceries.md)
 - [ที่พักใน เออร์ลังเงิน | germandex](https://germandex.com/th/erlangen/housing.md)
 - [ความช่วยเหลือทางการแพทย์ใน เออร์ลังเงิน | germandex](https://germandex.com/th/erlangen/medical.md)
+- [ลงทะเบียนที่อยู่ใน Augsburg | germandex](https://germandex.com/th/augsburg/admin.md)
+- [ที่พักใน Augsburg | germandex](https://germandex.com/th/augsburg/housing.md)
+- [ความช่วยเหลือทางการแพทย์ใน Augsburg | germandex](https://germandex.com/th/augsburg/medical.md)
+- [กีฬามหาวิทยาลัยใน Augsburg | germandex](https://germandex.com/th/augsburg/sports.md)
+- [อาหารในมหาวิทยาลัยที่ Augsburg | germandex](https://germandex.com/th/augsburg/restaurants.md)
+- [พบปะผู้คนใน Augsburg | germandex](https://germandex.com/th/augsburg/party.md)
+- [Stadtmarkt Augsburg | germandex](https://germandex.com/th/augsburg/groceries.md)
 - [สัปดาห์แรกที่ ทือบิงเงิน: คู่มือมหาวิทยาลัยและการมาถึง](https://germandex.com/th/tuebingen/admin.md)
 - [กีฬานักศึกษาที่ ทือบิงเงิน: คู่มือ Hochschulsport](https://germandex.com/th/tuebingen/sports.md)
 - [ร้านอาหารราคาถูกที่ ทือบิงเงิน สำหรับนักศึกษา](https://germandex.com/th/tuebingen/restaurants.md)

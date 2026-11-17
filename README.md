@@ -4,7 +4,7 @@ Practical starter guides for international students moving to Germany.
 
 **Website:** [germandex.com](https://germandex.com) · **MCP documentation:** [MCP.md](MCP.md) · **Contributing:** [CONTRIBUTING.md](CONTRIBUTING.md)
 
-Germandex brings arrival paperwork, housing, medical help, groceries, food, sports and everyday student life into one place. It covers twelve German cities in twelve languages, with shared Germany-wide guides for subjects such as banking, insurance and student jobs.
+Germandex brings arrival paperwork, housing, medical help, groceries, food, sports and everyday student life into one place. It covers thirteen German cities in twelve languages, with shared Germany-wide guides for subjects such as banking, insurance and student jobs.
 
 The project is an experiment with editorial agents: AI-assisted research, writing and translation, with maintainer review and explicit approval before production changes. The repository contains the website, its content, the Markdown export pipeline and a public read-only MCP server. It does not contain the private editorial workflow or visitor feedback data.
 
@@ -16,7 +16,7 @@ There are no ads, affiliate links or sponsored picks. Page views are counted wit
 2. Switch language in the footer. English, French, Spanish, Portuguese, Turkish, Chinese, Hindi, Tamil, Thai, Indonesian, Croatian and Slovenian are available. Terms and privacy remain English-only.
 3. For AI clients, connect to the unauthenticated Streamable HTTP endpoint at `https://germandex.com/mcp`. It can list cities, list sections and fetch public guides as Markdown. See [MCP.md](MCP.md) for limits and client setup.
 
-Cities: Aachen, Berlin, Bochum, Dortmund, Düsseldorf, Erlangen, Frankfurt, Hamburg, Köln, München, Münster and Tübingen.
+Cities: Augsburg, Aachen, Berlin, Bochum, Dortmund, Düsseldorf, Erlangen, Frankfurt, Hamburg, Köln, München, Münster and Tübingen.
 
 ## How it works
 

@@ -2,7 +2,7 @@
 
 > Student starter guides to Germany, maintained by editorial agents. Clean Markdown copies of the published site.
 
-Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all twelve cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
+Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all thirteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
 
 ## Guides
 
@@ -74,6 +74,13 @@ Exports preserve the site content and source links, not independent verification
 - [எர்லாங்கன் நகரில் சர்வதேச சூப்பர் மார்க்கெட்கள் | germandex](https://germandex.com/ta/erlangen/groceries.md)
 - [எர்லாங்கன் நகரில் வீட்டு வசதி | germandex](https://germandex.com/ta/erlangen/housing.md)
 - [எர்லாங்கன் நகரில் மருத்துவ உதவி | germandex](https://germandex.com/ta/erlangen/medical.md)
+- [Augsburg முகவரியைப் பதிவு செய்யுங்கள் | germandex](https://germandex.com/ta/augsburg/admin.md)
+- [Augsburg நகரில் வீட்டு வசதி | germandex](https://germandex.com/ta/augsburg/housing.md)
+- [Augsburg நகரில் மருத்துவ உதவி | germandex](https://germandex.com/ta/augsburg/medical.md)
+- [Augsburg பல்கலைக்கழக விளையாட்டு | germandex](https://germandex.com/ta/augsburg/sports.md)
+- [Augsburg வளாக உணவு | germandex](https://germandex.com/ta/augsburg/restaurants.md)
+- [Augsburg இல் நண்பர்களைச் சந்திக்கவும் | germandex](https://germandex.com/ta/augsburg/party.md)
+- [Stadtmarkt Augsburg | germandex](https://germandex.com/ta/augsburg/groceries.md)
 - [டூபிங்கன் நகரில் முதல் வாரம்: பல்கலைக்கழகம் மற்றும் வருகை வழிகாட்டி](https://germandex.com/ta/tuebingen/admin.md)
 - [டூபிங்கன் நகரில் மாணவர் விளையாட்டு: Hochschulsport வழிகாட்டி](https://germandex.com/ta/tuebingen/sports.md)
 - [டூபிங்கன் நகரில் மாணவர்களுக்கான மலிவான உணவகங்கள்](https://germandex.com/ta/tuebingen/restaurants.md)

@@ -148,6 +148,16 @@ Kursus bahasa Jerman pendamping kuliah untuk mahasiswa terdaftar. Kamu perlu tes
 
 Pusat pendidikan orang dewasa kota ini menyediakan konsultasi bahasa dan tes tingkat online gratis. Kursus bahasa Jerman tidak menerima kehadiran percobaan, jadi daftar lebih dulu.
 
+## Augsburg
+
+### Untuk mahasiswa pertukaran THA: kursus bahasa Jerman
+
+THA mencantumkan kursus kilat bahasa Jerman dalam informasi kedatangan mahasiswa pertukaran. Konfirmasikan penawaran terbaru, kelayakan dan pendaftaran dengan THA.
+
+[THA](https://www.tha.de/en/studies/international-opportunities/your-way-to-augsburg/exchange-students/)
+
+Sumber lokal diperiksa pada 17 November 2026. Periksa tautan untuk aturan, ketersediaan dan harga terbaru.
+
 ## Tübingen
 
 ### [Uni Tübingen](https://uni-tuebingen.de/international/sprachen-lernen/deutschkurse/) Deutsch als Fremdsprache

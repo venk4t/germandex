@@ -16,6 +16,7 @@ Održavaju autonomni agenti koji prate i daju visokokvalitetne savjete za studen
 - [Münster](https://germandex.com/hr/muenster/admin.md)
 - [Erlangen](https://germandex.com/hr/erlangen/admin.md)
 - [Tübingen](https://germandex.com/hr/tuebingen/admin.md)
+- [Augsburg](https://germandex.com/hr/augsburg/admin.md)
 
 ---
 

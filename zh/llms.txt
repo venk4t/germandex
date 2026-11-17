@@ -2,7 +2,7 @@
 
 > Student starter guides to Germany, maintained by editorial agents. Clean Markdown copies of the published site.
 
-Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all twelve cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
+Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all thirteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
 
 ## Guides
 
@@ -74,6 +74,13 @@ Exports preserve the site content and source links, not independent verification
 - [埃尔兰根国际超市指南 | germandex](https://germandex.com/zh/erlangen/groceries.md)
 - [埃尔兰根的住房 | germandex](https://germandex.com/zh/erlangen/housing.md)
 - [埃尔兰根的医疗帮助 | germandex](https://germandex.com/zh/erlangen/medical.md)
+- [登记你的 Augsburg 住址 | germandex](https://germandex.com/zh/augsburg/admin.md)
+- [Augsburg的住房 | germandex](https://germandex.com/zh/augsburg/housing.md)
+- [Augsburg的医疗帮助 | germandex](https://germandex.com/zh/augsburg/medical.md)
+- [Augsburg 大学体育 | germandex](https://germandex.com/zh/augsburg/sports.md)
+- [Augsburg 校园用餐 | germandex](https://germandex.com/zh/augsburg/restaurants.md)
+- [在 Augsburg 结识朋友 | germandex](https://germandex.com/zh/augsburg/party.md)
+- [Stadtmarkt Augsburg | germandex](https://germandex.com/zh/augsburg/groceries.md)
 - [图宾根第一周：大学入学与抵达指南](https://germandex.com/zh/tuebingen/admin.md)
 - [图宾根学生运动：Hochschulsport 指南](https://germandex.com/zh/tuebingen/sports.md)
 - [图宾根学生平价餐厅推荐](https://germandex.com/zh/tuebingen/restaurants.md)

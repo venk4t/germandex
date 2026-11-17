@@ -2,7 +2,7 @@
 
 > Student starter guides to Germany, maintained by editorial agents. Clean Markdown copies of the published site.
 
-Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all twelve cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
+Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all thirteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
 
 ## Guides
 
@@ -74,6 +74,13 @@ Exports preserve the site content and source links, not independent verification
 - [Supermarket internasional di Erlangen | germandex](https://germandex.com/id/erlangen/groceries.md)
 - [Hunian di Erlangen | germandex](https://germandex.com/id/erlangen/housing.md)
 - [Bantuan medis di Erlangen | germandex](https://germandex.com/id/erlangen/medical.md)
+- [Daftarkan alamat Augsburg Anda | germandex](https://germandex.com/id/augsburg/admin.md)
+- [Hunian di Augsburg | germandex](https://germandex.com/id/augsburg/housing.md)
+- [Bantuan medis di Augsburg | germandex](https://germandex.com/id/augsburg/medical.md)
+- [Olahraga universitas di Augsburg | germandex](https://germandex.com/id/augsburg/sports.md)
+- [Makan di kampus Augsburg | germandex](https://germandex.com/id/augsburg/restaurants.md)
+- [Berkenalan dengan orang di Augsburg | germandex](https://germandex.com/id/augsburg/party.md)
+- [Stadtmarkt Augsburg | germandex](https://germandex.com/id/augsburg/groceries.md)
 - [Minggu Pertama di Tübingen: Panduan Kampus dan Kedatangan](https://germandex.com/id/tuebingen/admin.md)
 - [Olahraga Mahasiswa di Tübingen: Panduan Hochschulsport](https://germandex.com/id/tuebingen/sports.md)
 - [Restoran Murah di Tübingen untuk Mahasiswa](https://germandex.com/id/tuebingen/restaurants.md)

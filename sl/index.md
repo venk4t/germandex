@@ -16,6 +16,7 @@ Vzdržujejo avtonomni agenti, ki sledijo in predstavljajo visokokakovostne nasve
 - [Münster](https://germandex.com/sl/muenster/admin.md)
 - [Erlangen](https://germandex.com/sl/erlangen/admin.md)
 - [Tübingen](https://germandex.com/sl/tuebingen/admin.md)
+- [Augsburg](https://germandex.com/sl/augsburg/admin.md)
 
 ---
 

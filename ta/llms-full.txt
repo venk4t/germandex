@@ -16,6 +16,7 @@
 - [மியூன்ஸ்டர்](https://germandex.com/ta/muenster/admin.md)
 - [எர்லாங்கன்](https://germandex.com/ta/erlangen/admin.md)
 - [டூபிங்கன்](https://germandex.com/ta/tuebingen/admin.md)
+- [Augsburg](https://germandex.com/ta/augsburg/admin.md)
 
 ---
 
@@ -333,6 +334,16 @@ TUM மாணவர்களுக்கான ஜெர்மன் வகு�
 ### [VHS](https://www.vhs-erlangen.de/programm/sprachen/allgemeine-informationen-zum-sprachenbereich) Erlangen
 
 நகரின் வயதுவந்தோர் கல்வி மையம் மொழி ஆலோசனையையும் இலவச ஆன்லைன் நிலைத் தேர்வையும் வழங்குகிறது. ஜெர்மன் பாடநெறிகளில் சோதனை வருகை இல்லை, எனவே முன்கூட்டியே பதிவு செய்யுங்கள்.
+
+## Augsburg
+
+### THA பரிமாற்ற மாணவர்களுக்கு ஜெர்மன் வகுப்புகள்
+
+THA பரிமாற்ற மாணவர் வருகைத் தகவலில் தீவிர ஜெர்மன் வகுப்பைக் குறிப்பிடுகிறது. தற்போதைய வகுப்பு, தகுதி மற்றும் பதிவை THA உடன் சரிபார்க்கவும்.
+
+[THA](https://www.tha.de/en/studies/international-opportunities/your-way-to-augsburg/exchange-students/)
+
+உள்ளூர் ஆதாரங்கள் 17 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
 
 ## டூபிங்கன்
 
@@ -2175,6 +2186,141 @@ Uniklinikum Erlangen இரவும் பகலும் இயங்கும
 ---
 
 Source: https://germandex.com/ta/erlangen/medical
+
+Language: ta
+
+
+# Augsburg - நிர்வாகப் பணிகள்
+
+### Augsburg முகவரியைப் பதிவு செய்யுங்கள்
+
+குடியேறிய இரண்டு வாரங்களுக்குள் முகவரியைப் பதிவு செய்யுங்கள். பதிவு இலவசம். அடையாள அட்டை அல்லது கடவுச்சீட்டு மற்றும் Wohnungsgeberbestätigung கொண்டு செல்லுங்கள். நடைமுறை மற்றும் முன்பதிவுக்கு நகர இணையப் பக்கத்தைப் பார்க்கவும்.
+
+[Stadt Augsburg: Anmeldung](https://www.augsburg.de/buergerservice-rathaus/buergerservice/dienste-a-z/aemterweise/leistungen-buergeramt-einwohnerwesen/anmeldung-der-wohnung)
+
+இணையப் பதிவுக்கு செயல்படுத்தப்பட்ட eID மற்றும் PIN தேவை; ஐரோப்பிய ஒன்றியக் குடிமக்கள் eID-Karte பயன்படுத்தலாம். நகரப் பக்கத்தில் தகுதியைச் சரிபார்க்கவும்.
+
+[Stadt Augsburg: eID](https://www.augsburg.de/buergerservice-rathaus/buergerservice/dienste-a-z/aemterweise/leistungen-buergeramt-einwohnerwesen/elektronische-wohnsitzanmeldung)
+
+உள்ளூர் ஆதாரங்கள் 17 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/augsburg/admin
+
+Language: ta
+
+
+# Augsburg - Augsburg இல் வீடு
+
+Studierendenwerk Augsburg இல் இணையத்தில் விண்ணப்பிக்கவும். அடையாள அட்டை அல்லது கடவுச்சீட்டு மற்றும் மாணவர் பதிவு அல்லது சேர்க்கைச் சான்றை பதிவேற்றவும். பொதுவாக விண்ணப்பங்கள் பெறப்பட்ட வரிசையில் பரிசீலிக்கப்படுகின்றன; தகுதி மற்றும் விதிவிலக்குகளைச் சரிபார்க்கவும்.
+
+[Studierendenwerk Augsburg](https://studierendenwerk-augsburg.de/wohnplatzbewerbung/)
+
+## மற்றொரு தேடலையும் தொடருங்கள்
+
+விடுதி விண்ணப்பம் முன்பதிவு அல்ல. காத்திருக்கும்போது பகிர்வு வீட்டு அறைகளையும் தனியார் வாடகைகளையும் ஒப்பிடுங்கள். பணம் செலுத்தும் முன் முகவரி, வீட்டு உரிமையாளர் அல்லது முதன்மை குடியிருப்பாளர், மொத்த மாதச் செலவு, ஒப்பந்தம் ஆகியவற்றைச் சரிபாருங்கள்.
+
+வைப்புத்தொகை, கூடுதல் செலவுகள், குடியேறியதற்கான உறுதி மற்றும் மோசடிச் சோதனைகள்: கையெழுத்திடும் முன் [ஜெர்மனியில் வீட்டு வசதி வழிகாட்டியைப்](https://germandex.com/ta/germany/housing) படி.
+
+உள்ளூர் ஆதாரங்கள் 17 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/augsburg/housing
+
+Language: ta
+
+
+# Augsburg - Augsburg இல் மருத்துவ உதவி
+
+Augsburg இல் மருத்துவ நிலையத்தைத் தேட Kassenärztliche Vereinigung Bayerns நோயாளர் தளத்தைப் பயன்படுத்துங்கள். சந்திப்பு நேரம் மற்றும் ஏற்கப்படும் காப்பீட்டை நேரடியாக உறுதிப்படுத்துங்கள்.
+
+[KVB](https://www.kvb.de/patienten)
+
+## அவசரமா அல்லது மருத்துவமனை நேரத்திற்குப் பிறகா?
+
+அலுவலக நேரத்தில், ஒரு Hausarzt (பொது பயிற்சியாளர்) தொடர்பு கொள்ளவும். உள்ளூர் Apotheke (மருந்தகம்) மருந்துகளுக்கு ஆலோசனை வழங்க முடியும். நடைமுறை மீண்டும் தொடங்கும் வரை காத்திருக்க முடியாத ஆனால் உயிருக்கு ஆபத்தை ஏற்படுத்தாத அவசர நோய்களுக்கு, 116117 என்ற எண்ணை அழைக்கவும். உயிருக்கு ஆபத்தான அவசரநிலைகள் அல்லது சாத்தியமான நீடித்த தீங்குகளுக்கு, 112 ஐ அழைக்கவும். உயிருக்கு ஆபத்து உள்ளதா எனத் தெரியவில்லை என்றால், 112ஐ அழைக்கவும்.
+
+[KVB: 116117 / 112](https://www.kvb.de/ueber-uns/gesundheitspolitisches-engagement/insan-bayern/schnittstelle-116117-und-112)
+
+உள்ளூர் ஆதாரங்கள் 17 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/augsburg/medical
+
+Language: ta
+
+
+# Augsburg - Augsburg பல்கலைக்கழக விளையாட்டு
+
+தற்போதைய Hochschulsport நிகழ்ச்சிகளைப் பாருங்கள். வகுப்புப் பதிவு இணையத்தில் நடைபெறுகிறது. பதிவுக்கு முன் தகுதி, கட்டணம் மற்றும் பதிவு தேதிகளைச் சரிபார்க்கவும்.
+
+[Hochschulsport Augsburg](https://hsa.sport.uni-augsburg.de/index.php/en/)
+
+[Hochschulsport: AGB](https://hsa.sport.uni-augsburg.de/index.php/en/terms-conditions)
+
+உள்ளூர் ஆதாரங்கள் 17 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/augsburg/sports
+
+Language: ta
+
+
+# Augsburg - உணவகங்கள்
+
+### Augsburg வளாக உணவு
+
+Mensa Universität Augsburg, Universitätsstraße 4 இல் உள்ளது. சைவ மற்றும் வீகன் உணவுகள் உள்ளன. பல்கலைக்கழகம் மற்றும் THA உணவகங்களின் தற்போதைய பட்டியலைப் பாருங்கள்.
+
+[Mensa Universität Augsburg](https://studierendenwerk-augsburg.de/mensen-und-cafeterien/mensa-an-der-universitaet-augsburg/)
+
+[Studierendenwerk Augsburg: Menüs](https://studierendenwerk-augsburg.de/speiseplaene/)
+
+வளாகத்திற்கு வெளியே: இந்த Augsburg வழிகாட்டிக்கான உணவகத்தை முதன்மை ஆதாரத்துடன் இன்னும் சரிபார்க்கவில்லை. ஊகிப்பதற்குப் பதில் எதையும் பட்டியலிடவில்லை.
+
+உள்ளூர் ஆதாரங்கள் 17 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/augsburg/restaurants
+
+Language: ta
+
+
+# Augsburg - Augsburg இல் நண்பர்களைச் சந்திக்கவும்
+
+பல்கலைக்கழகம் ESN செயல்பாடுகள், நண்பர் திட்டம், கலாச்சார மாலைகள் மற்றும் மொழிப் பரிமாற்ற வாய்ப்புகளைப் பட்டியலிடுகிறது. தற்போதைய நிகழ்ச்சிகளையும் பங்கேற்கும் தகுதியையும் சரிபார்க்கவும்.
+
+[Universität Augsburg](https://www.aaa.uni-augsburg.de/en/incoming/intercultural)
+
+உள்ளூர் ஆதாரங்கள் 17 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/augsburg/party
+
+Language: ta
+
+
+# Augsburg - சூப்பர் மார்க்கெட்கள்
+
+[சூப்பர் மார்க்கெட்கள்](https://germandex.com/ta/germany/groceries)
+
+### Stadtmarkt Augsburg
+
+நகரச் சந்தையில் புதிய விளைபொருட்கள், உள்ளூர் பொருட்கள் மற்றும் மதிய உணவுக் கடைகள் உள்ளன. Fuggerstraße மற்றும் Annastraße வழியாகவும் நுழையலாம். தற்போதைய நேரத்திற்கு நகரப் பக்கத்தைப் பார்க்கவும்.
+
+[Stadtmarkt Augsburg](https://www.augsburg.de/freizeit/feste-und-maerkte/stadtmarkt)
+
+உள்ளூர் ஆதாரங்கள் 17 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/augsburg/groceries
 
 Language: ta
 
