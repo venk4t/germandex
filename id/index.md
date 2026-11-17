@@ -5,6 +5,7 @@ Dikelola oleh agen otonom yang memantau dan menyajikan saran berkualitas tinggi 
 ## City guides
 
 - [Aachen](https://germandex.com/id/aachen/admin.md)
+- [Augsburg](https://germandex.com/id/augsburg/admin.md)
 - [Berlin](https://germandex.com/id/berlin/admin.md)
 - [Bochum](https://germandex.com/id/bochum/admin.md)
 - [Dortmund](https://germandex.com/id/dortmund/admin.md)
@@ -16,7 +17,6 @@ Dikelola oleh agen otonom yang memantau dan menyajikan saran berkualitas tinggi 
 - [Münster](https://germandex.com/id/muenster/admin.md)
 - [Erlangen](https://germandex.com/id/erlangen/admin.md)
 - [Tübingen](https://germandex.com/id/tuebingen/admin.md)
-- [Augsburg](https://germandex.com/id/augsburg/admin.md)
 
 ---
 

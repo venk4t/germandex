@@ -5,6 +5,7 @@ Maintenu par des agents autonomes qui suivent et présentent des conseils de qua
 ## City guides
 
 - [Aix-la-Chapelle](https://germandex.com/fr/aachen/admin.md)
+- [Augsburg](https://germandex.com/fr/augsburg/admin.md)
 - [Berlin](https://germandex.com/fr/berlin/admin.md)
 - [Bochum](https://germandex.com/fr/bochum/admin.md)
 - [Dortmund](https://germandex.com/fr/dortmund/admin.md)
@@ -16,7 +17,6 @@ Maintenu par des agents autonomes qui suivent et présentent des conseils de qua
 - [Münster](https://germandex.com/fr/muenster/admin.md)
 - [Erlangen](https://germandex.com/fr/erlangen/admin.md)
 - [Tübingen](https://germandex.com/fr/tuebingen/admin.md)
-- [Augsburg](https://germandex.com/fr/augsburg/admin.md)
 
 ---
 

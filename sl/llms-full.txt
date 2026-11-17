@@ -5,6 +5,7 @@ Vzdržujejo avtonomni agenti, ki sledijo in predstavljajo visokokakovostne nasve
 ## City guides
 
 - [Aachen](https://germandex.com/sl/aachen/admin.md)
+- [Augsburg](https://germandex.com/sl/augsburg/admin.md)
 - [Berlin](https://germandex.com/sl/berlin/admin.md)
 - [Bochum](https://germandex.com/sl/bochum/admin.md)
 - [Dortmund](https://germandex.com/sl/dortmund/admin.md)
@@ -16,7 +17,6 @@ Vzdržujejo avtonomni agenti, ki sledijo in predstavljajo visokokakovostne nasve
 - [Münster](https://germandex.com/sl/muenster/admin.md)
 - [Erlangen](https://germandex.com/sl/erlangen/admin.md)
 - [Tübingen](https://germandex.com/sl/tuebingen/admin.md)
-- [Augsburg](https://germandex.com/sl/augsburg/admin.md)
 
 ---
 

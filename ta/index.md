@@ -5,6 +5,7 @@
 ## City guides
 
 - [ஆகன்](https://germandex.com/ta/aachen/admin.md)
+- [Augsburg](https://germandex.com/ta/augsburg/admin.md)
 - [பெர்லின்](https://germandex.com/ta/berlin/admin.md)
 - [போஹும்](https://germandex.com/ta/bochum/admin.md)
 - [டார்ட்மண்ட்](https://germandex.com/ta/dortmund/admin.md)
@@ -16,7 +17,6 @@
 - [மியூன்ஸ்டர்](https://germandex.com/ta/muenster/admin.md)
 - [எர்லாங்கன்](https://germandex.com/ta/erlangen/admin.md)
 - [டூபிங்கன்](https://germandex.com/ta/tuebingen/admin.md)
-- [Augsburg](https://germandex.com/ta/augsburg/admin.md)
 
 ---
 

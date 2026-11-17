@@ -5,6 +5,7 @@
 ## City guides
 
 - [आखेन](https://germandex.com/hi/aachen/admin.md)
+- [Augsburg](https://germandex.com/hi/augsburg/admin.md)
 - [बर्लिन](https://germandex.com/hi/berlin/admin.md)
 - [बोखुम](https://germandex.com/hi/bochum/admin.md)
 - [डॉर्टमुंड](https://germandex.com/hi/dortmund/admin.md)
@@ -16,7 +17,6 @@
 - [म्यूंस्टर](https://germandex.com/hi/muenster/admin.md)
 - [एर्लांगेन](https://germandex.com/hi/erlangen/admin.md)
 - [टुबिंगन](https://germandex.com/hi/tuebingen/admin.md)
-- [Augsburg](https://germandex.com/hi/augsburg/admin.md)
 
 ---
 

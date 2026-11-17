@@ -5,6 +5,7 @@
 ## City guides
 
 - [亚琛](https://germandex.com/zh/aachen/admin.md)
+- [Augsburg](https://germandex.com/zh/augsburg/admin.md)
 - [柏林](https://germandex.com/zh/berlin/admin.md)
 - [波鸿](https://germandex.com/zh/bochum/admin.md)
 - [多特蒙德](https://germandex.com/zh/dortmund/admin.md)
@@ -16,7 +17,6 @@
 - [明斯特](https://germandex.com/zh/muenster/admin.md)
 - [埃尔兰根](https://germandex.com/zh/erlangen/admin.md)
 - [图宾根](https://germandex.com/zh/tuebingen/admin.md)
-- [Augsburg](https://germandex.com/zh/augsburg/admin.md)
 
 ---
 

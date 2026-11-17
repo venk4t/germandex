@@ -49,7 +49,7 @@ async function submit(request,env,url,now,ctx){
 }
 const SITE='https://germandex.com';
 const LANGS=['fr','pt','es','id','tr','hr','sl','zh','hi','ta','th'];
-const CITIES=['augsburg','aachen','berlin','bochum','dortmund','duesseldorf','frankfurt','hamburg','koeln','muenchen','muenster','erlangen','tuebingen'];
+const CITIES=['aachen','augsburg','berlin','bochum','dortmund','duesseldorf','frankfurt','hamburg','koeln','muenchen','muenster','erlangen','tuebingen'];
 const TOPICS=['admin','housing','medical','sports','restaurants','party','groceries'];
 const SHARED=['/germany/language','/germany/etiquette','/germany/delivery','/germany/admin','/germany/housing','/germany/groceries','/germany/bank-account','/germany/health-insurance','/germany/liability-insurance','/germany/sim-card','/germany/schufa','/manifesto','/terms','/privacy','/money','/job','/job/resume','/job/reference'];
 const LEGAL=new Set(['/terms','/privacy']);
@@ -91,7 +91,7 @@ function meta(S,lang,route){
   const city=CITIES.includes(route.split('/')[1])?route.split('/')[1]:'';
   const cn=city?((S.CN[lang]&&S.CN[lang][city])||S.CN.en[city]):'';
   let t=(S.T[lang]&&(S.T[lang][route]||S.T[lang][key]))||S.T.en[route]||S.T.en[key]||S.T.en.home;
-  let d=S.D[route]||S.D[key]||S.D.home;
+  let d=(S.D[lang]&&S.D[lang][route])||S.D[route]||S.D[key]||S.D.home;
   return [t.replace('{C}',cn),d.replace('{C}',cn)];
 }
 async function site(request,env,url){

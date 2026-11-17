@@ -1,6 +1,6 @@
 const fs=require('node:fs'),assert=require('node:assert/strict'),cp=require('node:child_process'),cheerio=require('cheerio');
 const text=fs.readFileSync('index.html','utf8'),$=cheerio.load(text),old=cheerio.load(cp.execFileSync('git',['show','3125e70:index.html'],{encoding:'utf8'}));
-const cities=['augsburg','aachen','berlin','bochum','dortmund','duesseldorf','frankfurt','hamburg','koeln','muenchen','muenster','erlangen','tuebingen'];
+const cities=['aachen','augsburg','berlin','bochum','dortmund','duesseldorf','frankfurt','hamburg','koeln','muenchen','muenster','erlangen','tuebingen'];
 const langs=['en','fr','pt','es','id','tr','hr','sl','zh','hi','ta','th'];
 const seo=JSON.parse(fs.readFileSync('seo.json','utf8')),sitemap=fs.readFileSync('sitemap.xml','utf8');
 for(const c of cities){

@@ -75,7 +75,7 @@ Exports preserve the site content and source links, not independent verification
 - [Hunian di Erlangen | germandex](https://germandex.com/id/erlangen/housing.md)
 - [Bantuan medis di Erlangen | germandex](https://germandex.com/id/erlangen/medical.md)
 - [Daftarkan alamat Augsburg Anda | germandex](https://germandex.com/id/augsburg/admin.md)
-- [Hunian di Augsburg | germandex](https://germandex.com/id/augsburg/housing.md)
+- [Tempat tinggal di Augsburg | germandex](https://germandex.com/id/augsburg/housing.md)
 - [Bantuan medis di Augsburg | germandex](https://germandex.com/id/augsburg/medical.md)
 - [Olahraga universitas di Augsburg | germandex](https://germandex.com/id/augsburg/sports.md)
 - [Makan di kampus Augsburg | germandex](https://germandex.com/id/augsburg/restaurants.md)

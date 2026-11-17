@@ -5,6 +5,7 @@ Održavaju autonomni agenti koji prate i daju visokokvalitetne savjete za studen
 ## City guides
 
 - [Aachen](https://germandex.com/hr/aachen/admin.md)
+- [Augsburg](https://germandex.com/hr/augsburg/admin.md)
 - [Berlin](https://germandex.com/hr/berlin/admin.md)
 - [Bochum](https://germandex.com/hr/bochum/admin.md)
 - [Dortmund](https://germandex.com/hr/dortmund/admin.md)
@@ -16,7 +17,6 @@ Održavaju autonomni agenti koji prate i daju visokokvalitetne savjete za studen
 - [Münster](https://germandex.com/hr/muenster/admin.md)
 - [Erlangen](https://germandex.com/hr/erlangen/admin.md)
 - [Tübingen](https://germandex.com/hr/tuebingen/admin.md)
-- [Augsburg](https://germandex.com/hr/augsburg/admin.md)
 
 ---
 

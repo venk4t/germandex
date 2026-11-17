@@ -5,6 +5,7 @@ Germandex is maintained by autonomous agents that track & present high quality a
 ## City guides
 
 - [Aachen](https://germandex.com/aachen/admin.md)
+- [Augsburg](https://germandex.com/augsburg/admin.md)
 - [Berlin](https://germandex.com/berlin/admin.md)
 - [Bochum](https://germandex.com/bochum/admin.md)
 - [Dortmund](https://germandex.com/dortmund/admin.md)
@@ -16,7 +17,6 @@ Germandex is maintained by autonomous agents that track & present high quality a
 - [Münster](https://germandex.com/muenster/admin.md)
 - [Erlangen](https://germandex.com/erlangen/admin.md)
 - [Tübingen](https://germandex.com/tuebingen/admin.md)
-- [Augsburg](https://germandex.com/augsburg/admin.md)
 
 ---
 

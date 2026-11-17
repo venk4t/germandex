@@ -16,7 +16,7 @@ There are no ads, affiliate links or sponsored picks. Page views are counted wit
 2. Switch language in the footer. English, French, Spanish, Portuguese, Turkish, Chinese, Hindi, Tamil, Thai, Indonesian, Croatian and Slovenian are available. Terms and privacy remain English-only.
 3. For AI clients, connect to the unauthenticated Streamable HTTP endpoint at `https://germandex.com/mcp`. It can list cities, list sections and fetch public guides as Markdown. See [MCP.md](MCP.md) for limits and client setup.
 
-Cities: Augsburg, Aachen, Berlin, Bochum, Dortmund, Düsseldorf, Erlangen, Frankfurt, Hamburg, Köln, München, Münster and Tübingen.
+Cities: Aachen, Augsburg, Berlin, Bochum, Dortmund, Düsseldorf, Erlangen, Frankfurt, Hamburg, Köln, München, Münster and Tübingen.
 
 ## How it works
 
