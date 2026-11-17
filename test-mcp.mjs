@@ -11,7 +11,7 @@ let x=await rpc('initialize',{protocolVersion:'2025-11-25',capabilities:{},clien
 x=await rpc('tools/list');assert.equal(x.body.result.tools.length,3);assert(x.body.result.tools.every(t=>t.annotations.readOnlyHint));console.log('tools/list: passed');
 x=await rpc('tools/call',{name:'list_cities',arguments:{}});assert.equal(x.body.result.structuredContent.cities.length,13);console.log('list_cities: passed');
 x=await rpc('tools/call',{name:'list_sections',arguments:{city:'aachen'}});assert.equal(x.body.result.structuredContent.citySections.length,7);console.log('list_sections: passed');
-for(const[route,language]of [['/aachen/admin','en'],['/berlin/housing','fr'],['/germany/language','ta'],['/','en']]){x=await rpc('tools/call',{name:'get_guide',arguments:{route,language}});assert(x.body.result.structuredContent.markdown.startsWith('# '));console.log('get_guide',route,language,': passed');}
+for(const[route,language]of [['/augsburg/admin','en'],['/augsburg/restaurants','fr'],['/aachen/admin','en'],['/berlin/housing','fr'],['/germany/language','ta'],['/','en']]){x=await rpc('tools/call',{name:'get_guide',arguments:{route,language}});assert(x.body.result.structuredContent.markdown.startsWith('# '));console.log('get_guide',route,language,': passed');}
 for(const route of ['/api/screenshot','/../../package.json','https://evil.invalid/']){x=await rpc('tools/call',{name:'get_guide',arguments:{route}});assert.equal(x.body.result.isError,true)}
 console.log('Forbidden/non-guide routes: passed');
 x=await rpc('tools/call',{name:'get_guide',arguments:{route:'/privacy',language:'fr'}});assert.equal(x.body.result.isError,true);

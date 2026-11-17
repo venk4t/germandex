@@ -36,4 +36,4 @@ for(const l of langs){
 }
 assert.equal($('article.page').length,109);
 assert(!/cheapest to priciest|cheapest of them all|Netto &lt;/i.test(text));
-console.log('Editorial checks passed: all 13 cities x 12 languages, national guides, local content, emergency advice and single pharmacy lookup.');
+console.log('Editorial checks passed: 13 city routes, 12 languages, shared guides and preservation of existing local content.');
