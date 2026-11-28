@@ -26,7 +26,7 @@ async function submit(request,env,url,now,ctx){
  let form;try{const body=await boundedBody(request,MAX+32768);form=await new Response(body,{headers:{'content-type':request.headers.get('content-type')||''}}).formData();}catch{return j({error:'Invalid or oversized form'},400);}
  if(form.get('company'))return j({error:'Invalid submission'},400);
  const message=String(form.get('message')||'').trim(),email=String(form.get('email')||'').trim(),page=String(form.get('page')||''),language=String(form.get('language')||'en'),category=String(form.get('type')||'');
- if(!message||message.length>4000||email.length>200||(email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))||page.length>1000||language.length>12||!['Suggest Edits','Improve Guide'].includes(category))return j({error:'Invalid fields'},400);
+ if(!message||message.length>4000||!email||email.length>200||(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))||page.length>1000||language.length>12||!['Suggest Edits','Improve Guide'].includes(category))return j({error:'Invalid fields'},400);
  let pageUrl;try{pageUrl=new URL(page);}catch{return j({error:'Invalid page'},400);}if(!hosts.has(pageUrl.hostname)||pageUrl.protocol!=='https:')return j({error:'Invalid page'},400);
  const id=String(form.get('submission-id')||'');if(!/^[0-9a-f-]{36}$/.test(id))return j({error:'Invalid submission ID'},400);
  const token=String(form.get('cf-turnstile-response')||'');if(!token||token.length>2048)return j({error:'Bot check required'},400);
