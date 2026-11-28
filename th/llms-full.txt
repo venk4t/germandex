@@ -17,6 +17,9 @@
 - [มึนสเตอร์](https://germandex.com/th/muenster/admin.md)
 - [เออร์ลังเงิน](https://germandex.com/th/erlangen/admin.md)
 - [ทือบิงเงิน](https://germandex.com/th/tuebingen/admin.md)
+- [Bonn](https://germandex.com/th/bonn/admin.md)
+- [Kassel](https://germandex.com/th/kassel/admin.md)
+- [Magdeburg](https://germandex.com/th/magdeburg/admin.md)
 
 ---
 
@@ -334,6 +337,36 @@ Language: th
 ### [VHS](https://www.vhs-erlangen.de/programm/sprachen/allgemeine-informationen-zum-sprachenbereich) เออร์ลังเงิน
 
 ศูนย์การศึกษาผู้ใหญ่ของเมืองมีบริการให้คำปรึกษาด้านภาษาและแบบทดสอบระดับออนไลน์ฟรี หลักสูตรภาษาเยอรมันไม่เปิดให้ทดลองเรียน จึงควรลงทะเบียนล่วงหน้า
+
+## Bonn
+
+### Bonn
+
+ตรวจสอบหลักสูตรภาษาเยอรมัน คุณสมบัติ ค่าธรรมเนียม และวันลงทะเบียนปัจจุบันของศูนย์ภาษามหาวิทยาลัย
+
+[Bonn](https://www.uni-bonn.de/en/studying/international-students/learning-german/preparatory-courses)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+## Kassel
+
+### Kassel
+
+ตรวจสอบหลักสูตรภาษาเยอรมัน คุณสมบัติ ค่าธรรมเนียม และวันลงทะเบียนปัจจุบันของศูนย์ภาษามหาวิทยาลัย
+
+[Kassel](https://www.uni-kassel.de/einrichtung/en/internationales-studienzentrum-sprachenzentrum.html)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+## Magdeburg
+
+### Magdeburg
+
+ตรวจสอบหลักสูตรภาษาเยอรมัน คุณสมบัติ ค่าธรรมเนียม และวันลงทะเบียนปัจจุบันของศูนย์ภาษามหาวิทยาลัย
+
+[Magdeburg](https://www.isp.ovgu.de/FAQ/Campus+_+Studies.html)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
 
 ## Augsburg
 
@@ -2186,6 +2219,595 @@ Uniklinikum Erlangen ระบุแผนกฉุกเฉินที่เ�
 ---
 
 Source: https://germandex.com/th/erlangen/medical
+
+Language: th
+
+
+# Bonn - ลงทะเบียนที่อยู่
+
+ดูหน้าลงทะเบียนของเมืองสำหรับการนัดหมาย เอกสาร และคุณสมบัติการลงทะเบียนออนไลน์ นำหนังสือเดินทางหรือบัตรประจำตัวและ Wohnungsgeberbestätigung ไปด้วย ตรวจสอบรายการเอกสารทั้งหมด โดยเฉพาะเมื่อย้ายมาจากต่างประเทศ
+
+[Bonn: Register your address](https://www.bonn.de/vv/produkte/Anmeldung-nach-dem-Meldegesetz.php)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/bonn/admin
+
+Language: th
+
+
+# Bonn - ที่พักนักศึกษา
+
+สมัครผ่านเว็บไซต์ที่พักของหน่วยบริการนักศึกษาในพื้นที่ ตรวจสอบคุณสมบัติและขั้นตอน พร้อมหาห้องเช่าเอกชนควบคู่ไปด้วย
+
+[Bonn: Student housing](https://www.studierendenwerk-bonn.de/wohnen)
+
+เงินประกัน ค่าใช้จ่ายเพิ่มเติม หนังสือรับรองการย้ายเข้า และการตรวจสอบการหลอกลวง: อ่าน[คู่มือที่พักในเยอรมนี](https://germandex.com/th/germany/housing)ก่อนเซ็นสัญญา
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/bonn/housing
+
+Language: th
+
+
+# Bonn - หาความช่วยเหลือทางการแพทย์
+
+ใช้บริการผู้ป่วยของสมาคมแพทย์ระดับภูมิภาค ยืนยันการนัดหมาย ประกันที่รับ และภาษากับคลินิกโดยตรง
+
+[Bonn: Find medical help](https://patienten.kvno.de/praxissuche)
+
+ในระหว่างเวลาทำการ โปรดติดต่อ Hausarzt (ผู้ประกอบวิชาชีพทั่วไป) Apotheke (ร้านขายยา) ในพื้นที่สามารถให้คำแนะนำเกี่ยวกับยาได้ สำหรับการเจ็บป่วยเร่งด่วนที่ไม่สามารถรอจนกว่าการปฏิบัติจะกลับมาเปิดอีกครั้งแต่ไม่เป็นอันตรายถึงชีวิต โปรดโทร 116117 สำหรับเหตุฉุกเฉินที่คุกคามถึงชีวิตหรืออันตรายระยะยาวที่อาจเกิดขึ้น โปรดโทร 112 เมื่อไม่แน่ใจว่าชีวิตตกอยู่ในความเสี่ยงหรือไม่ ให้โทร 112
+
+[116117 / 112](https://www.kvb.de/ueber-uns/gesundheitspolitisches-engagement/insan-bayern/schnittstelle-116117-und-112)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/bonn/medical
+
+Language: th
+
+
+# Bonn - กีฬามหาวิทยาลัย
+
+ดูโปรแกรมกีฬาปัจจุบันของมหาวิทยาลัย ตรวจสอบคุณสมบัติ ค่าธรรมเนียม และวันลงทะเบียนก่อนจอง
+
+[Bonn: University sport](https://www.sport.uni-bonn.de)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/bonn/sports
+
+Language: th
+
+
+# Bonn - ร้านอาหาร
+
+เลือกจากคำแนะนำ Reddit และข้อความรีวิว Google ไม่ใช่แค่ดาว รีวิวเป็นประสบการณ์ส่วนตัวและอาจหลากหลาย ตรวจสอบเมนู กิจกรรม ราคา และกฎการเข้าปัจจุบัน
+
+## ตัวเลือกจากบรรณาธิการ
+
+### Mr and Mrs Humus
+
+Kaiser-Karl-Ring 27, 53111 Bonn, Germany
+
+ฮัมมุส ฟาลาเฟล และพิตา Reddit แนะนำอาหาร ส่วนรีวิว Google พูดถึงฮัมมุสและฟาลาเฟลบ่อยครั้ง
+
+คะแนน Google ขณะตรวจสอบ: 4.7/5 (1634 รีวิว) ตรวจสอบ 29 พฤศจิกายน 2026
+
+[Google](https://www.google.com/maps/search/?api=1&query=Mr+and+Mrs+Humus&query_place_id=ChIJi01AktDhvkcRUQX7v2AZ-nk)
+
+[Reddit](https://www.reddit.com/r/Bonn/comments/1jcmmlc/restaurant_in_bonn_am_besten_auch_vegetarische/)
+
+[Website](https://mrandmrshumus.de/kontakt/)
+
+### Kleiner Herd,Großes Feuer
+
+Wiesenweg 40, 53121 Bonn, Germany
+
+โมโมทิเบตและบะหมี่ในร้านเล็ก ผู้รีวิว Reddit และ Google ชมอาหารเหล่านี้
+
+คะแนน Google ขณะตรวจสอบ: 4.9/5 (481 รีวิว) ตรวจสอบ 29 พฤศจิกายน 2026
+
+[Google](https://www.google.com/maps/search/?api=1&query=Kleiner+Herd%2CGro%C3%9Fes+Feuer&query_place_id=ChIJLck37hbhvkcRVleaKuAA9gg)
+
+[Reddit](https://www.reddit.com/r/Bonn/comments/1jcmmlc/restaurant_in_bonn_am_besten_auch_vegetarische/)
+
+[Website](https://www.kleinerherdgrossesfeuer.de/)
+
+## ตัวเลือกมังสวิรัติ
+
+### ESSKALATION Bonn-Poppelsdorf
+
+Clemens-August-Straße 7A, 53115 Bonn, Germany
+
+อาหารกลางวันจากพืชและบรันช์สุดสัปดาห์ Reddit และ Google แนะนำอาหารวีแกน
+
+คะแนน Google ขณะตรวจสอบ: 4.6/5 (598 รีวิว) ตรวจสอบ 29 พฤศจิกายน 2026
+
+[Google](https://www.google.com/maps/search/?api=1&query=ESSKALATION+Bonn-Poppelsdorf&query_place_id=ChIJK4ZzIfXhvkcRZDYLjcXe7js)
+
+[Reddit](https://www.reddit.com/r/Bonn/comments/1jcmmlc/restaurant_in_bonn_am_besten_auch_vegetarische/)
+
+[Website](https://www.esskalation.net/restaurant)
+
+## อาหารในมหาวิทยาลัย
+
+ดูเมนู สถานที่ และเวลาทำการปัจจุบันจากหน้าอาหารของหน่วยบริการนักศึกษา สอบถามสารก่อภูมิแพ้กับโรงอาหาร
+
+[Mensa CAMPO](https://www.studierendenwerk-bonn.de/essen-trinken)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/bonn/restaurants
+
+Language: th
+
+
+# Bonn - พบปะผู้คน
+
+เลือกจากคำแนะนำ Reddit และข้อความรีวิว Google ไม่ใช่แค่ดาว รีวิวเป็นประสบการณ์ส่วนตัวและอาจหลากหลาย ตรวจสอบเมนู กิจกรรม ราคา และกฎการเข้าปัจจุบัน
+
+### Blow Up Club - Bonn
+
+Sterntorbrücke 7, 53111 Bonn, Germany
+
+เต้นรำชั้นใต้ดินและคืนดีเจ กระทู้ Reddit เก่าจึงตรวจสอบรีวิว Google ล่าสุดเรื่องการเต้นและดนตรีด้วย ตรวจสอบโปรแกรมปัจจุบัน
+
+คะแนน Google ขณะตรวจสอบ: 4.5/5 (168 รีวิว) ตรวจสอบ 29 พฤศจิกายน 2026
+
+[Google](https://www.google.com/maps/search/?api=1&query=Blow+Up+Club+-+Bonn&query_place_id=ChIJr4QnmQrhvkcRhq8MsnyoyWI)
+
+[Reddit](https://www.reddit.com/r/Bonn/comments/2z4230/blow_up_erfahrungenmeinung/)
+
+### Carpe Noctem
+
+Wesselstraße 5, 53111 Bonn, Germany
+
+คลับเต้นรำกลางเมือง Reddit กล่าวถึงเป็นตัวเลือก แต่ Google มีความเห็นหลากหลายโดยเฉพาะประตูและบริการ อ่านรีวิวล่าสุดก่อนเลือกคืน
+
+คะแนน Google ขณะตรวจสอบ: 3.6/5 (647 รีวิว) ตรวจสอบ 29 พฤศจิกายน 2026
+
+[Google](https://www.google.com/maps/search/?api=1&query=Carpe+Noctem&query_place_id=ChIJ_wWMm5_hvkcRbk45oZyhXBk)
+
+[Reddit](https://www.reddit.com/r/Bonn/comments/1lcu5jj/wo_techno_party_am_freitag_in_bonn/)
+
+[Website](https://www.carpe-noctem-bonn.de/)
+
+ดูกิจกรรมนักศึกษานานาชาติและโปรแกรมต้อนรับปัจจุบันของมหาวิทยาลัย ตรวจสอบว่าใครเข้าร่วมได้และต้องลงทะเบียนหรือไม่
+
+[International](https://www.uni-bonn.de/en/international/campus-international/welcome-days)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/bonn/party
+
+Language: th
+
+
+# Bonn - ซื้ออาหารในพื้นที่
+
+[ซูเปอร์มาร์เก็ต](https://germandex.com/th/germany/groceries)
+
+### TTS Brothers
+
+นอกมหาวิทยาลัย: คู่มือเริ่มต้นนี้ยังไม่ระบุร้านอาหารที่ตรวจสอบอย่างอิสระแล้ว
+
+[TTS Brothers](http://www.tts-brothers.de/kontakt.html)
+
+### TTS Brothers ระบุสาขาที่ Johannesstraße 35, 53225 Bonn-Beuel เป็นตัวเลือกสำหรับของชำเอเชีย แต่ยังไม่ได้ตรวจสอบสินค้าทมิฬโดยเฉพาะและสต็อกปัจจุบัน ควรตรวจสอบก่อนเดินทางไปซื้อสินค้าชิ้นใดโดยเฉพาะ
+
+กำลังหาของชำทมิฬอยู่หรือไม่?
+
+[Tamilshop.com](https://tamilshop.com/)
+
+[Impressum](https://tamilshop.com/policies/legal-notice)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/bonn/groceries
+
+Language: th
+
+
+# Kassel - ลงทะเบียนที่อยู่
+
+ดูหน้าลงทะเบียนของเมืองสำหรับการนัดหมาย เอกสาร และคุณสมบัติการลงทะเบียนออนไลน์ นำหนังสือเดินทางหรือบัตรประจำตัวและ Wohnungsgeberbestätigung ไปด้วย ตรวจสอบรายการเอกสารทั้งหมด โดยเฉพาะเมื่อย้ายมาจากต่างประเทศ
+
+[Kassel: Register your address](https://www.kassel.de/service/produkte/kassel/Buergeramt/Buergerbuero/wohnsitz_anmeldung_8966931.php)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/kassel/admin
+
+Language: th
+
+
+# Kassel - ที่พักนักศึกษา
+
+เมืองระบุตลาดรายสัปดาห์ที่ Alter Markt ซึ่งมีผลไม้ ผัก ขนมปัง และแผงค้าอื่น ๆ ตรวจสอบข้อมูลตลาดปัจจุบันก่อนเดินทาง
+
+[Kassel: Student housing](https://www.studierendenwerk-kassel.de/wohnen/faq-wohnen)
+
+เงินประกัน ค่าใช้จ่ายเพิ่มเติม หนังสือรับรองการย้ายเข้า และการตรวจสอบการหลอกลวง: อ่าน[คู่มือที่พักในเยอรมนี](https://germandex.com/th/germany/housing)ก่อนเซ็นสัญญา
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/kassel/housing
+
+Language: th
+
+
+# Kassel - หาความช่วยเหลือทางการแพทย์
+
+ใช้บริการผู้ป่วยของสมาคมแพทย์ระดับภูมิภาค ยืนยันการนัดหมาย ประกันที่รับ และภาษากับคลินิกโดยตรง
+
+[Kassel: Find medical help](https://www.kvhessen.de/)
+
+ในระหว่างเวลาทำการ โปรดติดต่อ Hausarzt (ผู้ประกอบวิชาชีพทั่วไป) Apotheke (ร้านขายยา) ในพื้นที่สามารถให้คำแนะนำเกี่ยวกับยาได้ สำหรับการเจ็บป่วยเร่งด่วนที่ไม่สามารถรอจนกว่าการปฏิบัติจะกลับมาเปิดอีกครั้งแต่ไม่เป็นอันตรายถึงชีวิต โปรดโทร 116117 สำหรับเหตุฉุกเฉินที่คุกคามถึงชีวิตหรืออันตรายระยะยาวที่อาจเกิดขึ้น โปรดโทร 112 เมื่อไม่แน่ใจว่าชีวิตตกอยู่ในความเสี่ยงหรือไม่ ให้โทร 112
+
+[116117 / 112](https://www.kvb.de/ueber-uns/gesundheitspolitisches-engagement/insan-bayern/schnittstelle-116117-und-112)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/kassel/medical
+
+Language: th
+
+
+# Kassel - กีฬามหาวิทยาลัย
+
+ดูโปรแกรมกีฬาปัจจุบันของมหาวิทยาลัย ตรวจสอบคุณสมบัติ ค่าธรรมเนียม และวันลงทะเบียนก่อนจอง
+
+[Kassel: University sport](https://www.uni-kassel.de/einrichtung/unisport/ueber-uns.html)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/kassel/sports
+
+Language: th
+
+
+# Kassel - ร้านอาหาร
+
+เลือกจากคำแนะนำ Reddit และข้อความรีวิว Google ไม่ใช่แค่ดาว รีวิวเป็นประสบการณ์ส่วนตัวและอาจหลากหลาย ตรวจสอบเมนู กิจกรรม ราคา และกฎการเข้าปัจจุบัน
+
+## ตัวเลือกจากบรรณาธิการ
+
+### Falafel Grillpoint
+
+Werner-Hilpert-Straße 20, 34117 Kassel, Germany
+
+ฟาลาเฟลแรปใกล้ Hauptbahnhof Reddit และ Google เน้นฟาลาเฟล แต่ความเห็นเรื่องบริการมีทั้งดีและไม่ดี
+
+คะแนน Google ขณะตรวจสอบ: 4.4/5 (1224 รีวิว) ตรวจสอบ 29 พฤศจิกายน 2026
+
+[Google](https://www.google.com/maps/search/?api=1&query=Falafel+Grillpoint&query_place_id=ChIJkZOVYEo_u0cRhKGRKWSj0C4)
+
+[Reddit](https://www.reddit.com/r/Kassel/comments/1mcej5s/gutes_essen_in_kassel/)
+
+### CRUNCHY KEBAB
+
+Friedrich-Ebert-Straße 37, 34117 Kassel, Germany
+
+เคบับวีแกนในร้านเมนูผสม Reddit และ Google กล่าวถึงตัวเลือกนี้โดยเฉพาะ ยืนยันซอสและการเตรียมอาหาร
+
+คะแนน Google ขณะตรวจสอบ: 4.2/5 (1643 รีวิว) ตรวจสอบ 29 พฤศจิกายน 2026
+
+[Google](https://www.google.com/maps/search/?api=1&query=CRUNCHY+KEBAB&query_place_id=ChIJo6wi0nA_u0cRubZy6Rr2HhI)
+
+[Reddit](https://www.reddit.com/r/Kassel/comments/1mcej5s/gutes_essen_in_kassel/)
+
+[Website](https://www.crunchy-kebab.com/)
+
+## ตัวเลือกมังสวิรัติ
+
+### Herbstapfel
+
+Kohlenstraße 20, 34121 Kassel-Wehlheiden, Germany
+
+ร้านวีแกนที่เปลี่ยนเมนู Reddit แนะนำและ Google ชมอาหาร แต่มีความเห็นหลากหลายเรื่องปริมาณและบริการ
+
+คะแนน Google ขณะตรวจสอบ: 4.6/5 (1096 รีวิว) ตรวจสอบ 29 พฤศจิกายน 2026
+
+[Google](https://www.google.com/maps/search/?api=1&query=Herbstapfel&query_place_id=ChIJzdmPb10_u0cR3Ix4M3mJSMc)
+
+[Reddit](https://www.reddit.com/r/Kassel/comments/1rzl5z9/gutes_veganes_essen_in_kassel/)
+
+[Website](https://herbstapfel.de/)
+
+## อาหารในมหาวิทยาลัย
+
+ดูเมนู สถานที่ และเวลาทำการปัจจุบันจากหน้าอาหารของหน่วยบริการนักศึกษา สอบถามสารก่อภูมิแพ้กับโรงอาหาร
+
+[Zentralmensa Arnold-Bode-Straße](https://www.studierendenwerk-kassel.de/speiseplaene)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/kassel/restaurants
+
+Language: th
+
+
+# Kassel - พบปะผู้คน
+
+เลือกจากคำแนะนำ Reddit และข้อความรีวิว Google ไม่ใช่แค่ดาว รีวิวเป็นประสบการณ์ส่วนตัวและอาจหลากหลาย ตรวจสอบเมนู กิจกรรม ราคา และกฎการเข้าปัจจุบัน
+
+### Club Graf Karl
+
+Leipziger Str. 407, 34123 Kassel-Bettenhausen, Germany
+
+Techno, trance และดนตรีอิเล็กทรอนิกส์หนักขึ้น Reddit และ Google กล่าวถึงดนตรีและผู้คน เลือกตามงาน
+
+คะแนน Google ขณะตรวจสอบ: 4.8/5 (509 รีวิว) ตรวจสอบ 29 พฤศจิกายน 2026
+
+[Google](https://www.google.com/maps/search/?api=1&query=Club+Graf+Karl&query_place_id=ChIJQdJWuf45u0cRjoZWy-hRIAA)
+
+[Reddit](https://www.reddit.com/r/Kassel/comments/1n34jbr/advices_to_go_out/)
+
+[Website](https://grafkarl.de/)
+
+### Lolita Bar - Kassel
+
+Werner-Hilpert-Straße 22, 34117 Kassel, Germany
+
+คลับเล็กและบาร์ใกล้ Kulturbahnhof Reddit และ Google กล่าวถึงดนตรีและบรรยากาศสังคม ตรวจสอบห้องและงานที่เปิด
+
+คะแนน Google ขณะตรวจสอบ: 4.6/5 (399 รีวิว) ตรวจสอบ 29 พฤศจิกายน 2026
+
+[Google](https://www.google.com/maps/search/?api=1&query=Lolita+Bar+-+Kassel&query_place_id=ChIJDadWZ0o_u0cRcdKNrVwmyKc)
+
+[Reddit](https://www.reddit.com/r/Kassel/comments/1n34jbr/advices_to_go_out/)
+
+[Website](https://lolitabar.de/)
+
+ดูกิจกรรมนักศึกษานานาชาติและโปรแกรมต้อนรับปัจจุบันของมหาวิทยาลัย ตรวจสอบว่าใครเข้าร่วมได้และต้องลงทะเบียนหรือไม่
+
+[International](https://www.uni-kassel.de/uni/international/kontakt-und-service/veranstaltungen/veranstaltungen-fuer-internationale-studierende-alle-termine.html)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/kassel/party
+
+Language: th
+
+
+# Kassel - ซื้ออาหารในพื้นที่
+
+[ซูเปอร์มาร์เก็ต](https://germandex.com/th/germany/groceries)
+
+### Markthalle
+
+Tamilshop.com ขายสินค้าจากอินเดียและ Sri Lanka ทางออนไลน์ ข้อมูลกฎหมายระบุที่อยู่ใน Gummersbach ไม่ใช่ Bonn เป็นทางเลือกออนไลน์ ไม่ใช่ซูเปอร์มาร์เก็ตที่มีหน้าร้านใกล้ Bonn ซึ่งตรวจสอบแล้ว ตรวจสอบพื้นที่จัดส่ง ค่าบริการ และสินค้าที่มี
+
+[Markthalle](https://kasseler-markthalle.de/oeffnungszeiten/)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/kassel/groceries
+
+Language: th
+
+
+# Magdeburg - ลงทะเบียนที่อยู่
+
+ดูหน้าลงทะเบียนของเมืองสำหรับการนัดหมาย เอกสาร และคุณสมบัติการลงทะเบียนออนไลน์ นำหนังสือเดินทางหรือบัตรประจำตัวและ Wohnungsgeberbestätigung ไปด้วย ตรวจสอบรายการเอกสารทั้งหมด โดยเฉพาะเมื่อย้ายมาจากต่างประเทศ
+
+[Magdeburg: Register your address](https://www.magdeburg.de/B%C3%BCrger-Stadt/Verwaltung-Service/B%C3%BCrgerService/Online-Services/Wohnsitz-anmelden.php?FID=698.1823.1&ModID=10)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/magdeburg/admin
+
+Language: th
+
+
+# Magdeburg - ที่พักนักศึกษา
+
+สมัครผ่านเว็บไซต์ที่พักของหน่วยบริการนักศึกษาในพื้นที่ ตรวจสอบคุณสมบัติและขั้นตอน พร้อมหาห้องเช่าเอกชนควบคู่ไปด้วย
+
+[Magdeburg: Student housing](https://www.studentenwerk-magdeburg.de/wohnen/)
+
+เงินประกัน ค่าใช้จ่ายเพิ่มเติม หนังสือรับรองการย้ายเข้า และการตรวจสอบการหลอกลวง: อ่าน[คู่มือที่พักในเยอรมนี](https://germandex.com/th/germany/housing)ก่อนเซ็นสัญญา
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/magdeburg/housing
+
+Language: th
+
+
+# Magdeburg - หาความช่วยเหลือทางการแพทย์
+
+ใช้บริการผู้ป่วยของสมาคมแพทย์ระดับภูมิภาค ยืนยันการนัดหมาย ประกันที่รับ และภาษากับคลินิกโดยตรง
+
+[Magdeburg: Find medical help](https://www.kvsa.de/patienten/terminservicestelle)
+
+ในระหว่างเวลาทำการ โปรดติดต่อ Hausarzt (ผู้ประกอบวิชาชีพทั่วไป) Apotheke (ร้านขายยา) ในพื้นที่สามารถให้คำแนะนำเกี่ยวกับยาได้ สำหรับการเจ็บป่วยเร่งด่วนที่ไม่สามารถรอจนกว่าการปฏิบัติจะกลับมาเปิดอีกครั้งแต่ไม่เป็นอันตรายถึงชีวิต โปรดโทร 116117 สำหรับเหตุฉุกเฉินที่คุกคามถึงชีวิตหรืออันตรายระยะยาวที่อาจเกิดขึ้น โปรดโทร 112 เมื่อไม่แน่ใจว่าชีวิตตกอยู่ในความเสี่ยงหรือไม่ ให้โทร 112
+
+[116117 / 112](https://www.kvb.de/ueber-uns/gesundheitspolitisches-engagement/insan-bayern/schnittstelle-116117-und-112)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/magdeburg/medical
+
+Language: th
+
+
+# Magdeburg - กีฬามหาวิทยาลัย
+
+ดูโปรแกรมกีฬาปัจจุบันของมหาวิทยาลัย ตรวจสอบคุณสมบัติ ค่าธรรมเนียม และวันลงทะเบียนก่อนจอง
+
+[Magdeburg: University sport](https://www.spoz.ovgu.de/spoz/en/Services/Elegibility+_+Registration+_+Fees-p-18.html)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/magdeburg/sports
+
+Language: th
+
+
+# Magdeburg - ร้านอาหาร
+
+เลือกจากคำแนะนำ Reddit และข้อความรีวิว Google ไม่ใช่แค่ดาว รีวิวเป็นประสบการณ์ส่วนตัวและอาจหลากหลาย ตรวจสอบเมนู กิจกรรม ราคา และกฎการเข้าปัจจุบัน
+
+## ตัวเลือกจากบรรณาธิการ
+
+### Seoul Garten
+
+Breiter Weg 224, 39104 Magdeburg, Germany
+
+อาหารเกาหลี Reddit กล่าวถึงอาหารมังสวิรัติ Google ชมอาหารแต่มีคำวิจารณ์บริการ ตรวจสอบตัวเลือกมังสวิรัติปัจจุบันโดยตรง
+
+คะแนน Google ขณะตรวจสอบ: 4.7/5 (329 รีวิว) ตรวจสอบ 29 พฤศจิกายน 2026
+
+[Google](https://www.google.com/maps/search/?api=1&query=Seoul+Garten&query_place_id=ChIJ95wyVgD1pUcReo8hLEZplfY)
+
+[Reddit](https://www.reddit.com/r/magdeburg/comments/1txm4kj/restaurantvorschl%C3%A4ge_magdeburg/)
+
+[Website](https://seoulgarten.de/)
+
+### Côba
+
+Keplerstraße 5, 39104 Magdeburg-Altstadt, Germany
+
+อาหารเวียดนามที่มีตัวเลือกมังสวิรัติ Reddit และ Google กล่าวถึงตัวเลือกมังสวิรัติและวีแกน ยืนยันวัตถุดิบกับร้าน
+
+คะแนน Google ขณะตรวจสอบ: 4.6/5 (1549 รีวิว) ตรวจสอบ 29 พฤศจิกายน 2026
+
+[Google](https://www.google.com/maps/search/?api=1&query=C%C3%B4ba&query_place_id=ChIJuQZINPH1pUcR3_xQBtRqQwU)
+
+[Reddit](https://www.reddit.com/r/magdeburg/comments/1txm4kj/restaurantvorschl%C3%A4ge_magdeburg/)
+
+[Website](https://cobamagdeburg.de/)
+
+## ตัวเลือกมังสวิรัติ
+
+### BOTANICA • pflanzlich fine • regional •saisonal
+
+Otto-von-Guericke-Straße 66, 39104 Magdeburg-Altstadt, Germany
+
+อาหารจากพืชตามฤดูกาล Reddit และ Google แนะนำอาหารวีแกน ตรวจสอบเมนูที่เปลี่ยนไป เหมาะนั่งกินมากกว่าของว่างด่วน
+
+คะแนน Google ขณะตรวจสอบ: 4.7/5 (702 รีวิว) ตรวจสอบ 29 พฤศจิกายน 2026
+
+[Google](https://www.google.com/maps/search/?api=1&query=BOTANICA+%E2%80%A2+pflanzlich+fine+%E2%80%A2+regional+%E2%80%A2saisonal&query_place_id=ChIJxecGiWf1pUcRDsz_4r71PJ4)
+
+[Reddit](https://www.reddit.com/r/magdeburg/comments/1txm4kj/restaurantvorschl%C3%A4ge_magdeburg/)
+
+[Website](https://botanica.madame-lulu.com/)
+
+## อาหารในมหาวิทยาลัย
+
+ดูเมนู สถานที่ และเวลาทำการปัจจุบันจากหน้าอาหารของหน่วยบริการนักศึกษา สอบถามสารก่อภูมิแพ้กับโรงอาหาร
+
+[Mensa UniCampus Magdeburg](https://www.studentenwerk-magdeburg.de/mensen-cafeterien/)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/magdeburg/restaurants
+
+Language: th
+
+
+# Magdeburg - พบปะผู้คน
+
+เลือกจากคำแนะนำ Reddit และข้อความรีวิว Google ไม่ใช่แค่ดาว รีวิวเป็นประสบการณ์ส่วนตัวและอาจหลากหลาย ตรวจสอบเมนู กิจกรรม ราคา และกฎการเข้าปัจจุบัน
+
+### Insel der Jugend - Magdeburg
+
+Maybachstraße 8, 39104 Magdeburg, Germany
+
+คืนดนตรีอิเล็กทรอนิกส์และกิจกรรมอื่น Reddit และ Google กล่าวถึงดนตรีและสถานที่ แต่บริการและความปลอดภัยมีรีวิวหลากหลาย ตรวจสอบงานนั้นโดยเฉพาะ
+
+คะแนน Google ขณะตรวจสอบ: 4.2/5 (282 รีวิว) ตรวจสอบ 29 พฤศจิกายน 2026
+
+[Google](https://www.google.com/maps/search/?api=1&query=Insel+der+Jugend+-+Magdeburg&query_place_id=ChIJle4H6PT1pUcRch938TUfxKI)
+
+[Reddit](https://www.reddit.com/r/magdeburg/comments/1c9py1a/magdeburger_clubs/)
+
+[Website](https://www.inselderjugend.de/)
+
+### Geheimclub
+
+Münchenhofstraße 37, 39124 Magdeburg, Germany
+
+คลับ techno Reddit และ Google เน้นดนตรีและฟลอร์เต้นรำ บรรยากาศเปลี่ยนตามคืน ตรวจสอบรายชื่อศิลปินปัจจุบัน
+
+คะแนน Google ขณะตรวจสอบ: 4.4/5 (390 รีวิว) ตรวจสอบ 29 พฤศจิกายน 2026
+
+[Google](https://www.google.com/maps/search/?api=1&query=Geheimclub&query_place_id=ChIJm71FMEFfr0cRsEJQ9ZUZ3OQ)
+
+[Reddit](https://www.reddit.com/r/magdeburg/comments/1c9py1a/magdeburger_clubs/)
+
+[Website](https://www.geheimclub.de/ueber-uns/)
+
+ดูกิจกรรมนักศึกษานานาชาติและโปรแกรมต้อนรับปัจจุบันของมหาวิทยาลัย ตรวจสอบว่าใครเข้าร่วมได้และต้องลงทะเบียนหรือไม่
+
+[International](https://magdeburg.university/en/welcome_weeks.html)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/magdeburg/party
+
+Language: th
+
+
+# Magdeburg - ซื้ออาหารในพื้นที่
+
+[ซูเปอร์มาร์เก็ต](https://germandex.com/th/germany/groceries)
+
+### Alter Markt
+
+Markthalle มีผลไม้ ผัก และอาหารอื่น ๆ ตรวจสอบเวลาทำการปัจจุบันและข้อยกเว้นวันหยุดก่อนเดินทาง
+
+[Magdeburg](https://www.magdeburg.de/B%C3%BCrger-Stadt/System/Adressen/Wochenmarkt-auf-dem-Alten-Markt.php?FID=557.309.1&ModID=9)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/magdeburg/groceries
 
 Language: th
 

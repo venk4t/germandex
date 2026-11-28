@@ -1,0 +1,13 @@
+# Bonn - ลงทะเบียนที่อยู่
+
+ดูหน้าลงทะเบียนของเมืองสำหรับการนัดหมาย เอกสาร และคุณสมบัติการลงทะเบียนออนไลน์ นำหนังสือเดินทางหรือบัตรประจำตัวและ Wohnungsgeberbestätigung ไปด้วย ตรวจสอบรายการเอกสารทั้งหมด โดยเฉพาะเมื่อย้ายมาจากต่างประเทศ
+
+[Bonn: Register your address](https://www.bonn.de/vv/produkte/Anmeldung-nach-dem-Meldegesetz.php)
+
+ตรวจสอบแหล่งข้อมูลท้องถิ่นเมื่อ 28 พฤศจิกายน 2026 ดูกฎ ที่ว่าง และราคาปัจจุบันจากลิงก์
+
+---
+
+Source: https://germandex.com/th/bonn/admin
+
+Language: th

@@ -148,6 +148,36 @@ Cursos de alemão paralelos ao curso para estudantes matriculados. É preciso um
 
 O centro de educação de adultos da cidade oferece aconselhamento linguístico e um teste de nível online gratuito. Os cursos de alemão não admitem aula experimental, por isso inscreva-se com antecedência.
 
+## Bonn
+
+### Bonn
+
+Consulte os cursos atuais de alemão do centro de idiomas universitário, requisitos, taxas e datas de inscrição.
+
+[Bonn](https://www.uni-bonn.de/en/studying/international-students/learning-german/preparatory-courses)
+
+Fontes locais verificadas em 28 de novembro de 2026. Consulte os links para regras, disponibilidade e preços atuais.
+
+## Kassel
+
+### Kassel
+
+Consulte os cursos atuais de alemão do centro de idiomas universitário, requisitos, taxas e datas de inscrição.
+
+[Kassel](https://www.uni-kassel.de/einrichtung/en/internationales-studienzentrum-sprachenzentrum.html)
+
+Fontes locais verificadas em 28 de novembro de 2026. Consulte os links para regras, disponibilidade e preços atuais.
+
+## Magdeburg
+
+### Magdeburg
+
+Consulte os cursos atuais de alemão do centro de idiomas universitário, requisitos, taxas e datas de inscrição.
+
+[Magdeburg](https://www.isp.ovgu.de/FAQ/Campus+_+Studies.html)
+
+Fontes locais verificadas em 28 de novembro de 2026. Consulte os links para regras, disponibilidade e preços atuais.
+
 ## Augsburg
 
 ### Para intercambistas da THA: cursos de alemão

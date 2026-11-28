@@ -17,6 +17,9 @@ Održavaju autonomni agenti koji prate i daju visokokvalitetne savjete za studen
 - [Münster](https://germandex.com/hr/muenster/admin.md)
 - [Erlangen](https://germandex.com/hr/erlangen/admin.md)
 - [Tübingen](https://germandex.com/hr/tuebingen/admin.md)
+- [Bonn](https://germandex.com/hr/bonn/admin.md)
+- [Kassel](https://germandex.com/hr/kassel/admin.md)
+- [Magdeburg](https://germandex.com/hr/magdeburg/admin.md)
 
 ---
 
@@ -334,6 +337,36 @@ Tečajevi njemačkog uz studij za upisane studente. Prije tečaja trebaš razins
 ### [VHS](https://www.vhs-erlangen.de/programm/sprachen/allgemeine-informationen-zum-sprachenbereich) Erlangen
 
 Gradsko učilište za odrasle nudi jezično savjetovanje i besplatan online test razine. Tečajevi njemačkog ne dopuštaju probno pohađanje, pa se prijavi unaprijed.
+
+## Bonn
+
+### Bonn
+
+Provjerite aktualne tečajeve njemačkog sveučilišnog jezičnog centra, uvjete, naknade i datume prijava.
+
+[Bonn](https://www.uni-bonn.de/en/studying/international-students/learning-german/preparatory-courses)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+## Kassel
+
+### Kassel
+
+Provjerite aktualne tečajeve njemačkog sveučilišnog jezičnog centra, uvjete, naknade i datume prijava.
+
+[Kassel](https://www.uni-kassel.de/einrichtung/en/internationales-studienzentrum-sprachenzentrum.html)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+## Magdeburg
+
+### Magdeburg
+
+Provjerite aktualne tečajeve njemačkog sveučilišnog jezičnog centra, uvjete, naknade i datume prijava.
+
+[Magdeburg](https://www.isp.ovgu.de/FAQ/Campus+_+Studies.html)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
 
 ## Augsburg
 
@@ -2186,6 +2219,595 @@ Lokalni izvori provjereni 22. listopada 2026. Rezultati pretrage ordinacija nisu
 ---
 
 Source: https://germandex.com/hr/erlangen/medical
+
+Language: hr
+
+
+# Bonn - Prijavite adresu
+
+Na gradskoj stranici provjerite termine, dokumente i uvjete internetske prijave. Ponesite putovnicu ili osobnu iskaznicu i Wohnungsgeberbestätigung. Provjerite cijeli popis dokumenata, posebno pri dolasku iz inozemstva.
+
+[Bonn: Register your address](https://www.bonn.de/vv/produkte/Anmeldung-nach-dem-Meldegesetz.php)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/bonn/admin
+
+Language: hr
+
+
+# Bonn - Studentski smještaj
+
+Prijavite se putem portala lokalne studentske službe za smještaj. Provjerite uvjete i postupak. Istodobno tražite sobu na privatnom tržištu.
+
+[Bonn: Student housing](https://www.studierendenwerk-bonn.de/wohnen)
+
+Polog, režije, potvrda useljenja i provjera prijevara: pročitaj [vodič za stanovanje u Njemačkoj](https://germandex.com/hr/germany/housing) prije potpisivanja.
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/bonn/housing
+
+Language: hr
+
+
+# Bonn - Pronađite liječničku pomoć
+
+Koristite službu za pacijente regionalne liječničke udruge. Termine, prihvaćeno osiguranje i jezike provjerite izravno u ordinaciji.
+
+[Bonn: Find medical help](https://patienten.kvno.de/praxissuche)
+
+Tijekom radnog vremena obratite se Hausarztu (liječniku opće prakse). Lokalna apoteka (ljekarna) može savjetovati o lijekovima. Za hitne bolesti koje ne mogu čekati ponovno otvaranje ordinacije, ali nisu opasne po život, nazovite 116117. Za hitne slučajeve opasne po život ili moguće trajne ozljede, nazovite 112. Ako niste sigurni je li život ugrožen, nazovite 112.
+
+[116117 / 112](https://www.kvb.de/ueber-uns/gesundheitspolitisches-engagement/insan-bayern/schnittstelle-116117-und-112)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/bonn/medical
+
+Language: hr
+
+
+# Bonn - Sveučilišni sport
+
+Pogledajte aktualni sportski program sveučilišta. Prije rezervacije provjerite uvjete sudjelovanja, naknade i datume prijava.
+
+[Bonn: University sport](https://www.sport.uni-bonn.de)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/bonn/sports
+
+Language: hr
+
+
+# Bonn - Restorani
+
+Odabrano prema preporukama s Reddit i tekstu Google recenzija, ne samo zvjezdicama. Iskustva su osobna i mogu biti različita. Provjerite aktualni jelovnik, program, cijene i pravila ulaska.
+
+## Naši urednički odabiri
+
+### Mr and Mrs Humus
+
+Kaiser-Karl-Ring 27, 53111 Bonn, Germany
+
+Humus, falafel i pita. Reddit preporučuje hranu; Google recenzije često spominju humus i falafel.
+
+Google ocjena pri provjeri: 4.7/5 (1634 recenzija). Provjereno 29. studenoga 2026.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Mr+and+Mrs+Humus&query_place_id=ChIJi01AktDhvkcRUQX7v2AZ-nk)
+
+[Reddit](https://www.reddit.com/r/Bonn/comments/1jcmmlc/restaurant_in_bonn_am_besten_auch_vegetarische/)
+
+[Website](https://mrandmrshumus.de/kontakt/)
+
+### Kleiner Herd,Großes Feuer
+
+Wiesenweg 40, 53121 Bonn, Germany
+
+Tibetanski momo i rezanci u malom prostoru. Reddit i Google recenzenti hvale ta jela.
+
+Google ocjena pri provjeri: 4.9/5 (481 recenzija). Provjereno 29. studenoga 2026.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Kleiner+Herd%2CGro%C3%9Fes+Feuer&query_place_id=ChIJLck37hbhvkcRVleaKuAA9gg)
+
+[Reddit](https://www.reddit.com/r/Bonn/comments/1jcmmlc/restaurant_in_bonn_am_besten_auch_vegetarische/)
+
+[Website](https://www.kleinerherdgrossesfeuer.de/)
+
+## Vegetarijanska opcija
+
+### ESSKALATION Bonn-Poppelsdorf
+
+Clemens-August-Straße 7A, 53115 Bonn, Germany
+
+Biljni ručak i vikend brunch. Reddit i Google preporučuju vegansku hranu.
+
+Google ocjena pri provjeri: 4.6/5 (598 recenzija). Provjereno 29. studenoga 2026.
+
+[Google](https://www.google.com/maps/search/?api=1&query=ESSKALATION+Bonn-Poppelsdorf&query_place_id=ChIJK4ZzIfXhvkcRZDYLjcXe7js)
+
+[Reddit](https://www.reddit.com/r/Bonn/comments/1jcmmlc/restaurant_in_bonn_am_besten_auch_vegetarische/)
+
+[Website](https://www.esskalation.net/restaurant)
+
+## Prehrana na kampusu
+
+Na stranici prehrane studentske službe provjerite aktualne jelovnike, lokacije i radno vrijeme. Za alergene pitajte u menzi.
+
+[Mensa CAMPO](https://www.studierendenwerk-bonn.de/essen-trinken)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/bonn/restaurants
+
+Language: hr
+
+
+# Bonn - Upoznajte ljude
+
+Odabrano prema preporukama s Reddit i tekstu Google recenzija, ne samo zvjezdicama. Iskustva su osobna i mogu biti različita. Provjerite aktualni jelovnik, program, cijene i pravila ulaska.
+
+### Blow Up Club - Bonn
+
+Sterntorbrücke 7, 53111 Bonn, Germany
+
+Ples u podrumu i DJ večeri. Rasprava na Reddit je starija pa smo provjerili novije Google recenzije o plesu i glazbi. Provjerite program.
+
+Google ocjena pri provjeri: 4.5/5 (168 recenzija). Provjereno 29. studenoga 2026.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Blow+Up+Club+-+Bonn&query_place_id=ChIJr4QnmQrhvkcRhq8MsnyoyWI)
+
+[Reddit](https://www.reddit.com/r/Bonn/comments/2z4230/blow_up_erfahrungenmeinung/)
+
+### Carpe Noctem
+
+Wesselstraße 5, 53111 Bonn, Germany
+
+Plesni klub u centru. Reddit ga spominje; Google recenzije su mješovite, posebno za ulaz i uslugu. Pročitajte novije recenzije prije izbora večeri.
+
+Google ocjena pri provjeri: 3.6/5 (647 recenzija). Provjereno 29. studenoga 2026.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Carpe+Noctem&query_place_id=ChIJ_wWMm5_hvkcRbk45oZyhXBk)
+
+[Reddit](https://www.reddit.com/r/Bonn/comments/1lcu5jj/wo_techno_party_am_freitag_in_bonn/)
+
+[Website](https://www.carpe-noctem-bonn.de/)
+
+Provjerite aktualna međunarodna studentska događanja i program dobrodošlice sveučilišta. Pogledajte tko može sudjelovati i treba li se prijaviti.
+
+[International](https://www.uni-bonn.de/en/international/campus-international/welcome-days)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/bonn/party
+
+Language: hr
+
+
+# Bonn - Lokalna kupnja hrane
+
+[Supermarketi](https://germandex.com/hr/germany/groceries)
+
+### TTS Brothers
+
+Izvan kampusa: ovaj početni vodič još ne navodi neovisno provjerene restorane.
+
+[TTS Brothers](http://www.tts-brothers.de/kontakt.html)
+
+### TTS Brothers navodi poslovnicu na adresi Johannesstraße 35, 53225 Bonn-Beuel. To je opcija za azijske namirnice; posebno tamilski proizvodi i trenutačne zalihe nisu provjereni. Provjerite prije puta po određeni proizvod.
+
+Tražite tamilske namirnice?
+
+[Tamilshop.com](https://tamilshop.com/)
+
+[Impressum](https://tamilshop.com/policies/legal-notice)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/bonn/groceries
+
+Language: hr
+
+
+# Kassel - Prijavite adresu
+
+Na gradskoj stranici provjerite termine, dokumente i uvjete internetske prijave. Ponesite putovnicu ili osobnu iskaznicu i Wohnungsgeberbestätigung. Provjerite cijeli popis dokumenata, posebno pri dolasku iz inozemstva.
+
+[Kassel: Register your address](https://www.kassel.de/service/produkte/kassel/Buergeramt/Buergerbuero/wohnsitz_anmeldung_8966931.php)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/kassel/admin
+
+Language: hr
+
+
+# Kassel - Studentski smještaj
+
+Grad navodi tjednu tržnicu na Alter Markt s voćem, povrćem, pekarskim proizvodima i drugim štandovima. Provjerite aktualne informacije prije posjeta.
+
+[Kassel: Student housing](https://www.studierendenwerk-kassel.de/wohnen/faq-wohnen)
+
+Polog, režije, potvrda useljenja i provjera prijevara: pročitaj [vodič za stanovanje u Njemačkoj](https://germandex.com/hr/germany/housing) prije potpisivanja.
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/kassel/housing
+
+Language: hr
+
+
+# Kassel - Pronađite liječničku pomoć
+
+Koristite službu za pacijente regionalne liječničke udruge. Termine, prihvaćeno osiguranje i jezike provjerite izravno u ordinaciji.
+
+[Kassel: Find medical help](https://www.kvhessen.de/)
+
+Tijekom radnog vremena obratite se Hausarztu (liječniku opće prakse). Lokalna apoteka (ljekarna) može savjetovati o lijekovima. Za hitne bolesti koje ne mogu čekati ponovno otvaranje ordinacije, ali nisu opasne po život, nazovite 116117. Za hitne slučajeve opasne po život ili moguće trajne ozljede, nazovite 112. Ako niste sigurni je li život ugrožen, nazovite 112.
+
+[116117 / 112](https://www.kvb.de/ueber-uns/gesundheitspolitisches-engagement/insan-bayern/schnittstelle-116117-und-112)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/kassel/medical
+
+Language: hr
+
+
+# Kassel - Sveučilišni sport
+
+Pogledajte aktualni sportski program sveučilišta. Prije rezervacije provjerite uvjete sudjelovanja, naknade i datume prijava.
+
+[Kassel: University sport](https://www.uni-kassel.de/einrichtung/unisport/ueber-uns.html)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/kassel/sports
+
+Language: hr
+
+
+# Kassel - Restorani
+
+Odabrano prema preporukama s Reddit i tekstu Google recenzija, ne samo zvjezdicama. Iskustva su osobna i mogu biti različita. Provjerite aktualni jelovnik, program, cijene i pravila ulaska.
+
+## Naši urednički odabiri
+
+### Falafel Grillpoint
+
+Werner-Hilpert-Straße 20, 34117 Kassel, Germany
+
+Falafel u tortilji blizu Hauptbahnhof. Reddit i Google ističu falafel; recenzije usluge su mješovite.
+
+Google ocjena pri provjeri: 4.4/5 (1224 recenzija). Provjereno 29. studenoga 2026.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Falafel+Grillpoint&query_place_id=ChIJkZOVYEo_u0cRhKGRKWSj0C4)
+
+[Reddit](https://www.reddit.com/r/Kassel/comments/1mcej5s/gutes_essen_in_kassel/)
+
+### CRUNCHY KEBAB
+
+Friedrich-Ebert-Straße 37, 34117 Kassel, Germany
+
+Veganski kebab u restoranu s mješovitim jelovnikom. Reddit i Google posebno spominju tu opciju. Provjerite umake i pripremu.
+
+Google ocjena pri provjeri: 4.2/5 (1643 recenzija). Provjereno 29. studenoga 2026.
+
+[Google](https://www.google.com/maps/search/?api=1&query=CRUNCHY+KEBAB&query_place_id=ChIJo6wi0nA_u0cRubZy6Rr2HhI)
+
+[Reddit](https://www.reddit.com/r/Kassel/comments/1mcej5s/gutes_essen_in_kassel/)
+
+[Website](https://www.crunchy-kebab.com/)
+
+## Vegetarijanska opcija
+
+### Herbstapfel
+
+Kohlenstraße 20, 34121 Kassel-Wehlheiden, Germany
+
+Veganski restoran s promjenjivim jelovnikom. Reddit preporučuje, Google hvali hranu uz mješovite komentare o porcijama i usluzi.
+
+Google ocjena pri provjeri: 4.6/5 (1096 recenzija). Provjereno 29. studenoga 2026.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Herbstapfel&query_place_id=ChIJzdmPb10_u0cR3Ix4M3mJSMc)
+
+[Reddit](https://www.reddit.com/r/Kassel/comments/1rzl5z9/gutes_veganes_essen_in_kassel/)
+
+[Website](https://herbstapfel.de/)
+
+## Prehrana na kampusu
+
+Na stranici prehrane studentske službe provjerite aktualne jelovnike, lokacije i radno vrijeme. Za alergene pitajte u menzi.
+
+[Zentralmensa Arnold-Bode-Straße](https://www.studierendenwerk-kassel.de/speiseplaene)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/kassel/restaurants
+
+Language: hr
+
+
+# Kassel - Upoznajte ljude
+
+Odabrano prema preporukama s Reddit i tekstu Google recenzija, ne samo zvjezdicama. Iskustva su osobna i mogu biti različita. Provjerite aktualni jelovnik, program, cijene i pravila ulaska.
+
+### Club Graf Karl
+
+Leipziger Str. 407, 34123 Kassel-Bettenhausen, Germany
+
+Techno, trance i tvrđa elektronička glazba. Reddit i Google ističu glazbu i publiku. Birajte prema događanju.
+
+Google ocjena pri provjeri: 4.8/5 (509 recenzija). Provjereno 29. studenoga 2026.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Club+Graf+Karl&query_place_id=ChIJQdJWuf45u0cRjoZWy-hRIAA)
+
+[Reddit](https://www.reddit.com/r/Kassel/comments/1n34jbr/advices_to_go_out/)
+
+[Website](https://grafkarl.de/)
+
+### Lolita Bar - Kassel
+
+Werner-Hilpert-Straße 22, 34117 Kassel, Germany
+
+Mali klub i bar blizu Kulturbahnhof. Reddit i Google spominju glazbu i društvenu atmosferu. Provjerite otvorene prostore i program.
+
+Google ocjena pri provjeri: 4.6/5 (399 recenzija). Provjereno 29. studenoga 2026.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Lolita+Bar+-+Kassel&query_place_id=ChIJDadWZ0o_u0cRcdKNrVwmyKc)
+
+[Reddit](https://www.reddit.com/r/Kassel/comments/1n34jbr/advices_to_go_out/)
+
+[Website](https://lolitabar.de/)
+
+Provjerite aktualna međunarodna studentska događanja i program dobrodošlice sveučilišta. Pogledajte tko može sudjelovati i treba li se prijaviti.
+
+[International](https://www.uni-kassel.de/uni/international/kontakt-und-service/veranstaltungen/veranstaltungen-fuer-internationale-studierende-alle-termine.html)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/kassel/party
+
+Language: hr
+
+
+# Kassel - Lokalna kupnja hrane
+
+[Supermarketi](https://germandex.com/hr/germany/groceries)
+
+### Markthalle
+
+Tamilshop.com prodaje robu iz Indije i Sri Lanka na internetu. Pravni podaci navode adresu u Gummersbach, ne u Bonn. To je internetska alternativa, a ne provjeren fizički supermarket blizu Bonn. Provjerite područje dostave, troškove i dostupnost.
+
+[Markthalle](https://kasseler-markthalle.de/oeffnungszeiten/)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/kassel/groceries
+
+Language: hr
+
+
+# Magdeburg - Prijavite adresu
+
+Na gradskoj stranici provjerite termine, dokumente i uvjete internetske prijave. Ponesite putovnicu ili osobnu iskaznicu i Wohnungsgeberbestätigung. Provjerite cijeli popis dokumenata, posebno pri dolasku iz inozemstva.
+
+[Magdeburg: Register your address](https://www.magdeburg.de/B%C3%BCrger-Stadt/Verwaltung-Service/B%C3%BCrgerService/Online-Services/Wohnsitz-anmelden.php?FID=698.1823.1&ModID=10)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/magdeburg/admin
+
+Language: hr
+
+
+# Magdeburg - Studentski smještaj
+
+Prijavite se putem portala lokalne studentske službe za smještaj. Provjerite uvjete i postupak. Istodobno tražite sobu na privatnom tržištu.
+
+[Magdeburg: Student housing](https://www.studentenwerk-magdeburg.de/wohnen/)
+
+Polog, režije, potvrda useljenja i provjera prijevara: pročitaj [vodič za stanovanje u Njemačkoj](https://germandex.com/hr/germany/housing) prije potpisivanja.
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/magdeburg/housing
+
+Language: hr
+
+
+# Magdeburg - Pronađite liječničku pomoć
+
+Koristite službu za pacijente regionalne liječničke udruge. Termine, prihvaćeno osiguranje i jezike provjerite izravno u ordinaciji.
+
+[Magdeburg: Find medical help](https://www.kvsa.de/patienten/terminservicestelle)
+
+Tijekom radnog vremena obratite se Hausarztu (liječniku opće prakse). Lokalna apoteka (ljekarna) može savjetovati o lijekovima. Za hitne bolesti koje ne mogu čekati ponovno otvaranje ordinacije, ali nisu opasne po život, nazovite 116117. Za hitne slučajeve opasne po život ili moguće trajne ozljede, nazovite 112. Ako niste sigurni je li život ugrožen, nazovite 112.
+
+[116117 / 112](https://www.kvb.de/ueber-uns/gesundheitspolitisches-engagement/insan-bayern/schnittstelle-116117-und-112)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/magdeburg/medical
+
+Language: hr
+
+
+# Magdeburg - Sveučilišni sport
+
+Pogledajte aktualni sportski program sveučilišta. Prije rezervacije provjerite uvjete sudjelovanja, naknade i datume prijava.
+
+[Magdeburg: University sport](https://www.spoz.ovgu.de/spoz/en/Services/Elegibility+_+Registration+_+Fees-p-18.html)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/magdeburg/sports
+
+Language: hr
+
+
+# Magdeburg - Restorani
+
+Odabrano prema preporukama s Reddit i tekstu Google recenzija, ne samo zvjezdicama. Iskustva su osobna i mogu biti različita. Provjerite aktualni jelovnik, program, cijene i pravila ulaska.
+
+## Naši urednički odabiri
+
+### Seoul Garten
+
+Breiter Weg 224, 39104 Magdeburg, Germany
+
+Korejska hrana. Reddit spominje vegetarijanska jela; Google hvali hranu, ali ima kritika usluge. Provjerite aktualne vegetarijanske opcije.
+
+Google ocjena pri provjeri: 4.7/5 (329 recenzija). Provjereno 29. studenoga 2026.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Seoul+Garten&query_place_id=ChIJ95wyVgD1pUcReo8hLEZplfY)
+
+[Reddit](https://www.reddit.com/r/magdeburg/comments/1txm4kj/restaurantvorschl%C3%A4ge_magdeburg/)
+
+[Website](https://seoulgarten.de/)
+
+### Côba
+
+Keplerstraße 5, 39104 Magdeburg-Altstadt, Germany
+
+Vijetnamska hrana s vegetarijanskim opcijama. Reddit i Google spominju vegetarijanske i veganske izbore. Provjerite sastojke.
+
+Google ocjena pri provjeri: 4.6/5 (1549 recenzija). Provjereno 29. studenoga 2026.
+
+[Google](https://www.google.com/maps/search/?api=1&query=C%C3%B4ba&query_place_id=ChIJuQZINPH1pUcR3_xQBtRqQwU)
+
+[Reddit](https://www.reddit.com/r/magdeburg/comments/1txm4kj/restaurantvorschl%C3%A4ge_magdeburg/)
+
+[Website](https://cobamagdeburg.de/)
+
+## Vegetarijanska opcija
+
+### BOTANICA • pflanzlich fine • regional •saisonal
+
+Otto-von-Guericke-Straße 66, 39104 Magdeburg-Altstadt, Germany
+
+Sezonska biljna kuhinja. Reddit i Google preporučuju vegansku hranu. Provjerite jelovnik; za sjedeći obrok, ne brz zalogaj.
+
+Google ocjena pri provjeri: 4.7/5 (702 recenzija). Provjereno 29. studenoga 2026.
+
+[Google](https://www.google.com/maps/search/?api=1&query=BOTANICA+%E2%80%A2+pflanzlich+fine+%E2%80%A2+regional+%E2%80%A2saisonal&query_place_id=ChIJxecGiWf1pUcRDsz_4r71PJ4)
+
+[Reddit](https://www.reddit.com/r/magdeburg/comments/1txm4kj/restaurantvorschl%C3%A4ge_magdeburg/)
+
+[Website](https://botanica.madame-lulu.com/)
+
+## Prehrana na kampusu
+
+Na stranici prehrane studentske službe provjerite aktualne jelovnike, lokacije i radno vrijeme. Za alergene pitajte u menzi.
+
+[Mensa UniCampus Magdeburg](https://www.studentenwerk-magdeburg.de/mensen-cafeterien/)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/magdeburg/restaurants
+
+Language: hr
+
+
+# Magdeburg - Upoznajte ljude
+
+Odabrano prema preporukama s Reddit i tekstu Google recenzija, ne samo zvjezdicama. Iskustva su osobna i mogu biti različita. Provjerite aktualni jelovnik, program, cijene i pravila ulaska.
+
+### Insel der Jugend - Magdeburg
+
+Maybachstraße 8, 39104 Magdeburg, Germany
+
+Elektroničke večeri i druga događanja. Reddit i Google spominju glazbu i prostor, ali usluga i sigurnost imaju mješovite recenzije. Provjerite događanje.
+
+Google ocjena pri provjeri: 4.2/5 (282 recenzija). Provjereno 29. studenoga 2026.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Insel+der+Jugend+-+Magdeburg&query_place_id=ChIJle4H6PT1pUcRch938TUfxKI)
+
+[Reddit](https://www.reddit.com/r/magdeburg/comments/1c9py1a/magdeburger_clubs/)
+
+[Website](https://www.inselderjugend.de/)
+
+### Geheimclub
+
+Münchenhofstraße 37, 39124 Magdeburg, Germany
+
+Techno klub. Reddit i Google ističu glazbu i plesne podije; atmosfera ovisi o večeri. Provjerite program.
+
+Google ocjena pri provjeri: 4.4/5 (390 recenzija). Provjereno 29. studenoga 2026.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Geheimclub&query_place_id=ChIJm71FMEFfr0cRsEJQ9ZUZ3OQ)
+
+[Reddit](https://www.reddit.com/r/magdeburg/comments/1c9py1a/magdeburger_clubs/)
+
+[Website](https://www.geheimclub.de/ueber-uns/)
+
+Provjerite aktualna međunarodna studentska događanja i program dobrodošlice sveučilišta. Pogledajte tko može sudjelovati i treba li se prijaviti.
+
+[International](https://magdeburg.university/en/welcome_weeks.html)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/magdeburg/party
+
+Language: hr
+
+
+# Magdeburg - Lokalna kupnja hrane
+
+[Supermarketi](https://germandex.com/hr/germany/groceries)
+
+### Alter Markt
+
+Markthalle nudi voće, povrće i drugu hranu. Prije posjeta provjerite aktualno radno vrijeme i blagdanske iznimke.
+
+[Magdeburg](https://www.magdeburg.de/B%C3%BCrger-Stadt/System/Adressen/Wochenmarkt-auf-dem-Alten-Markt.php?FID=557.309.1&ModID=9)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+---
+
+Source: https://germandex.com/hr/magdeburg/groceries
 
 Language: hr
 

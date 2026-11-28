@@ -148,6 +148,36 @@ Study-accompanying German courses for enrolled students. You need a placement be
 
 The city's adult education centre offers a language advice service and a free online level test. German courses are not open for trial attendance, so register in advance.
 
+## Bonn
+
+### Bonn
+
+Check the university language centre's current German courses, eligibility, fees and registration dates.
+
+[Bonn](https://www.uni-bonn.de/en/studying/international-students/learning-german/preparatory-courses)
+
+Local sources checked 28 November 2026. Check the linked pages for current rules, availability and prices.
+
+## Kassel
+
+### Kassel
+
+Check the university language centre's current German courses, eligibility, fees and registration dates.
+
+[Kassel](https://www.uni-kassel.de/einrichtung/en/internationales-studienzentrum-sprachenzentrum.html)
+
+Local sources checked 28 November 2026. Check the linked pages for current rules, availability and prices.
+
+## Magdeburg
+
+### Magdeburg
+
+Check the university language centre's current German courses, eligibility, fees and registration dates.
+
+[Magdeburg](https://www.isp.ovgu.de/FAQ/Campus+_+Studies.html)
+
+Local sources checked 28 November 2026. Check the linked pages for current rules, availability and prices.
+
 ## Augsburg
 
 ### For THA exchange students: German courses

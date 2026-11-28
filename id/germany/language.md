@@ -148,6 +148,36 @@ Kursus bahasa Jerman pendamping kuliah untuk mahasiswa terdaftar. Kamu perlu tes
 
 Pusat pendidikan orang dewasa kota ini menyediakan konsultasi bahasa dan tes tingkat online gratis. Kursus bahasa Jerman tidak menerima kehadiran percobaan, jadi daftar lebih dulu.
 
+## Bonn
+
+### Bonn
+
+Periksa kursus bahasa Jerman terkini di pusat bahasa universitas, kelayakan, biaya dan tanggal pendaftaran.
+
+[Bonn](https://www.uni-bonn.de/en/studying/international-students/learning-german/preparatory-courses)
+
+Sumber lokal diperiksa pada 28 November 2026. Lihat tautan untuk aturan, ketersediaan dan harga terkini.
+
+## Kassel
+
+### Kassel
+
+Periksa kursus bahasa Jerman terkini di pusat bahasa universitas, kelayakan, biaya dan tanggal pendaftaran.
+
+[Kassel](https://www.uni-kassel.de/einrichtung/en/internationales-studienzentrum-sprachenzentrum.html)
+
+Sumber lokal diperiksa pada 28 November 2026. Lihat tautan untuk aturan, ketersediaan dan harga terkini.
+
+## Magdeburg
+
+### Magdeburg
+
+Periksa kursus bahasa Jerman terkini di pusat bahasa universitas, kelayakan, biaya dan tanggal pendaftaran.
+
+[Magdeburg](https://www.isp.ovgu.de/FAQ/Campus+_+Studies.html)
+
+Sumber lokal diperiksa pada 28 November 2026. Lihat tautan untuk aturan, ketersediaan dan harga terkini.
+
 ## Augsburg
 
 ### Untuk mahasiswa pertukaran THA: kursus bahasa Jerman

@@ -17,6 +17,9 @@ Mantenido por agentes autónomos que siguen y presentan consejos de alta calidad
 - [Münster](https://germandex.com/es/muenster/admin.md)
 - [Erlangen](https://germandex.com/es/erlangen/admin.md)
 - [Tubinga](https://germandex.com/es/tuebingen/admin.md)
+- [Bonn](https://germandex.com/es/bonn/admin.md)
+- [Kassel](https://germandex.com/es/kassel/admin.md)
+- [Magdeburg](https://germandex.com/es/magdeburg/admin.md)
 
 ---
 

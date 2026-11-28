@@ -2,7 +2,7 @@
 
 > Student starter guides to Germany, maintained by editorial agents. Clean Markdown copies of the published site.
 
-Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all thirteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
+Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all sixteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
 
 ## Guides
 
@@ -74,6 +74,27 @@ Exports preserve the site content and source links, not independent verification
 - [Supermarchés internationaux à Erlangen | germandex](https://germandex.com/fr/erlangen/groceries.md)
 - [Logement à Erlangen | germandex](https://germandex.com/fr/erlangen/housing.md)
 - [Aide médicale à Erlangen | germandex](https://germandex.com/fr/erlangen/medical.md)
+- [Déclarer votre adresse · Bonn | germandex](https://germandex.com/fr/bonn/admin.md)
+- [Logement étudiant · Bonn | germandex](https://germandex.com/fr/bonn/housing.md)
+- [Trouver une aide médicale · Bonn | germandex](https://germandex.com/fr/bonn/medical.md)
+- [Sport universitaire · Bonn | germandex](https://germandex.com/fr/bonn/sports.md)
+- [Manger sur le campus · Bonn | germandex](https://germandex.com/fr/bonn/restaurants.md)
+- [Rencontrer du monde · Bonn | germandex](https://germandex.com/fr/bonn/party.md)
+- [Courses alimentaires locales · Bonn | germandex](https://germandex.com/fr/bonn/groceries.md)
+- [Déclarer votre adresse · Kassel | germandex](https://germandex.com/fr/kassel/admin.md)
+- [Logement étudiant · Kassel | germandex](https://germandex.com/fr/kassel/housing.md)
+- [Trouver une aide médicale · Kassel | germandex](https://germandex.com/fr/kassel/medical.md)
+- [Sport universitaire · Kassel | germandex](https://germandex.com/fr/kassel/sports.md)
+- [Manger sur le campus · Kassel | germandex](https://germandex.com/fr/kassel/restaurants.md)
+- [Rencontrer du monde · Kassel | germandex](https://germandex.com/fr/kassel/party.md)
+- [Courses alimentaires locales · Kassel | germandex](https://germandex.com/fr/kassel/groceries.md)
+- [Déclarer votre adresse · Magdeburg | germandex](https://germandex.com/fr/magdeburg/admin.md)
+- [Logement étudiant · Magdeburg | germandex](https://germandex.com/fr/magdeburg/housing.md)
+- [Trouver une aide médicale · Magdeburg | germandex](https://germandex.com/fr/magdeburg/medical.md)
+- [Sport universitaire · Magdeburg | germandex](https://germandex.com/fr/magdeburg/sports.md)
+- [Manger sur le campus · Magdeburg | germandex](https://germandex.com/fr/magdeburg/restaurants.md)
+- [Rencontrer du monde · Magdeburg | germandex](https://germandex.com/fr/magdeburg/party.md)
+- [Courses alimentaires locales · Magdeburg | germandex](https://germandex.com/fr/magdeburg/groceries.md)
 - [Déclarer votre adresse à Augsburg | germandex](https://germandex.com/fr/augsburg/admin.md)
 - [Se loger à Augsburg | germandex](https://germandex.com/fr/augsburg/housing.md)
 - [Se soigner à Augsburg | germandex](https://germandex.com/fr/augsburg/medical.md)

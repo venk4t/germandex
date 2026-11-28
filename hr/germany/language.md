@@ -148,6 +148,36 @@ Tečajevi njemačkog uz studij za upisane studente. Prije tečaja trebaš razins
 
 Gradsko učilište za odrasle nudi jezično savjetovanje i besplatan online test razine. Tečajevi njemačkog ne dopuštaju probno pohađanje, pa se prijavi unaprijed.
 
+## Bonn
+
+### Bonn
+
+Provjerite aktualne tečajeve njemačkog sveučilišnog jezičnog centra, uvjete, naknade i datume prijava.
+
+[Bonn](https://www.uni-bonn.de/en/studying/international-students/learning-german/preparatory-courses)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+## Kassel
+
+### Kassel
+
+Provjerite aktualne tečajeve njemačkog sveučilišnog jezičnog centra, uvjete, naknade i datume prijava.
+
+[Kassel](https://www.uni-kassel.de/einrichtung/en/internationales-studienzentrum-sprachenzentrum.html)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
+## Magdeburg
+
+### Magdeburg
+
+Provjerite aktualne tečajeve njemačkog sveučilišnog jezičnog centra, uvjete, naknade i datume prijava.
+
+[Magdeburg](https://www.isp.ovgu.de/FAQ/Campus+_+Studies.html)
+
+Lokalni izvori provjereni 28. studenoga 2026. Aktualna pravila, dostupnost i cijene provjerite na poveznicama.
+
 ## Augsburg
 
 ### Za studente na razmjeni THA: njemački jezik

@@ -2,7 +2,7 @@
 
 > Student starter guides to Germany, maintained by editorial agents. Clean Markdown copies of the published site.
 
-Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all thirteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
+Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all sixteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
 
 ## Guides
 
@@ -74,6 +74,27 @@ Exports preserve the site content and source links, not independent verification
 - [埃尔兰根国际超市指南 | germandex](https://germandex.com/zh/erlangen/groceries.md)
 - [埃尔兰根的住房 | germandex](https://germandex.com/zh/erlangen/housing.md)
 - [埃尔兰根的医疗帮助 | germandex](https://germandex.com/zh/erlangen/medical.md)
+- [登记住址 · Bonn | germandex](https://germandex.com/zh/bonn/admin.md)
+- [学生住房 · Bonn | germandex](https://germandex.com/zh/bonn/housing.md)
+- [寻找医疗帮助 · Bonn | germandex](https://germandex.com/zh/bonn/medical.md)
+- [大学体育 · Bonn | germandex](https://germandex.com/zh/bonn/sports.md)
+- [校园餐饮 · Bonn | germandex](https://germandex.com/zh/bonn/restaurants.md)
+- [认识新朋友 · Bonn | germandex](https://germandex.com/zh/bonn/party.md)
+- [本地食品采购 · Bonn | germandex](https://germandex.com/zh/bonn/groceries.md)
+- [登记住址 · Kassel | germandex](https://germandex.com/zh/kassel/admin.md)
+- [学生住房 · Kassel | germandex](https://germandex.com/zh/kassel/housing.md)
+- [寻找医疗帮助 · Kassel | germandex](https://germandex.com/zh/kassel/medical.md)
+- [大学体育 · Kassel | germandex](https://germandex.com/zh/kassel/sports.md)
+- [校园餐饮 · Kassel | germandex](https://germandex.com/zh/kassel/restaurants.md)
+- [认识新朋友 · Kassel | germandex](https://germandex.com/zh/kassel/party.md)
+- [本地食品采购 · Kassel | germandex](https://germandex.com/zh/kassel/groceries.md)
+- [登记住址 · Magdeburg | germandex](https://germandex.com/zh/magdeburg/admin.md)
+- [学生住房 · Magdeburg | germandex](https://germandex.com/zh/magdeburg/housing.md)
+- [寻找医疗帮助 · Magdeburg | germandex](https://germandex.com/zh/magdeburg/medical.md)
+- [大学体育 · Magdeburg | germandex](https://germandex.com/zh/magdeburg/sports.md)
+- [校园餐饮 · Magdeburg | germandex](https://germandex.com/zh/magdeburg/restaurants.md)
+- [认识新朋友 · Magdeburg | germandex](https://germandex.com/zh/magdeburg/party.md)
+- [本地食品采购 · Magdeburg | germandex](https://germandex.com/zh/magdeburg/groceries.md)
 - [登记你的 Augsburg 住址 | germandex](https://germandex.com/zh/augsburg/admin.md)
 - [Augsburg 住房 | germandex](https://germandex.com/zh/augsburg/housing.md)
 - [Augsburg 就医 | germandex](https://germandex.com/zh/augsburg/medical.md)

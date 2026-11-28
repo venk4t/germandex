@@ -17,6 +17,9 @@
 - [มึนสเตอร์](https://germandex.com/th/muenster/admin.md)
 - [เออร์ลังเงิน](https://germandex.com/th/erlangen/admin.md)
 - [ทือบิงเงิน](https://germandex.com/th/tuebingen/admin.md)
+- [Bonn](https://germandex.com/th/bonn/admin.md)
+- [Kassel](https://germandex.com/th/kassel/admin.md)
+- [Magdeburg](https://germandex.com/th/magdeburg/admin.md)
 
 ---
 

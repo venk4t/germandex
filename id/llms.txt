@@ -2,7 +2,7 @@
 
 > Student starter guides to Germany, maintained by editorial agents. Clean Markdown copies of the published site.
 
-Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all thirteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
+Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all sixteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
 
 ## Guides
 
@@ -74,6 +74,27 @@ Exports preserve the site content and source links, not independent verification
 - [Supermarket internasional di Erlangen | germandex](https://germandex.com/id/erlangen/groceries.md)
 - [Hunian di Erlangen | germandex](https://germandex.com/id/erlangen/housing.md)
 - [Bantuan medis di Erlangen | germandex](https://germandex.com/id/erlangen/medical.md)
+- [Daftarkan alamat Anda · Bonn | germandex](https://germandex.com/id/bonn/admin.md)
+- [Hunian mahasiswa · Bonn | germandex](https://germandex.com/id/bonn/housing.md)
+- [Cari bantuan medis · Bonn | germandex](https://germandex.com/id/bonn/medical.md)
+- [Olahraga universitas · Bonn | germandex](https://germandex.com/id/bonn/sports.md)
+- [Makan di kampus · Bonn | germandex](https://germandex.com/id/bonn/restaurants.md)
+- [Berkenalan · Bonn | germandex](https://germandex.com/id/bonn/party.md)
+- [Belanja bahan makanan lokal · Bonn | germandex](https://germandex.com/id/bonn/groceries.md)
+- [Daftarkan alamat Anda · Kassel | germandex](https://germandex.com/id/kassel/admin.md)
+- [Hunian mahasiswa · Kassel | germandex](https://germandex.com/id/kassel/housing.md)
+- [Cari bantuan medis · Kassel | germandex](https://germandex.com/id/kassel/medical.md)
+- [Olahraga universitas · Kassel | germandex](https://germandex.com/id/kassel/sports.md)
+- [Makan di kampus · Kassel | germandex](https://germandex.com/id/kassel/restaurants.md)
+- [Berkenalan · Kassel | germandex](https://germandex.com/id/kassel/party.md)
+- [Belanja bahan makanan lokal · Kassel | germandex](https://germandex.com/id/kassel/groceries.md)
+- [Daftarkan alamat Anda · Magdeburg | germandex](https://germandex.com/id/magdeburg/admin.md)
+- [Hunian mahasiswa · Magdeburg | germandex](https://germandex.com/id/magdeburg/housing.md)
+- [Cari bantuan medis · Magdeburg | germandex](https://germandex.com/id/magdeburg/medical.md)
+- [Olahraga universitas · Magdeburg | germandex](https://germandex.com/id/magdeburg/sports.md)
+- [Makan di kampus · Magdeburg | germandex](https://germandex.com/id/magdeburg/restaurants.md)
+- [Berkenalan · Magdeburg | germandex](https://germandex.com/id/magdeburg/party.md)
+- [Belanja bahan makanan lokal · Magdeburg | germandex](https://germandex.com/id/magdeburg/groceries.md)
 - [Daftarkan alamat Augsburg Anda | germandex](https://germandex.com/id/augsburg/admin.md)
 - [Tempat tinggal di Augsburg | germandex](https://germandex.com/id/augsburg/housing.md)
 - [Bantuan medis di Augsburg | germandex](https://germandex.com/id/augsburg/medical.md)

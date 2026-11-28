@@ -148,6 +148,36 @@ Tečaji nemščine ob študiju za vpisane študente. Pred tečajem potrebuješ u
 
 Mestna ljudska univerza nudi jezikovno svetovanje in brezplačen spletni preizkus znanja. Tečaji nemščine ne dovoljujejo poskusne udeležbe, zato se prijavi vnaprej.
 
+## Bonn
+
+### Bonn
+
+Preverite aktualne tečaje nemščine univerzitetnega jezikovnega centra, pogoje, cene in datume prijav.
+
+[Bonn](https://www.uni-bonn.de/en/studying/international-students/learning-german/preparatory-courses)
+
+Lokalni viri preverjeni 28. novembra 2026. Aktualna pravila, razpoložljivost in cene preverite na povezavah.
+
+## Kassel
+
+### Kassel
+
+Preverite aktualne tečaje nemščine univerzitetnega jezikovnega centra, pogoje, cene in datume prijav.
+
+[Kassel](https://www.uni-kassel.de/einrichtung/en/internationales-studienzentrum-sprachenzentrum.html)
+
+Lokalni viri preverjeni 28. novembra 2026. Aktualna pravila, razpoložljivost in cene preverite na povezavah.
+
+## Magdeburg
+
+### Magdeburg
+
+Preverite aktualne tečaje nemščine univerzitetnega jezikovnega centra, pogoje, cene in datume prijav.
+
+[Magdeburg](https://www.isp.ovgu.de/FAQ/Campus+_+Studies.html)
+
+Lokalni viri preverjeni 28. novembra 2026. Aktualna pravila, razpoložljivost in cene preverite na povezavah.
+
 ## Augsburg
 
 ### Za študente na izmenjavi THA: nemščina

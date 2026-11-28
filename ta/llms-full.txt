@@ -17,6 +17,9 @@
 - [மியூன்ஸ்டர்](https://germandex.com/ta/muenster/admin.md)
 - [எர்லாங்கன்](https://germandex.com/ta/erlangen/admin.md)
 - [டூபிங்கன்](https://germandex.com/ta/tuebingen/admin.md)
+- [Bonn](https://germandex.com/ta/bonn/admin.md)
+- [Kassel](https://germandex.com/ta/kassel/admin.md)
+- [Magdeburg](https://germandex.com/ta/magdeburg/admin.md)
 
 ---
 
@@ -334,6 +337,36 @@ TUM மாணவர்களுக்கான ஜெர்மன் வகு�
 ### [VHS](https://www.vhs-erlangen.de/programm/sprachen/allgemeine-informationen-zum-sprachenbereich) Erlangen
 
 நகரின் வயதுவந்தோர் கல்வி மையம் மொழி ஆலோசனையையும் இலவச ஆன்லைன் நிலைத் தேர்வையும் வழங்குகிறது. ஜெர்மன் பாடநெறிகளில் சோதனை வருகை இல்லை, எனவே முன்கூட்டியே பதிவு செய்யுங்கள்.
+
+## Bonn
+
+### Bonn
+
+பல்கலைக்கழக மொழி மையத்தின் தற்போதைய ஜெர்மன் வகுப்புகள், தகுதி, கட்டணம் மற்றும் பதிவுத் தேதிகளைச் சரிபார்க்கவும்.
+
+[Bonn](https://www.uni-bonn.de/en/studying/international-students/learning-german/preparatory-courses)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+## Kassel
+
+### Kassel
+
+பல்கலைக்கழக மொழி மையத்தின் தற்போதைய ஜெர்மன் வகுப்புகள், தகுதி, கட்டணம் மற்றும் பதிவுத் தேதிகளைச் சரிபார்க்கவும்.
+
+[Kassel](https://www.uni-kassel.de/einrichtung/en/internationales-studienzentrum-sprachenzentrum.html)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+## Magdeburg
+
+### Magdeburg
+
+பல்கலைக்கழக மொழி மையத்தின் தற்போதைய ஜெர்மன் வகுப்புகள், தகுதி, கட்டணம் மற்றும் பதிவுத் தேதிகளைச் சரிபார்க்கவும்.
+
+[Magdeburg](https://www.isp.ovgu.de/FAQ/Campus+_+Studies.html)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
 
 ## Augsburg
 
@@ -2186,6 +2219,595 @@ Uniklinikum Erlangen இரவும் பகலும் இயங்கும
 ---
 
 Source: https://germandex.com/ta/erlangen/medical
+
+Language: ta
+
+
+# Bonn - உங்கள் முகவரியைப் பதிவு செய்யுங்கள்
+
+நேர முன்பதிவு, தேவையான ஆவணங்கள் மற்றும் இணையப் பதிவுத் தகுதிக்கு நகரப் பதிவுப் பக்கத்தைப் பார்க்கவும். கடவுச்சீட்டு அல்லது அடையாள அட்டை மற்றும் Wohnungsgeberbestätigung எடுத்துச் செல்லுங்கள். குறிப்பாக வெளிநாட்டிலிருந்து வரும்போது முழு ஆவணப் பட்டியலையும் சரிபார்க்கவும்.
+
+[Bonn: Register your address](https://www.bonn.de/vv/produkte/Anmeldung-nach-dem-Meldegesetz.php)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/bonn/admin
+
+Language: ta
+
+
+# Bonn - மாணவர் தங்குமிடம்
+
+உள்ளூர் மாணவர் சேவையின் வீட்டுவசதி இணையதளம் மூலம் விண்ணப்பிக்கவும். தகுதி மற்றும் நடைமுறையைச் சரிபார்க்கவும். அதே நேரத்தில் தனியார் அறைகளையும் தொடர்ந்து தேடுங்கள்.
+
+[Bonn: Student housing](https://www.studierendenwerk-bonn.de/wohnen)
+
+வைப்புத்தொகை, கூடுதல் செலவுகள், குடியேறியதற்கான உறுதி மற்றும் மோசடிச் சோதனைகள்: கையெழுத்திடும் முன் [ஜெர்மனியில் வீட்டு வசதி வழிகாட்டியைப்](https://germandex.com/ta/germany/housing) படி.
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/bonn/housing
+
+Language: ta
+
+
+# Bonn - மருத்துவ உதவி தேடுங்கள்
+
+மண்டல மருத்துவர்கள் சங்கத்தின் நோயாளர் சேவையைப் பயன்படுத்துங்கள். நேரம், ஏற்கப்படும் காப்பீடு மற்றும் மொழிகளை மருத்துவமனையிடம் நேரடியாக உறுதிப்படுத்துங்கள்.
+
+[Bonn: Find medical help](https://patienten.kvno.de/praxissuche)
+
+அலுவலக நேரத்தில், ஒரு Hausarzt (பொது பயிற்சியாளர்) தொடர்பு கொள்ளவும். உள்ளூர் Apotheke (மருந்தகம்) மருந்துகளுக்கு ஆலோசனை வழங்க முடியும். நடைமுறை மீண்டும் தொடங்கும் வரை காத்திருக்க முடியாத ஆனால் உயிருக்கு ஆபத்தை ஏற்படுத்தாத அவசர நோய்களுக்கு, 116117 என்ற எண்ணை அழைக்கவும். உயிருக்கு ஆபத்தான அவசரநிலைகள் அல்லது சாத்தியமான நீடித்த தீங்குகளுக்கு, 112 ஐ அழைக்கவும். உயிருக்கு ஆபத்து உள்ளதா எனத் தெரியவில்லை என்றால், 112ஐ அழைக்கவும்.
+
+[116117 / 112](https://www.kvb.de/ueber-uns/gesundheitspolitisches-engagement/insan-bayern/schnittstelle-116117-und-112)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/bonn/medical
+
+Language: ta
+
+
+# Bonn - பல்கலைக்கழக விளையாட்டு
+
+தற்போதைய பல்கலைக்கழக விளையாட்டுத் திட்டத்தைப் பார்க்கவும். முன்பதிவுக்கு முன் தகுதி, கட்டணம் மற்றும் பதிவுத் தேதிகளைச் சரிபார்க்கவும்.
+
+[Bonn: University sport](https://www.sport.uni-bonn.de)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/bonn/sports
+
+Language: ta
+
+
+# Bonn - உணவகங்கள்
+
+நட்சத்திர மதிப்பீடுகள் மட்டும் அல்லாமல் Reddit பரிந்துரைகள் மற்றும் Google விமர்சன உரைகளின் அடிப்படையில் தேர்வு செய்யப்பட்டது. விமர்சனங்கள் தனிப்பட்ட அனுபவங்கள்; கருத்துகள் மாறுபடலாம். தற்போதைய உணவுப் பட்டியல், நிகழ்ச்சிகள், விலைகள் மற்றும் நுழைவு விதிகளைச் சரிபார்க்கவும்.
+
+## எங்கள் ஆசிரியர் தேர்வுகள்
+
+### Mr and Mrs Humus
+
+Kaiser-Karl-Ring 27, 53111 Bonn, Germany
+
+ஹம்மஸ், ஃபலாஃபெல் மற்றும் பீட்டா. Reddit உணவைப் பரிந்துரைக்கிறது; Google விமர்சனங்களில் ஹம்மஸ் மற்றும் ஃபலாஃபெல் அடிக்கடி குறிப்பிடப்படுகின்றன.
+
+சரிபார்த்தபோது Google மதிப்பீடு: 4.7/5 (1634 விமர்சனங்கள்). 29 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டது.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Mr+and+Mrs+Humus&query_place_id=ChIJi01AktDhvkcRUQX7v2AZ-nk)
+
+[Reddit](https://www.reddit.com/r/Bonn/comments/1jcmmlc/restaurant_in_bonn_am_besten_auch_vegetarische/)
+
+[Website](https://mrandmrshumus.de/kontakt/)
+
+### Kleiner Herd,Großes Feuer
+
+Wiesenweg 40, 53121 Bonn, Germany
+
+சிறிய இடத்தில் திபெத்திய மோமோ மற்றும் நூடுல்ஸ். Reddit மற்றும் Google விமர்சகர்கள் இவ்வுணவுகளைப் பாராட்டுகின்றனர்.
+
+சரிபார்த்தபோது Google மதிப்பீடு: 4.9/5 (481 விமர்சனங்கள்). 29 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டது.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Kleiner+Herd%2CGro%C3%9Fes+Feuer&query_place_id=ChIJLck37hbhvkcRVleaKuAA9gg)
+
+[Reddit](https://www.reddit.com/r/Bonn/comments/1jcmmlc/restaurant_in_bonn_am_besten_auch_vegetarische/)
+
+[Website](https://www.kleinerherdgrossesfeuer.de/)
+
+## சைவ விருப்பம்
+
+### ESSKALATION Bonn-Poppelsdorf
+
+Clemens-August-Straße 7A, 53115 Bonn, Germany
+
+தாவர அடிப்படையிலான மதிய உணவும் வார இறுதி பிரஞ்சும். Reddit மற்றும் Google வீகன் உணவைப் பரிந்துரைக்கின்றன.
+
+சரிபார்த்தபோது Google மதிப்பீடு: 4.6/5 (598 விமர்சனங்கள்). 29 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டது.
+
+[Google](https://www.google.com/maps/search/?api=1&query=ESSKALATION+Bonn-Poppelsdorf&query_place_id=ChIJK4ZzIfXhvkcRZDYLjcXe7js)
+
+[Reddit](https://www.reddit.com/r/Bonn/comments/1jcmmlc/restaurant_in_bonn_am_besten_auch_vegetarische/)
+
+[Website](https://www.esskalation.net/restaurant)
+
+## வளாக உணவு
+
+தற்போதைய உணவுப் பட்டியல், இடங்கள் மற்றும் திறக்கும் நேரங்களுக்கு மாணவர் சேவையின் உணவுப் பக்கத்தைப் பார்க்கவும். ஒவ்வாமைத் தகவலை உணவகத்தில் கேளுங்கள்.
+
+[Mensa CAMPO](https://www.studierendenwerk-bonn.de/essen-trinken)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/bonn/restaurants
+
+Language: ta
+
+
+# Bonn - புதியவர்களைச் சந்தியுங்கள்
+
+நட்சத்திர மதிப்பீடுகள் மட்டும் அல்லாமல் Reddit பரிந்துரைகள் மற்றும் Google விமர்சன உரைகளின் அடிப்படையில் தேர்வு செய்யப்பட்டது. விமர்சனங்கள் தனிப்பட்ட அனுபவங்கள்; கருத்துகள் மாறுபடலாம். தற்போதைய உணவுப் பட்டியல், நிகழ்ச்சிகள், விலைகள் மற்றும் நுழைவு விதிகளைச் சரிபார்க்கவும்.
+
+### Blow Up Club - Bonn
+
+Sterntorbrücke 7, 53111 Bonn, Germany
+
+அடித்தள நடனம் மற்றும் DJ இரவுகள். Reddit விவாதம் பழையது; நடனம் மற்றும் இசை பற்றிய சமீபத்திய Google விமர்சனங்களையும் சரிபார்த்தோம். தற்போதைய நிகழ்ச்சிகளைப் பார்க்கவும்.
+
+சரிபார்த்தபோது Google மதிப்பீடு: 4.5/5 (168 விமர்சனங்கள்). 29 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டது.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Blow+Up+Club+-+Bonn&query_place_id=ChIJr4QnmQrhvkcRhq8MsnyoyWI)
+
+[Reddit](https://www.reddit.com/r/Bonn/comments/2z4230/blow_up_erfahrungenmeinung/)
+
+### Carpe Noctem
+
+Wesselstraße 5, 53111 Bonn, Germany
+
+மையப் பகுதி நடனக் கிளப். Reddit ஒரு விருப்பமாகக் குறிப்பிடுகிறது; குறிப்பாக நுழைவு மற்றும் சேவை பற்றி Google கருத்துகள் மாறுபடுகின்றன. இரவைத் தேர்வு செய்யும் முன் சமீபத்திய விமர்சனங்களைப் படியுங்கள்.
+
+சரிபார்த்தபோது Google மதிப்பீடு: 3.6/5 (647 விமர்சனங்கள்). 29 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டது.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Carpe+Noctem&query_place_id=ChIJ_wWMm5_hvkcRbk45oZyhXBk)
+
+[Reddit](https://www.reddit.com/r/Bonn/comments/1lcu5jj/wo_techno_party_am_freitag_in_bonn/)
+
+[Website](https://www.carpe-noctem-bonn.de/)
+
+பல்கலைக்கழகத்தின் தற்போதைய சர்வதேச மாணவர் நிகழ்வுகள் மற்றும் வரவேற்புத் திட்டத்தைப் பார்க்கவும். யார் பங்கேற்கலாம், பதிவு தேவையா என்பதைச் சரிபார்க்கவும்.
+
+[International](https://www.uni-bonn.de/en/international/campus-international/welcome-days)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/bonn/party
+
+Language: ta
+
+
+# Bonn - உள்ளூர் மளிகைக் கடைகள்
+
+[சூப்பர் மார்க்கெட்கள்](https://germandex.com/ta/germany/groceries)
+
+### TTS Brothers
+
+வளாகத்திற்கு வெளியே: இந்தத் தொடக்க வழிகாட்டியில் சுயமாகச் சரிபார்க்கப்பட்ட உணவகங்கள் இன்னும் பட்டியலிடப்படவில்லை.
+
+[TTS Brothers](http://www.tts-brothers.de/kontakt.html)
+
+### TTS Brothers இணையதளம் Johannesstraße 35, 53225 Bonn-Beuel என்ற முகவரியில் கிளையைப் பட்டியலிடுகிறது. இது ஆசிய மளிகைப் பொருட்களுக்கான ஒரு வாய்ப்பு; குறிப்பிட்ட தமிழ் பொருட்களும் தற்போதைய இருப்பும் சரிபார்க்கப்படவில்லை. குறிப்பிட்ட பொருளுக்காகப் பயணிக்கும் முன் உறுதிப்படுத்துங்கள்.
+
+தமிழ் மளிகைப் பொருட்கள் தேடுகிறீர்களா?
+
+[Tamilshop.com](https://tamilshop.com/)
+
+[Impressum](https://tamilshop.com/policies/legal-notice)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/bonn/groceries
+
+Language: ta
+
+
+# Kassel - உங்கள் முகவரியைப் பதிவு செய்யுங்கள்
+
+நேர முன்பதிவு, தேவையான ஆவணங்கள் மற்றும் இணையப் பதிவுத் தகுதிக்கு நகரப் பதிவுப் பக்கத்தைப் பார்க்கவும். கடவுச்சீட்டு அல்லது அடையாள அட்டை மற்றும் Wohnungsgeberbestätigung எடுத்துச் செல்லுங்கள். குறிப்பாக வெளிநாட்டிலிருந்து வரும்போது முழு ஆவணப் பட்டியலையும் சரிபார்க்கவும்.
+
+[Kassel: Register your address](https://www.kassel.de/service/produkte/kassel/Buergeramt/Buergerbuero/wohnsitz_anmeldung_8966931.php)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/kassel/admin
+
+Language: ta
+
+
+# Kassel - மாணவர் தங்குமிடம்
+
+நகரம் Alter Markt இடத்தில் பழங்கள், காய்கறிகள், ரொட்டி வகைகள் மற்றும் பிற கடைகளுடன் வாரச் சந்தையைப் பட்டியலிடுகிறது. செல்லும் முன் தற்போதைய தகவலைச் சரிபார்க்கவும்.
+
+[Kassel: Student housing](https://www.studierendenwerk-kassel.de/wohnen/faq-wohnen)
+
+வைப்புத்தொகை, கூடுதல் செலவுகள், குடியேறியதற்கான உறுதி மற்றும் மோசடிச் சோதனைகள்: கையெழுத்திடும் முன் [ஜெர்மனியில் வீட்டு வசதி வழிகாட்டியைப்](https://germandex.com/ta/germany/housing) படி.
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/kassel/housing
+
+Language: ta
+
+
+# Kassel - மருத்துவ உதவி தேடுங்கள்
+
+மண்டல மருத்துவர்கள் சங்கத்தின் நோயாளர் சேவையைப் பயன்படுத்துங்கள். நேரம், ஏற்கப்படும் காப்பீடு மற்றும் மொழிகளை மருத்துவமனையிடம் நேரடியாக உறுதிப்படுத்துங்கள்.
+
+[Kassel: Find medical help](https://www.kvhessen.de/)
+
+அலுவலக நேரத்தில், ஒரு Hausarzt (பொது பயிற்சியாளர்) தொடர்பு கொள்ளவும். உள்ளூர் Apotheke (மருந்தகம்) மருந்துகளுக்கு ஆலோசனை வழங்க முடியும். நடைமுறை மீண்டும் தொடங்கும் வரை காத்திருக்க முடியாத ஆனால் உயிருக்கு ஆபத்தை ஏற்படுத்தாத அவசர நோய்களுக்கு, 116117 என்ற எண்ணை அழைக்கவும். உயிருக்கு ஆபத்தான அவசரநிலைகள் அல்லது சாத்தியமான நீடித்த தீங்குகளுக்கு, 112 ஐ அழைக்கவும். உயிருக்கு ஆபத்து உள்ளதா எனத் தெரியவில்லை என்றால், 112ஐ அழைக்கவும்.
+
+[116117 / 112](https://www.kvb.de/ueber-uns/gesundheitspolitisches-engagement/insan-bayern/schnittstelle-116117-und-112)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/kassel/medical
+
+Language: ta
+
+
+# Kassel - பல்கலைக்கழக விளையாட்டு
+
+தற்போதைய பல்கலைக்கழக விளையாட்டுத் திட்டத்தைப் பார்க்கவும். முன்பதிவுக்கு முன் தகுதி, கட்டணம் மற்றும் பதிவுத் தேதிகளைச் சரிபார்க்கவும்.
+
+[Kassel: University sport](https://www.uni-kassel.de/einrichtung/unisport/ueber-uns.html)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/kassel/sports
+
+Language: ta
+
+
+# Kassel - உணவகங்கள்
+
+நட்சத்திர மதிப்பீடுகள் மட்டும் அல்லாமல் Reddit பரிந்துரைகள் மற்றும் Google விமர்சன உரைகளின் அடிப்படையில் தேர்வு செய்யப்பட்டது. விமர்சனங்கள் தனிப்பட்ட அனுபவங்கள்; கருத்துகள் மாறுபடலாம். தற்போதைய உணவுப் பட்டியல், நிகழ்ச்சிகள், விலைகள் மற்றும் நுழைவு விதிகளைச் சரிபார்க்கவும்.
+
+## எங்கள் ஆசிரியர் தேர்வுகள்
+
+### Falafel Grillpoint
+
+Werner-Hilpert-Straße 20, 34117 Kassel, Germany
+
+Hauptbahnhof அருகில் ஃபலாஃபெல் ரேப். Reddit மற்றும் Google ஃபலாஃபெலைக் குறிப்பிடுகின்றன; சேவைக் கருத்துகள் கலவையாக உள்ளன.
+
+சரிபார்த்தபோது Google மதிப்பீடு: 4.4/5 (1224 விமர்சனங்கள்). 29 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டது.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Falafel+Grillpoint&query_place_id=ChIJkZOVYEo_u0cRhKGRKWSj0C4)
+
+[Reddit](https://www.reddit.com/r/Kassel/comments/1mcej5s/gutes_essen_in_kassel/)
+
+### CRUNCHY KEBAB
+
+Friedrich-Ebert-Straße 37, 34117 Kassel, Germany
+
+கலப்பு உணவுப் பட்டியலுள்ள உணவகத்தில் வீகன் கெபாப். Reddit மற்றும் Google குறிப்பாக இதைக் குறிப்பிடுகின்றன. சாஸ் மற்றும் தயாரிப்பை உறுதிப்படுத்துங்கள்.
+
+சரிபார்த்தபோது Google மதிப்பீடு: 4.2/5 (1643 விமர்சனங்கள்). 29 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டது.
+
+[Google](https://www.google.com/maps/search/?api=1&query=CRUNCHY+KEBAB&query_place_id=ChIJo6wi0nA_u0cRubZy6Rr2HhI)
+
+[Reddit](https://www.reddit.com/r/Kassel/comments/1mcej5s/gutes_essen_in_kassel/)
+
+[Website](https://www.crunchy-kebab.com/)
+
+## சைவ விருப்பம்
+
+### Herbstapfel
+
+Kohlenstraße 20, 34121 Kassel-Wehlheiden, Germany
+
+மாறும் உணவுப் பட்டியலுள்ள வீகன் உணவகம். Reddit பரிந்துரைக்கிறது; Google உணவைப் பாராட்டுகிறது, ஆனால் அளவு மற்றும் சேவை பற்றிய கருத்துகள் மாறுபடுகின்றன.
+
+சரிபார்த்தபோது Google மதிப்பீடு: 4.6/5 (1096 விமர்சனங்கள்). 29 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டது.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Herbstapfel&query_place_id=ChIJzdmPb10_u0cR3Ix4M3mJSMc)
+
+[Reddit](https://www.reddit.com/r/Kassel/comments/1rzl5z9/gutes_veganes_essen_in_kassel/)
+
+[Website](https://herbstapfel.de/)
+
+## வளாக உணவு
+
+தற்போதைய உணவுப் பட்டியல், இடங்கள் மற்றும் திறக்கும் நேரங்களுக்கு மாணவர் சேவையின் உணவுப் பக்கத்தைப் பார்க்கவும். ஒவ்வாமைத் தகவலை உணவகத்தில் கேளுங்கள்.
+
+[Zentralmensa Arnold-Bode-Straße](https://www.studierendenwerk-kassel.de/speiseplaene)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/kassel/restaurants
+
+Language: ta
+
+
+# Kassel - புதியவர்களைச் சந்தியுங்கள்
+
+நட்சத்திர மதிப்பீடுகள் மட்டும் அல்லாமல் Reddit பரிந்துரைகள் மற்றும் Google விமர்சன உரைகளின் அடிப்படையில் தேர்வு செய்யப்பட்டது. விமர்சனங்கள் தனிப்பட்ட அனுபவங்கள்; கருத்துகள் மாறுபடலாம். தற்போதைய உணவுப் பட்டியல், நிகழ்ச்சிகள், விலைகள் மற்றும் நுழைவு விதிகளைச் சரிபார்க்கவும்.
+
+### Club Graf Karl
+
+Leipziger Str. 407, 34123 Kassel-Bettenhausen, Germany
+
+Techno, trance மற்றும் தீவிர மின்னணு இசை இரவுகள். Reddit மற்றும் Google இசை மற்றும் கூட்டத்தைக் குறிப்பிடுகின்றன. நிகழ்ச்சியின் அடிப்படையில் தேர்வு செய்யுங்கள்.
+
+சரிபார்த்தபோது Google மதிப்பீடு: 4.8/5 (509 விமர்சனங்கள்). 29 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டது.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Club+Graf+Karl&query_place_id=ChIJQdJWuf45u0cRjoZWy-hRIAA)
+
+[Reddit](https://www.reddit.com/r/Kassel/comments/1n34jbr/advices_to_go_out/)
+
+[Website](https://grafkarl.de/)
+
+### Lolita Bar - Kassel
+
+Werner-Hilpert-Straße 22, 34117 Kassel, Germany
+
+Kulturbahnhof அருகில் சிறிய கிளப் மற்றும் பார். Reddit மற்றும் Google இசை மற்றும் சமூகச் சூழலைக் குறிப்பிடுகின்றன. திறந்திருக்கும் பகுதிகளையும் நிகழ்ச்சியையும் சரிபார்க்கவும்.
+
+சரிபார்த்தபோது Google மதிப்பீடு: 4.6/5 (399 விமர்சனங்கள்). 29 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டது.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Lolita+Bar+-+Kassel&query_place_id=ChIJDadWZ0o_u0cRcdKNrVwmyKc)
+
+[Reddit](https://www.reddit.com/r/Kassel/comments/1n34jbr/advices_to_go_out/)
+
+[Website](https://lolitabar.de/)
+
+பல்கலைக்கழகத்தின் தற்போதைய சர்வதேச மாணவர் நிகழ்வுகள் மற்றும் வரவேற்புத் திட்டத்தைப் பார்க்கவும். யார் பங்கேற்கலாம், பதிவு தேவையா என்பதைச் சரிபார்க்கவும்.
+
+[International](https://www.uni-kassel.de/uni/international/kontakt-und-service/veranstaltungen/veranstaltungen-fuer-internationale-studierende-alle-termine.html)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/kassel/party
+
+Language: ta
+
+
+# Kassel - உள்ளூர் மளிகைக் கடைகள்
+
+[சூப்பர் மார்க்கெட்கள்](https://germandex.com/ta/germany/groceries)
+
+### Markthalle
+
+Tamilshop.com இந்தியா மற்றும் Sri Lanka பொருட்களை இணையத்தில் விற்கிறது. அதன் சட்ட அறிவிப்பில் Gummersbach முகவரி உள்ளது, Bonn அல்ல. இது இணைய வழி மாற்று வாய்ப்பு; Bonn அருகிலுள்ள நேரில் செல்லக்கூடிய சரிபார்க்கப்பட்ட பல்பொருள் அங்காடி அல்ல. விநியோகப் பகுதி, கட்டணம் மற்றும் பொருள் இருப்பைச் சரிபார்க்கவும்.
+
+[Markthalle](https://kasseler-markthalle.de/oeffnungszeiten/)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/kassel/groceries
+
+Language: ta
+
+
+# Magdeburg - உங்கள் முகவரியைப் பதிவு செய்யுங்கள்
+
+நேர முன்பதிவு, தேவையான ஆவணங்கள் மற்றும் இணையப் பதிவுத் தகுதிக்கு நகரப் பதிவுப் பக்கத்தைப் பார்க்கவும். கடவுச்சீட்டு அல்லது அடையாள அட்டை மற்றும் Wohnungsgeberbestätigung எடுத்துச் செல்லுங்கள். குறிப்பாக வெளிநாட்டிலிருந்து வரும்போது முழு ஆவணப் பட்டியலையும் சரிபார்க்கவும்.
+
+[Magdeburg: Register your address](https://www.magdeburg.de/B%C3%BCrger-Stadt/Verwaltung-Service/B%C3%BCrgerService/Online-Services/Wohnsitz-anmelden.php?FID=698.1823.1&ModID=10)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/magdeburg/admin
+
+Language: ta
+
+
+# Magdeburg - மாணவர் தங்குமிடம்
+
+உள்ளூர் மாணவர் சேவையின் வீட்டுவசதி இணையதளம் மூலம் விண்ணப்பிக்கவும். தகுதி மற்றும் நடைமுறையைச் சரிபார்க்கவும். அதே நேரத்தில் தனியார் அறைகளையும் தொடர்ந்து தேடுங்கள்.
+
+[Magdeburg: Student housing](https://www.studentenwerk-magdeburg.de/wohnen/)
+
+வைப்புத்தொகை, கூடுதல் செலவுகள், குடியேறியதற்கான உறுதி மற்றும் மோசடிச் சோதனைகள்: கையெழுத்திடும் முன் [ஜெர்மனியில் வீட்டு வசதி வழிகாட்டியைப்](https://germandex.com/ta/germany/housing) படி.
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/magdeburg/housing
+
+Language: ta
+
+
+# Magdeburg - மருத்துவ உதவி தேடுங்கள்
+
+மண்டல மருத்துவர்கள் சங்கத்தின் நோயாளர் சேவையைப் பயன்படுத்துங்கள். நேரம், ஏற்கப்படும் காப்பீடு மற்றும் மொழிகளை மருத்துவமனையிடம் நேரடியாக உறுதிப்படுத்துங்கள்.
+
+[Magdeburg: Find medical help](https://www.kvsa.de/patienten/terminservicestelle)
+
+அலுவலக நேரத்தில், ஒரு Hausarzt (பொது பயிற்சியாளர்) தொடர்பு கொள்ளவும். உள்ளூர் Apotheke (மருந்தகம்) மருந்துகளுக்கு ஆலோசனை வழங்க முடியும். நடைமுறை மீண்டும் தொடங்கும் வரை காத்திருக்க முடியாத ஆனால் உயிருக்கு ஆபத்தை ஏற்படுத்தாத அவசர நோய்களுக்கு, 116117 என்ற எண்ணை அழைக்கவும். உயிருக்கு ஆபத்தான அவசரநிலைகள் அல்லது சாத்தியமான நீடித்த தீங்குகளுக்கு, 112 ஐ அழைக்கவும். உயிருக்கு ஆபத்து உள்ளதா எனத் தெரியவில்லை என்றால், 112ஐ அழைக்கவும்.
+
+[116117 / 112](https://www.kvb.de/ueber-uns/gesundheitspolitisches-engagement/insan-bayern/schnittstelle-116117-und-112)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/magdeburg/medical
+
+Language: ta
+
+
+# Magdeburg - பல்கலைக்கழக விளையாட்டு
+
+தற்போதைய பல்கலைக்கழக விளையாட்டுத் திட்டத்தைப் பார்க்கவும். முன்பதிவுக்கு முன் தகுதி, கட்டணம் மற்றும் பதிவுத் தேதிகளைச் சரிபார்க்கவும்.
+
+[Magdeburg: University sport](https://www.spoz.ovgu.de/spoz/en/Services/Elegibility+_+Registration+_+Fees-p-18.html)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/magdeburg/sports
+
+Language: ta
+
+
+# Magdeburg - உணவகங்கள்
+
+நட்சத்திர மதிப்பீடுகள் மட்டும் அல்லாமல் Reddit பரிந்துரைகள் மற்றும் Google விமர்சன உரைகளின் அடிப்படையில் தேர்வு செய்யப்பட்டது. விமர்சனங்கள் தனிப்பட்ட அனுபவங்கள்; கருத்துகள் மாறுபடலாம். தற்போதைய உணவுப் பட்டியல், நிகழ்ச்சிகள், விலைகள் மற்றும் நுழைவு விதிகளைச் சரிபார்க்கவும்.
+
+## எங்கள் ஆசிரியர் தேர்வுகள்
+
+### Seoul Garten
+
+Breiter Weg 224, 39104 Magdeburg, Germany
+
+கொரிய உணவு. Reddit சைவ உணவுகளைக் குறிப்பிடுகிறது; Google உணவைப் பாராட்டினாலும் சேவைக் குறைகளும் உள்ளன. தற்போதைய சைவ விருப்பங்களை நேரடியாகச் சரிபார்க்கவும்.
+
+சரிபார்த்தபோது Google மதிப்பீடு: 4.7/5 (329 விமர்சனங்கள்). 29 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டது.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Seoul+Garten&query_place_id=ChIJ95wyVgD1pUcReo8hLEZplfY)
+
+[Reddit](https://www.reddit.com/r/magdeburg/comments/1txm4kj/restaurantvorschl%C3%A4ge_magdeburg/)
+
+[Website](https://seoulgarten.de/)
+
+### Côba
+
+Keplerstraße 5, 39104 Magdeburg-Altstadt, Germany
+
+சைவ விருப்பங்களுள்ள வியட்நாமிய உணவு. Reddit மற்றும் Google சைவ மற்றும் வீகன் விருப்பங்களைக் குறிப்பிடுகின்றன. சேர்மங்களை உறுதிப்படுத்துங்கள்.
+
+சரிபார்த்தபோது Google மதிப்பீடு: 4.6/5 (1549 விமர்சனங்கள்). 29 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டது.
+
+[Google](https://www.google.com/maps/search/?api=1&query=C%C3%B4ba&query_place_id=ChIJuQZINPH1pUcR3_xQBtRqQwU)
+
+[Reddit](https://www.reddit.com/r/magdeburg/comments/1txm4kj/restaurantvorschl%C3%A4ge_magdeburg/)
+
+[Website](https://cobamagdeburg.de/)
+
+## சைவ விருப்பம்
+
+### BOTANICA • pflanzlich fine • regional •saisonal
+
+Otto-von-Guericke-Straße 66, 39104 Magdeburg-Altstadt, Germany
+
+பருவகாலத் தாவர உணவு. Reddit மற்றும் Google வீகன் உணவைப் பரிந்துரைக்கின்றன. மாறும் பட்டியலைச் சரிபார்க்கவும்; விரைவான சிற்றுண்டியைவிட அமர்ந்து சாப்பிட ஏற்றது.
+
+சரிபார்த்தபோது Google மதிப்பீடு: 4.7/5 (702 விமர்சனங்கள்). 29 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டது.
+
+[Google](https://www.google.com/maps/search/?api=1&query=BOTANICA+%E2%80%A2+pflanzlich+fine+%E2%80%A2+regional+%E2%80%A2saisonal&query_place_id=ChIJxecGiWf1pUcRDsz_4r71PJ4)
+
+[Reddit](https://www.reddit.com/r/magdeburg/comments/1txm4kj/restaurantvorschl%C3%A4ge_magdeburg/)
+
+[Website](https://botanica.madame-lulu.com/)
+
+## வளாக உணவு
+
+தற்போதைய உணவுப் பட்டியல், இடங்கள் மற்றும் திறக்கும் நேரங்களுக்கு மாணவர் சேவையின் உணவுப் பக்கத்தைப் பார்க்கவும். ஒவ்வாமைத் தகவலை உணவகத்தில் கேளுங்கள்.
+
+[Mensa UniCampus Magdeburg](https://www.studentenwerk-magdeburg.de/mensen-cafeterien/)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/magdeburg/restaurants
+
+Language: ta
+
+
+# Magdeburg - புதியவர்களைச் சந்தியுங்கள்
+
+நட்சத்திர மதிப்பீடுகள் மட்டும் அல்லாமல் Reddit பரிந்துரைகள் மற்றும் Google விமர்சன உரைகளின் அடிப்படையில் தேர்வு செய்யப்பட்டது. விமர்சனங்கள் தனிப்பட்ட அனுபவங்கள்; கருத்துகள் மாறுபடலாம். தற்போதைய உணவுப் பட்டியல், நிகழ்ச்சிகள், விலைகள் மற்றும் நுழைவு விதிகளைச் சரிபார்க்கவும்.
+
+### Insel der Jugend - Magdeburg
+
+Maybachstraße 8, 39104 Magdeburg, Germany
+
+மின்னணு இசை இரவுகளும் பிற நிகழ்ச்சிகளும். Reddit மற்றும் Google இசை மற்றும் இடத்தைக் குறிப்பிடுகின்றன; சேவை மற்றும் பாதுகாப்பு கருத்துகள் கலவையாக உள்ளன. குறிப்பிட்ட நிகழ்ச்சியைச் சரிபார்க்கவும்.
+
+சரிபார்த்தபோது Google மதிப்பீடு: 4.2/5 (282 விமர்சனங்கள்). 29 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டது.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Insel+der+Jugend+-+Magdeburg&query_place_id=ChIJle4H6PT1pUcRch938TUfxKI)
+
+[Reddit](https://www.reddit.com/r/magdeburg/comments/1c9py1a/magdeburger_clubs/)
+
+[Website](https://www.inselderjugend.de/)
+
+### Geheimclub
+
+Münchenhofstraße 37, 39124 Magdeburg, Germany
+
+Techno கிளப். Reddit மற்றும் Google இசை மற்றும் நடனத் தளங்களைக் குறிப்பிடுகின்றன; சூழல் இரவுக்கு இரவு மாறும். தற்போதைய நிகழ்ச்சியைப் பார்க்கவும்.
+
+சரிபார்த்தபோது Google மதிப்பீடு: 4.4/5 (390 விமர்சனங்கள்). 29 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டது.
+
+[Google](https://www.google.com/maps/search/?api=1&query=Geheimclub&query_place_id=ChIJm71FMEFfr0cRsEJQ9ZUZ3OQ)
+
+[Reddit](https://www.reddit.com/r/magdeburg/comments/1c9py1a/magdeburger_clubs/)
+
+[Website](https://www.geheimclub.de/ueber-uns/)
+
+பல்கலைக்கழகத்தின் தற்போதைய சர்வதேச மாணவர் நிகழ்வுகள் மற்றும் வரவேற்புத் திட்டத்தைப் பார்க்கவும். யார் பங்கேற்கலாம், பதிவு தேவையா என்பதைச் சரிபார்க்கவும்.
+
+[International](https://magdeburg.university/en/welcome_weeks.html)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/magdeburg/party
+
+Language: ta
+
+
+# Magdeburg - உள்ளூர் மளிகைக் கடைகள்
+
+[சூப்பர் மார்க்கெட்கள்](https://germandex.com/ta/germany/groceries)
+
+### Alter Markt
+
+Markthalle பழங்கள், காய்கறிகள் மற்றும் பிற உணவுப் பொருட்களை வழங்குகிறது. செல்லும் முன் தற்போதைய திறக்கும் நேரம் மற்றும் விடுமுறை மாற்றங்களைச் சரிபார்க்கவும்.
+
+[Magdeburg](https://www.magdeburg.de/B%C3%BCrger-Stadt/System/Adressen/Wochenmarkt-auf-dem-Alten-Markt.php?FID=557.309.1&ModID=9)
+
+உள்ளூர் ஆதாரங்கள் 28 நவம்பர் 2026 அன்று சரிபார்க்கப்பட்டன. தற்போதைய விதிகள், கிடைக்கும் இடங்கள் மற்றும் விலைகளுக்கு இணைப்புகளைப் பார்க்கவும்.
+
+---
+
+Source: https://germandex.com/ta/magdeburg/groceries
 
 Language: ta
 

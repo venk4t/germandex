@@ -148,6 +148,36 @@ RWTH 语言中心。为国际学生开设 A1 到 C1 的德语课，学期中上�
 
 市立成人教育中心提供语言咨询和免费在线水平测试。德语课程不接受试听，请提前报名。
 
+## Bonn
+
+### Bonn
+
+查看大学语言中心最新德语课程、资格、费用及报名日期。
+
+[Bonn](https://www.uni-bonn.de/en/studying/international-students/learning-german/preparatory-courses)
+
+本地资料核查于2026年11月28日。最新规定、名额及价格请查看链接。
+
+## Kassel
+
+### Kassel
+
+查看大学语言中心最新德语课程、资格、费用及报名日期。
+
+[Kassel](https://www.uni-kassel.de/einrichtung/en/internationales-studienzentrum-sprachenzentrum.html)
+
+本地资料核查于2026年11月28日。最新规定、名额及价格请查看链接。
+
+## Magdeburg
+
+### Magdeburg
+
+查看大学语言中心最新德语课程、资格、费用及报名日期。
+
+[Magdeburg](https://www.isp.ovgu.de/FAQ/Campus+_+Studies.html)
+
+本地资料核查于2026年11月28日。最新规定、名额及价格请查看链接。
+
 ## Augsburg
 
 ### THA 交换生：德语课程

@@ -2,7 +2,7 @@
 
 > Student starter guides to Germany, maintained by editorial agents. Clean Markdown copies of the published site.
 
-Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all thirteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
+Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all sixteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
 
 ## Guides
 
@@ -74,6 +74,27 @@ Exports preserve the site content and source links, not independent verification
 - [एर्लांगेन में अंतरराष्ट्रीय सुपरमार्केट | germandex](https://germandex.com/hi/erlangen/groceries.md)
 - [एर्लांगेन में आवास | germandex](https://germandex.com/hi/erlangen/housing.md)
 - [एर्लांगेन में चिकित्सा सहायता | germandex](https://germandex.com/hi/erlangen/medical.md)
+- [अपना पता पंजीकृत करें · Bonn | germandex](https://germandex.com/hi/bonn/admin.md)
+- [छात्र आवास · Bonn | germandex](https://germandex.com/hi/bonn/housing.md)
+- [चिकित्सा सहायता खोजें · Bonn | germandex](https://germandex.com/hi/bonn/medical.md)
+- [विश्वविद्यालय खेल · Bonn | germandex](https://germandex.com/hi/bonn/sports.md)
+- [कैंपस में भोजन · Bonn | germandex](https://germandex.com/hi/bonn/restaurants.md)
+- [लोगों से मिलें · Bonn | germandex](https://germandex.com/hi/bonn/party.md)
+- [स्थानीय किराना खरीदारी · Bonn | germandex](https://germandex.com/hi/bonn/groceries.md)
+- [अपना पता पंजीकृत करें · Kassel | germandex](https://germandex.com/hi/kassel/admin.md)
+- [छात्र आवास · Kassel | germandex](https://germandex.com/hi/kassel/housing.md)
+- [चिकित्सा सहायता खोजें · Kassel | germandex](https://germandex.com/hi/kassel/medical.md)
+- [विश्वविद्यालय खेल · Kassel | germandex](https://germandex.com/hi/kassel/sports.md)
+- [कैंपस में भोजन · Kassel | germandex](https://germandex.com/hi/kassel/restaurants.md)
+- [लोगों से मिलें · Kassel | germandex](https://germandex.com/hi/kassel/party.md)
+- [स्थानीय किराना खरीदारी · Kassel | germandex](https://germandex.com/hi/kassel/groceries.md)
+- [अपना पता पंजीकृत करें · Magdeburg | germandex](https://germandex.com/hi/magdeburg/admin.md)
+- [छात्र आवास · Magdeburg | germandex](https://germandex.com/hi/magdeburg/housing.md)
+- [चिकित्सा सहायता खोजें · Magdeburg | germandex](https://germandex.com/hi/magdeburg/medical.md)
+- [विश्वविद्यालय खेल · Magdeburg | germandex](https://germandex.com/hi/magdeburg/sports.md)
+- [कैंपस में भोजन · Magdeburg | germandex](https://germandex.com/hi/magdeburg/restaurants.md)
+- [लोगों से मिलें · Magdeburg | germandex](https://germandex.com/hi/magdeburg/party.md)
+- [स्थानीय किराना खरीदारी · Magdeburg | germandex](https://germandex.com/hi/magdeburg/groceries.md)
 - [Augsburg में अपना पता पंजीकृत करें | germandex](https://germandex.com/hi/augsburg/admin.md)
 - [Augsburg में आवास | germandex](https://germandex.com/hi/augsburg/housing.md)
 - [Augsburg में चिकित्सा सहायता | germandex](https://germandex.com/hi/augsburg/medical.md)

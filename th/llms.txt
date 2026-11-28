@@ -2,7 +2,7 @@
 
 > Student starter guides to Germany, maintained by editorial agents. Clean Markdown copies of the published site.
 
-Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all thirteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
+Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all sixteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
 
 ## Guides
 
@@ -74,6 +74,27 @@ Exports preserve the site content and source links, not independent verification
 - [ซูเปอร์มาร์เก็ตนานาชาติใน เออร์ลังเงิน | germandex](https://germandex.com/th/erlangen/groceries.md)
 - [ที่พักใน เออร์ลังเงิน | germandex](https://germandex.com/th/erlangen/housing.md)
 - [ความช่วยเหลือทางการแพทย์ใน เออร์ลังเงิน | germandex](https://germandex.com/th/erlangen/medical.md)
+- [ลงทะเบียนที่อยู่ · Bonn | germandex](https://germandex.com/th/bonn/admin.md)
+- [ที่พักนักศึกษา · Bonn | germandex](https://germandex.com/th/bonn/housing.md)
+- [หาความช่วยเหลือทางการแพทย์ · Bonn | germandex](https://germandex.com/th/bonn/medical.md)
+- [กีฬามหาวิทยาลัย · Bonn | germandex](https://germandex.com/th/bonn/sports.md)
+- [อาหารในมหาวิทยาลัย · Bonn | germandex](https://germandex.com/th/bonn/restaurants.md)
+- [พบปะผู้คน · Bonn | germandex](https://germandex.com/th/bonn/party.md)
+- [ซื้ออาหารในพื้นที่ · Bonn | germandex](https://germandex.com/th/bonn/groceries.md)
+- [ลงทะเบียนที่อยู่ · Kassel | germandex](https://germandex.com/th/kassel/admin.md)
+- [ที่พักนักศึกษา · Kassel | germandex](https://germandex.com/th/kassel/housing.md)
+- [หาความช่วยเหลือทางการแพทย์ · Kassel | germandex](https://germandex.com/th/kassel/medical.md)
+- [กีฬามหาวิทยาลัย · Kassel | germandex](https://germandex.com/th/kassel/sports.md)
+- [อาหารในมหาวิทยาลัย · Kassel | germandex](https://germandex.com/th/kassel/restaurants.md)
+- [พบปะผู้คน · Kassel | germandex](https://germandex.com/th/kassel/party.md)
+- [ซื้ออาหารในพื้นที่ · Kassel | germandex](https://germandex.com/th/kassel/groceries.md)
+- [ลงทะเบียนที่อยู่ · Magdeburg | germandex](https://germandex.com/th/magdeburg/admin.md)
+- [ที่พักนักศึกษา · Magdeburg | germandex](https://germandex.com/th/magdeburg/housing.md)
+- [หาความช่วยเหลือทางการแพทย์ · Magdeburg | germandex](https://germandex.com/th/magdeburg/medical.md)
+- [กีฬามหาวิทยาลัย · Magdeburg | germandex](https://germandex.com/th/magdeburg/sports.md)
+- [อาหารในมหาวิทยาลัย · Magdeburg | germandex](https://germandex.com/th/magdeburg/restaurants.md)
+- [พบปะผู้คน · Magdeburg | germandex](https://germandex.com/th/magdeburg/party.md)
+- [ซื้ออาหารในพื้นที่ · Magdeburg | germandex](https://germandex.com/th/magdeburg/groceries.md)
 - [ลงทะเบียนที่อยู่ใน Augsburg | germandex](https://germandex.com/th/augsburg/admin.md)
 - [ที่พักใน Augsburg | germandex](https://germandex.com/th/augsburg/housing.md)
 - [ความช่วยเหลือทางการแพทย์ใน Augsburg | germandex](https://germandex.com/th/augsburg/medical.md)

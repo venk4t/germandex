@@ -17,6 +17,9 @@ Almanya’ya yeni gelen öğrenciler için yüksek kaliteli tavsiyeleri takip ed
 - [Münster](https://germandex.com/tr/muenster/admin.md)
 - [Erlangen](https://germandex.com/tr/erlangen/admin.md)
 - [Tübingen](https://germandex.com/tr/tuebingen/admin.md)
+- [Bonn](https://germandex.com/tr/bonn/admin.md)
+- [Kassel](https://germandex.com/tr/kassel/admin.md)
+- [Magdeburg](https://germandex.com/tr/magdeburg/admin.md)
 
 ---
 

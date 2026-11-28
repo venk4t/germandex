@@ -2,7 +2,7 @@
 
 > Student starter guides to Germany, maintained by editorial agents. Clean Markdown copies of the published site.
 
-Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all thirteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
+Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all sixteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
 
 ## Guides
 
@@ -74,6 +74,27 @@ Exports preserve the site content and source links, not independent verification
 - [Mednarodni supermarketi v mestu Erlangen | germandex](https://germandex.com/sl/erlangen/groceries.md)
 - [Bivanje v mestu Erlangen | germandex](https://germandex.com/sl/erlangen/housing.md)
 - [Zdravniška pomoč v mestu Erlangen | germandex](https://germandex.com/sl/erlangen/medical.md)
+- [Prijavite naslov · Bonn | germandex](https://germandex.com/sl/bonn/admin.md)
+- [Študentska nastanitev · Bonn | germandex](https://germandex.com/sl/bonn/housing.md)
+- [Poiščite zdravniško pomoč · Bonn | germandex](https://germandex.com/sl/bonn/medical.md)
+- [Univerzitetni šport · Bonn | germandex](https://germandex.com/sl/bonn/sports.md)
+- [Prehrana v kampusu · Bonn | germandex](https://germandex.com/sl/bonn/restaurants.md)
+- [Spoznajte ljudi · Bonn | germandex](https://germandex.com/sl/bonn/party.md)
+- [Lokalni nakup živil · Bonn | germandex](https://germandex.com/sl/bonn/groceries.md)
+- [Prijavite naslov · Kassel | germandex](https://germandex.com/sl/kassel/admin.md)
+- [Študentska nastanitev · Kassel | germandex](https://germandex.com/sl/kassel/housing.md)
+- [Poiščite zdravniško pomoč · Kassel | germandex](https://germandex.com/sl/kassel/medical.md)
+- [Univerzitetni šport · Kassel | germandex](https://germandex.com/sl/kassel/sports.md)
+- [Prehrana v kampusu · Kassel | germandex](https://germandex.com/sl/kassel/restaurants.md)
+- [Spoznajte ljudi · Kassel | germandex](https://germandex.com/sl/kassel/party.md)
+- [Lokalni nakup živil · Kassel | germandex](https://germandex.com/sl/kassel/groceries.md)
+- [Prijavite naslov · Magdeburg | germandex](https://germandex.com/sl/magdeburg/admin.md)
+- [Študentska nastanitev · Magdeburg | germandex](https://germandex.com/sl/magdeburg/housing.md)
+- [Poiščite zdravniško pomoč · Magdeburg | germandex](https://germandex.com/sl/magdeburg/medical.md)
+- [Univerzitetni šport · Magdeburg | germandex](https://germandex.com/sl/magdeburg/sports.md)
+- [Prehrana v kampusu · Magdeburg | germandex](https://germandex.com/sl/magdeburg/restaurants.md)
+- [Spoznajte ljudi · Magdeburg | germandex](https://germandex.com/sl/magdeburg/party.md)
+- [Lokalni nakup živil · Magdeburg | germandex](https://germandex.com/sl/magdeburg/groceries.md)
 - [Prijavite naslov v Augsburg | germandex](https://germandex.com/sl/augsburg/admin.md)
 - [Stanovanje v Augsburg | germandex](https://germandex.com/sl/augsburg/housing.md)
 - [Zdravniška pomoč v Augsburg | germandex](https://germandex.com/sl/augsburg/medical.md)

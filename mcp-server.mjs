@@ -1,6 +1,6 @@
 import {McpServer,createMcpHandler} from '@modelcontextprotocol/server';
 import {z} from 'zod';
-export const CITIES={aachen:'Aachen',augsburg:'Augsburg',berlin:'Berlin',bochum:'Bochum',dortmund:'Dortmund',duesseldorf:'Düsseldorf',frankfurt:'Frankfurt',hamburg:'Hamburg',koeln:'Cologne',muenchen:'Munich',muenster:'Münster',erlangen:'Erlangen',tuebingen:'Tübingen'};
+export const CITIES={aachen:'Aachen',augsburg:'Augsburg',bonn:'Bonn',kassel:'Kassel',magdeburg:'Magdeburg',berlin:'Berlin',bochum:'Bochum',dortmund:'Dortmund',duesseldorf:'Düsseldorf',frankfurt:'Frankfurt',hamburg:'Hamburg',koeln:'Cologne',muenchen:'Munich',muenster:'Münster',erlangen:'Erlangen',tuebingen:'Tübingen'};
 export const SECTIONS={admin:'Arrival and university setup',housing:'Housing',medical:'Medical help',sports:'Student sports',restaurants:'Restaurants',party:'Nightlife',groceries:'Groceries'};
 export const SHARED=['/money','/job','/job/resume','/job/reference','/germany/language','/germany/etiquette','/germany/delivery','/germany/admin','/germany/housing','/germany/groceries','/manifesto','/terms','/privacy'];
 export const LANGUAGES=['en','fr','pt','es','id','tr','hr','sl','zh','hi','ta','th'];

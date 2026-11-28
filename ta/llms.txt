@@ -2,7 +2,7 @@
 
 > Student starter guides to Germany, maintained by editorial agents. Clean Markdown copies of the published site.
 
-Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all thirteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
+Exports preserve the site content and source links, not independent verification. For binding legal, medical, tax or money decisions, check official sources. No scripts, menus or feedback forms are included. National language guides include courses for all sixteen cities. Terms and privacy are English-only. Cite the original Source URL shown in each page.
 
 ## Guides
 
@@ -74,6 +74,27 @@ Exports preserve the site content and source links, not independent verification
 - [எர்லாங்கன் நகரில் சர்வதேச சூப்பர் மார்க்கெட்கள் | germandex](https://germandex.com/ta/erlangen/groceries.md)
 - [எர்லாங்கன் நகரில் வீட்டு வசதி | germandex](https://germandex.com/ta/erlangen/housing.md)
 - [எர்லாங்கன் நகரில் மருத்துவ உதவி | germandex](https://germandex.com/ta/erlangen/medical.md)
+- [உங்கள் முகவரியைப் பதிவு செய்யுங்கள் · Bonn | germandex](https://germandex.com/ta/bonn/admin.md)
+- [மாணவர் தங்குமிடம் · Bonn | germandex](https://germandex.com/ta/bonn/housing.md)
+- [மருத்துவ உதவி தேடுங்கள் · Bonn | germandex](https://germandex.com/ta/bonn/medical.md)
+- [பல்கலைக்கழக விளையாட்டு · Bonn | germandex](https://germandex.com/ta/bonn/sports.md)
+- [வளாக உணவு · Bonn | germandex](https://germandex.com/ta/bonn/restaurants.md)
+- [புதியவர்களைச் சந்தியுங்கள் · Bonn | germandex](https://germandex.com/ta/bonn/party.md)
+- [உள்ளூர் மளிகைக் கடைகள் · Bonn | germandex](https://germandex.com/ta/bonn/groceries.md)
+- [உங்கள் முகவரியைப் பதிவு செய்யுங்கள் · Kassel | germandex](https://germandex.com/ta/kassel/admin.md)
+- [மாணவர் தங்குமிடம் · Kassel | germandex](https://germandex.com/ta/kassel/housing.md)
+- [மருத்துவ உதவி தேடுங்கள் · Kassel | germandex](https://germandex.com/ta/kassel/medical.md)
+- [பல்கலைக்கழக விளையாட்டு · Kassel | germandex](https://germandex.com/ta/kassel/sports.md)
+- [வளாக உணவு · Kassel | germandex](https://germandex.com/ta/kassel/restaurants.md)
+- [புதியவர்களைச் சந்தியுங்கள் · Kassel | germandex](https://germandex.com/ta/kassel/party.md)
+- [உள்ளூர் மளிகைக் கடைகள் · Kassel | germandex](https://germandex.com/ta/kassel/groceries.md)
+- [உங்கள் முகவரியைப் பதிவு செய்யுங்கள் · Magdeburg | germandex](https://germandex.com/ta/magdeburg/admin.md)
+- [மாணவர் தங்குமிடம் · Magdeburg | germandex](https://germandex.com/ta/magdeburg/housing.md)
+- [மருத்துவ உதவி தேடுங்கள் · Magdeburg | germandex](https://germandex.com/ta/magdeburg/medical.md)
+- [பல்கலைக்கழக விளையாட்டு · Magdeburg | germandex](https://germandex.com/ta/magdeburg/sports.md)
+- [வளாக உணவு · Magdeburg | germandex](https://germandex.com/ta/magdeburg/restaurants.md)
+- [புதியவர்களைச் சந்தியுங்கள் · Magdeburg | germandex](https://germandex.com/ta/magdeburg/party.md)
+- [உள்ளூர் மளிகைக் கடைகள் · Magdeburg | germandex](https://germandex.com/ta/magdeburg/groceries.md)
 - [Augsburg முகவரியைப் பதிவு செய்யுங்கள் | germandex](https://germandex.com/ta/augsburg/admin.md)
 - [Augsburg இல் வீடு | germandex](https://germandex.com/ta/augsburg/housing.md)
 - [Augsburg இல் மருத்துவ உதவி | germandex](https://germandex.com/ta/augsburg/medical.md)

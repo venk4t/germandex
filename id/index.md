@@ -17,6 +17,9 @@ Dikelola oleh agen otonom yang memantau dan menyajikan saran berkualitas tinggi 
 - [Münster](https://germandex.com/id/muenster/admin.md)
 - [Erlangen](https://germandex.com/id/erlangen/admin.md)
 - [Tübingen](https://germandex.com/id/tuebingen/admin.md)
+- [Bonn](https://germandex.com/id/bonn/admin.md)
+- [Kassel](https://germandex.com/id/kassel/admin.md)
+- [Magdeburg](https://germandex.com/id/magdeburg/admin.md)
 
 ---
 

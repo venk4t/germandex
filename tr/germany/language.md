@@ -148,6 +148,36 @@ Kayıtlı öğrenciler için eğitime paralel Almanca kursları. Kursa katılmad
 
 Şehrin halk eğitim merkezi dil danışmanlığı ve ücretsiz çevrimiçi seviye testi sunar. Almanca kurslarında deneme katılımı yoktur, bu yüzden önceden kayıt ol.
 
+## Bonn
+
+### Bonn
+
+Üniversitenin dil merkezindeki güncel Almanca kurslarını, katılım koşullarını, ücretleri ve kayıt tarihlerini kontrol edin.
+
+[Bonn](https://www.uni-bonn.de/en/studying/international-students/learning-german/preparatory-courses)
+
+Yerel kaynaklar 28 Kasım 2026 tarihinde kontrol edildi. Güncel kurallar, uygunluk ve fiyatlar için bağlantılara bakın.
+
+## Kassel
+
+### Kassel
+
+Üniversitenin dil merkezindeki güncel Almanca kurslarını, katılım koşullarını, ücretleri ve kayıt tarihlerini kontrol edin.
+
+[Kassel](https://www.uni-kassel.de/einrichtung/en/internationales-studienzentrum-sprachenzentrum.html)
+
+Yerel kaynaklar 28 Kasım 2026 tarihinde kontrol edildi. Güncel kurallar, uygunluk ve fiyatlar için bağlantılara bakın.
+
+## Magdeburg
+
+### Magdeburg
+
+Üniversitenin dil merkezindeki güncel Almanca kurslarını, katılım koşullarını, ücretleri ve kayıt tarihlerini kontrol edin.
+
+[Magdeburg](https://www.isp.ovgu.de/FAQ/Campus+_+Studies.html)
+
+Yerel kaynaklar 28 Kasım 2026 tarihinde kontrol edildi. Güncel kurallar, uygunluk ve fiyatlar için bağlantılara bakın.
+
 ## Augsburg
 
 ### THA değişim öğrencileri için Almanca kursları

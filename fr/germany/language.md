@@ -148,6 +148,36 @@ Cours d'allemand en parallèle des études pour les étudiants inscrits. Il faut
 
 L'université populaire de la ville propose un conseil linguistique et un test de niveau en ligne gratuit. Les cours d'allemand n'admettent pas de séance d'essai : inscrivez-vous à l'avance.
 
+## Bonn
+
+### Bonn
+
+Consultez les cours d'allemand actuels du centre de langues universitaire, les conditions d'accès, tarifs et dates d'inscription.
+
+[Bonn](https://www.uni-bonn.de/en/studying/international-students/learning-german/preparatory-courses)
+
+Sources locales vérifiées le 28 novembre 2026. Consultez les liens pour les règles, disponibilités et tarifs actuels.
+
+## Kassel
+
+### Kassel
+
+Consultez les cours d'allemand actuels du centre de langues universitaire, les conditions d'accès, tarifs et dates d'inscription.
+
+[Kassel](https://www.uni-kassel.de/einrichtung/en/internationales-studienzentrum-sprachenzentrum.html)
+
+Sources locales vérifiées le 28 novembre 2026. Consultez les liens pour les règles, disponibilités et tarifs actuels.
+
+## Magdeburg
+
+### Magdeburg
+
+Consultez les cours d'allemand actuels du centre de langues universitaire, les conditions d'accès, tarifs et dates d'inscription.
+
+[Magdeburg](https://www.isp.ovgu.de/FAQ/Campus+_+Studies.html)
+
+Sources locales vérifiées le 28 novembre 2026. Consultez les liens pour les règles, disponibilités et tarifs actuels.
+
 ## Augsburg
 
 ### Pour les étudiants en échange à THA : cours d’allemand

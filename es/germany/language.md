@@ -148,6 +148,36 @@ Cursos de alemán paralelos a los estudios para estudiantes matriculados. Necesi
 
 El centro municipal de educación de adultos ofrece asesoramiento lingüístico y una prueba de nivel en línea gratuita. Los cursos de alemán no admiten clase de prueba, así que inscríbete con antelación.
 
+## Bonn
+
+### Bonn
+
+Consulte los cursos actuales de alemán del centro de idiomas universitario, sus requisitos, tarifas y fechas de inscripción.
+
+[Bonn](https://www.uni-bonn.de/en/studying/international-students/learning-german/preparatory-courses)
+
+Fuentes locales comprobadas el 28 de noviembre de 2026. Consulte los enlaces para ver las normas, disponibilidad y precios actuales.
+
+## Kassel
+
+### Kassel
+
+Consulte los cursos actuales de alemán del centro de idiomas universitario, sus requisitos, tarifas y fechas de inscripción.
+
+[Kassel](https://www.uni-kassel.de/einrichtung/en/internationales-studienzentrum-sprachenzentrum.html)
+
+Fuentes locales comprobadas el 28 de noviembre de 2026. Consulte los enlaces para ver las normas, disponibilidad y precios actuales.
+
+## Magdeburg
+
+### Magdeburg
+
+Consulte los cursos actuales de alemán del centro de idiomas universitario, sus requisitos, tarifas y fechas de inscripción.
+
+[Magdeburg](https://www.isp.ovgu.de/FAQ/Campus+_+Studies.html)
+
+Fuentes locales comprobadas el 28 de noviembre de 2026. Consulte los enlaces para ver las normas, disponibilidad y precios actuales.
+
 ## Augsburg
 
 ### Para estudiantes de intercambio de THA: cursos de alemán

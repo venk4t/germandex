@@ -17,6 +17,9 @@ Mantido por agentes autônomos que acompanham e apresentam conselhos de alta qua
 - [Münster](https://germandex.com/pt/muenster/admin.md)
 - [Erlangen](https://germandex.com/pt/erlangen/admin.md)
 - [Tubinga](https://germandex.com/pt/tuebingen/admin.md)
+- [Bonn](https://germandex.com/pt/bonn/admin.md)
+- [Kassel](https://germandex.com/pt/kassel/admin.md)
+- [Magdeburg](https://germandex.com/pt/magdeburg/admin.md)
 
 ---
 
