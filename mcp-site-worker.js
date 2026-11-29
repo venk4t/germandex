@@ -49,7 +49,7 @@ async function submit(request,env,url,now,ctx){
 }
 const SITE='https://germandex.com';
 const LANGS=['fr','pt','es','id','tr','hr','sl','zh','hi','ta','th'];
-const CITIES=['aachen','augsburg','bonn','kassel','magdeburg','berlin','bochum','dortmund','duesseldorf','frankfurt','hamburg','koeln','muenchen','muenster','erlangen','tuebingen'];
+const CITIES=['aachen','augsburg','berlin','bochum','bonn','dortmund','duesseldorf','erlangen','frankfurt','hamburg','kassel','koeln','magdeburg','muenchen','muenster','tuebingen'];
 const TOPICS=['admin','housing','medical','sports','restaurants','party','groceries'];
 const SHARED=['/germany/language','/germany/etiquette','/germany/delivery','/germany/admin','/germany/housing','/germany/groceries','/germany/bank-account','/germany/health-insurance','/germany/liability-insurance','/germany/sim-card','/germany/schufa','/manifesto','/terms','/privacy','/money','/job','/job/resume','/job/reference'];
 const LEGAL=new Set(['/terms','/privacy']);
@@ -151,7 +151,7 @@ async function site(request,env,url){
   const hubRoute=known?route:'/';
   const hubTopic=curTopic||'admin';
   let citiesHtml='';
-  for(const c of CITIES){const n=(S.CN[lang]&&S.CN[lang][c])||S.CN.en[c];citiesHtml+='<a href="'+pathFor(lang,'/'+c+'/'+hubTopic)+'"'+(c===curCity?' class="on" aria-current="page"':'')+'>'+n+'</a>';}
+  for(const c of [...CITIES].sort((a,b)=>((S.CN[lang]&&S.CN[lang][a])||S.CN.en[a]).localeCompare((S.CN[lang]&&S.CN[lang][b])||S.CN.en[b],lang))){const n=(S.CN[lang]&&S.CN[lang][c])||S.CN.en[c];citiesHtml+='<a href="'+pathFor(lang,'/'+c+'/'+hubTopic)+'"'+(c===curCity?' class="on" aria-current="page"':'')+'>'+n+'</a>';}
   let langsHtml='';
   for(const l of ['en',...LANGS]){langsHtml+='<a href="'+pathFor(l,hubRoute)+'" hreflang="'+l+'"'+(l===lang?' class="on" aria-current="page"':'')+'>'+LANGNAMES[l]+'</a>';}
   const setc=(v)=>({element(e){e.setAttribute('content',v);}});
